@@ -1,7 +1,7 @@
 {
  "version": "2026.11.30",
  "total_pages": 147,
- "full_mb": 50,
+ "full_mb": 33,
  "full_url": "manual/clipo_manual_full.pdf",
  "chapters": [
   {
@@ -13,7 +13,7 @@
    "to": 16,
    "pages": 12,
    "file": "manual/clipo_manual_01.pdf",
-   "mb": 3.5,
+   "mb": 2.4,
    "faq": [
     "가입/인증/권한"
    ],
@@ -69,7 +69,7 @@
    "to": 26,
    "pages": 10,
    "file": "manual/clipo_manual_02.pdf",
-   "mb": 3.2,
+   "mb": 2.1,
    "faq": [
     "학교 설정(학생/선생님)"
    ],
@@ -120,7 +120,7 @@
    "to": 36,
    "pages": 10,
    "file": "manual/clipo_manual_03.pdf",
-   "mb": 3.6,
+   "mb": 2.1,
    "faq": [
     "평가계획"
    ],
@@ -160,7 +160,7 @@
    "to": 46,
    "pages": 10,
    "file": "manual/clipo_manual_04.pdf",
-   "mb": 3.6,
+   "mb": 2.4,
    "faq": [
     "수업 관리"
    ],
@@ -206,7 +206,7 @@
    "to": 56,
    "pages": 10,
    "file": "manual/clipo_manual_05.pdf",
-   "mb": 3.4,
+   "mb": 2.2,
    "faq": [
     "수행평가 설계"
    ],
@@ -245,7 +245,7 @@
    "to": 64,
    "pages": 8,
    "file": "manual/clipo_manual_06.pdf",
-   "mb": 2.8,
+   "mb": 1.8,
    "faq": [
     "과제물 관리"
    ],
@@ -285,7 +285,7 @@
    "to": 80,
    "pages": 16,
    "file": "manual/clipo_manual_07.pdf",
-   "mb": 6.7,
+   "mb": 4.5,
    "faq": [
     "수행평가 채점"
    ],
@@ -349,7 +349,7 @@
    "to": 88,
    "pages": 8,
    "file": "manual/clipo_manual_08.pdf",
-   "mb": 2.7,
+   "mb": 1.8,
    "faq": [
     "세부능력 및 특기사항 지원"
    ],
@@ -385,7 +385,7 @@
    "to": 98,
    "pages": 10,
    "file": "manual/clipo_manual_09.pdf",
-   "mb": 6.5,
+   "mb": 4.0,
    "faq": [
     "공동 평가"
    ],
@@ -424,7 +424,7 @@
    "to": 109,
    "pages": 11,
    "file": "manual/clipo_manual_10.pdf",
-   "mb": 3.1,
+   "mb": 2.0,
    "faq": [
     "세특 간편 생성기"
    ],
@@ -467,7 +467,7 @@
    "to": 119,
    "pages": 10,
    "file": "manual/clipo_manual_11.pdf",
-   "mb": 3.7,
+   "mb": 2.4,
    "faq": [
     "창의적 체험활동 지원"
    ],
@@ -506,7 +506,7 @@
    "to": 127,
    "pages": 8,
    "file": "manual/clipo_manual_12.pdf",
-   "mb": 2.5,
+   "mb": 1.7,
    "faq": [
     "행동특성 및 종합의견 지원"
    ],
@@ -546,7 +546,7 @@
    "to": 132,
    "pages": 5,
    "file": "manual/clipo_manual_13.pdf",
-   "mb": 1.2,
+   "mb": 0.8,
    "faq": [
     "요금제/AI 크레딧"
    ],
@@ -582,7 +582,7 @@
    "to": 146,
    "pages": 14,
    "file": "manual/clipo_manual_14.pdf",
-   "mb": 3.4,
+   "mb": 2.3,
    "faq": [
     "리포트"
    ],
