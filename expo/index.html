@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<!-- 박람회 페이지(guide.clipo.ai/expo/) — build.py가 만들지 않는 독립 페이지. 올립이 직접 관리.
+     박람회마다 바꿀 것은 맨 아래 <script>의 EXPO 한 곳뿐. 배경 · 결정 = clipo_expo_coupon/context.md
+     CSP는 build.py와 같은 값 + connect-src에 구글 앱스 스크립트(번호 배분기) 두 곳 -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com; style-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net; font-src 'self' data: https://cdn.jsdelivr.net; img-src 'self' data: https://*.google-analytics.com https://www.googletagmanager.com; connect-src 'self' https://script.google.com https://script.googleusercontent.com https://*.google-analytics.com https://*.analytics.google.com https://www.googletagmanager.com; media-src 'self'; frame-src https://www.youtube.com https://www.youtube-nocookie.com; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>박람회 방문 혜택 | 클리포 가이드</title>
+<script>window.dataLayer=window.dataLayer||[];window.gtag=function(){dataLayer.push(arguments);};
+if(!/^(localhost|127\.0\.0\.1|\[::1\])$/.test(location.hostname)){var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-DZBF275ZV0';document.head.appendChild(s);gtag('js',new Date());gtag('config','G-DZBF275ZV0');}</script>
+<meta name="description" content="클리포 부스에 들러 주신 선생님께 드리는 혜택. 2주 동안 유료 이용권으로 매일 AI 크레딧 200개를 쓸 수 있어요.">
+<meta name="robots" content="noindex">
+<link rel="icon" type="image/svg+xml" href="../clipo_favicon.svg">
+<link rel="apple-touch-icon" sizes="180x180" href="../icon-180.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="클리포 가이드">
+<meta property="og:title" content="박람회 방문 혜택 | 클리포">
+<meta property="og:description" content="2주 동안 유료 이용권으로 매일 AI 크레딧 200개">
+<meta property="og:image" content="https://guide.clipo.ai/og.png">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard-gov.css" integrity="sha384-klXyWMjhBsc1T1Ep8bGAloOiKhy/97sHlSfndASeYaKd9dMP6lMT/Znzpq/iUnpk" crossorigin="anonymous">
+<style>
+:root{--blue:#416bff;--blue-d:#365eef;--deep:#2c4fc9;--blue-bg:#eef3ff;--blue-bd:#c7d7fe;--ink:#1f2333;--ink-2:#3b3f4c;--mute:#6d7381;--line:#e8eaf0;--bg:#f7f8fc;--max:1080px}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:#fff;color:var(--ink);font-family:'Pretendard GOV',-apple-system,sans-serif;font-size:16px;line-height:1.6;word-break:keep-all}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%}
+h1,h2,h3{margin:0;line-height:1.35;letter-spacing:-.01em}
+p{margin:0}
+[hidden]{display:none!important}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 16px}
+.btn,.btn-w,.btn-o,.copy{display:inline-flex;align-items:center;justify-content:center;line-height:1;vertical-align:middle;gap:6px;cursor:pointer;border-radius:999px;white-space:nowrap;font-weight:700;font-family:inherit;transition:transform .12s,background .12s}
+.btn{background:var(--blue);color:#fff;border:1px solid var(--blue);padding:17px 28px;font-size:17px}
+.btn:hover{background:var(--blue-d)}
+.btn-w{background:#fff;color:var(--deep);border:0;padding:18px 30px;font-size:18px}
+.btn-w:hover{transform:translateY(-1px)}
+.btn-o{background:#fff;color:var(--blue);border:1px solid var(--blue-bd);padding:9px 14px;font-size:14px;font-weight:600}
+
+/* 헤더 = 가이드 사이트와 같은 모양 */
+.hdr{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:10}
+.hdr-in{max-width:var(--max);margin:0 auto;padding:0 16px;height:60px;display:flex;align-items:center;justify-content:space-between}
+.brand{display:flex;align-items:center;gap:10px}
+.brand img{height:20px}
+.brand span{font-size:17px;font-weight:700;padding-left:10px;border-left:1px solid #d9dce4;line-height:1}
+
+/* 처음 화면 = 쿠폰 */
+.hero{background:linear-gradient(150deg,var(--blue),var(--deep));color:#fff;position:relative;overflow:hidden}
+.hero:before{content:"";position:absolute;right:-120px;top:-140px;width:420px;height:420px;border-radius:50%;background:rgba(255,255,255,.07)}
+.hero-in{position:relative;display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center;padding-top:48px;padding-bottom:52px}
+.ev{display:inline-flex;align-items:center;height:30px;padding:0 14px;border-radius:15px;background:rgba(255,255,255,.18);font-size:14px;font-weight:600}
+.hero h1{font-size:38px;font-weight:800;margin:14px 0 10px}
+.hero h1 b{color:#ffe27a}
+.hero .sub{font-size:17px;color:#dbe4ff}
+.get{margin-top:26px}
+.get .btn-w{width:100%;max-width:420px}
+.get .when{display:block;margin-top:10px;font-size:15px;color:#c9d6ff}
+
+/* 번호 카드 (버튼 자리가 그대로 바뀜) */
+.ticket{margin-top:22px;background:#fff;color:var(--ink);border-radius:18px;padding:20px;max-width:440px;box-shadow:0 20px 40px -20px rgba(0,0,0,.4)}
+.ticket .lb{font-size:14px;font-weight:700;color:var(--blue)}
+.code{display:flex;align-items:center;justify-content:center;text-align:center;gap:10px;border:2px dashed var(--blue-bd);background:var(--blue-bg);border-radius:12px;padding:12px 12px 12px 18px;margin:8px 0 14px;min-height:68px}
+.code b{cursor:pointer;user-select:all;font-size:24px;letter-spacing:.06em;color:var(--deep);font-family:ui-monospace,Consolas,monospace;word-break:break-all}
+.code b.msg{font-size:16px;letter-spacing:0;font-family:inherit;color:var(--ink-2)}
+.copy{flex:none;height:40px;padding:0 16px;border:1px solid var(--blue);background:#fff;color:var(--blue);font-size:15px}
+.ticket .btn{width:100%}
+.due{margin:0 0 14px;font-size:15px;color:var(--ink-2)}
+.due b{color:var(--deep);font-size:17px}
+.acts{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.acts .btn{padding:16px 10px;font-size:16px}
+.btn-line{display:inline-flex;align-items:center;justify-content:center;line-height:1;vertical-align:middle;border-radius:999px;border:1px solid var(--blue);background:#fff;color:var(--blue);font-size:16px;font-weight:700;font-family:inherit;padding:16px 10px;cursor:pointer}
+.btn-line:hover{background:var(--blue-bg)}
+.share-tip{margin-top:8px;font-size:14px;color:var(--mute);text-align:center}
+.steps{margin:14px 0 0;padding:0;list-style:none;font-size:15px;color:var(--ink-2)}
+.steps li{display:flex;gap:8px;padding:3px 0}
+.steps li:before{content:attr(data-n);flex:none;width:22px;height:22px;border-radius:50%;background:var(--blue-bg);color:var(--blue);font-size:13px;font-weight:700;display:inline-flex;align-items:center;justify-content:center;margin-top:1px}
+.newbie{margin:4px 0 0 30px;font-size:14px;color:var(--ink-2);word-break:keep-all}
+.keep{margin-top:12px;font-size:14px;color:var(--mute)}
+.retry{margin-top:8px;font-size:14px;color:var(--mute)}
+.retry button{border:0;background:none;padding:0;font:inherit;font-weight:700;color:var(--blue);text-decoration:underline;cursor:pointer}
+
+.video{border-radius:16px;overflow:hidden;background:#000;aspect-ratio:16/9;box-shadow:0 24px 50px -20px rgba(0,0,0,.45)}
+.video video{width:100%;height:100%;display:block}
+.vcap{margin-top:10px;font-size:14px;color:#c9d6ff}
+
+/* 아래 구역 2개 */
+.sec{padding:60px 0}
+.sec.alt{background:var(--bg)}
+.sec-h{margin-bottom:24px}
+.sec-h h2{font-size:26px;margin-bottom:6px}
+.sec-h p{font-size:16px;color:var(--ink-2)}
+.demo{display:grid;grid-template-columns:.8fr 1.2fr 1fr;gap:14px}
+.card{background:#fff;border:1px solid var(--line);border-radius:16px;overflow:hidden;display:flex;flex-direction:column}
+.card .lb{font-size:14px;font-weight:700;color:var(--mute);padding:12px 16px 8px}
+.card .ph{flex:1;min-height:240px;background:#fafbfd left top/cover no-repeat;border-top:1px solid var(--line)}
+.res{padding:4px 16px 16px}
+.res .row{display:flex;justify-content:space-between;padding:10px 0;border-top:1px solid var(--line);font-size:16px}
+.res .row:first-child{border-top:0}
+.res .row b{color:var(--blue)}
+.res .why{margin-top:6px;background:var(--blue-bg);border-radius:12px;padding:12px 14px;font-size:15px;color:var(--ink-2)}
+.res .who{margin-top:10px;font-size:14px;color:var(--mute)}
+.vids{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.vid{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px;display:flex;flex-direction:column;gap:6px}
+.vid:hover{border-color:var(--blue)}
+.vid .t{font-size:16px;font-weight:700;line-height:1.4}
+.vid .d{font-size:14px;color:var(--mute);margin-top:auto}
+.vid .d:before{content:"▶";color:var(--blue);margin-right:6px;font-size:12px}
+.ftr{text-align:center;padding:22px 16px;font-size:14px;color:var(--mute)}
+.ftr a{margin-left:14px;color:var(--ink-2)}
+.toast{position:fixed;left:50%;bottom:28px;transform:translateX(-50%);background:#1f2333;color:#fff;padding:13px 20px;border-radius:12px;font-size:15px;z-index:20;box-shadow:0 10px 30px rgba(0,0,0,.25);max-width:calc(100% - 32px);text-align:center}
+
+@media (max-width:860px){
+  .hdr-r{display:none}
+  .hero-in{grid-template-columns:1fr;gap:28px;padding-top:28px;padding-bottom:32px}
+  .hero h1{font-size:27px}
+  .hero .sub{font-size:16px}
+  .get .btn-w,.ticket{max-width:none}
+  .get .when{text-align:center}
+  .code b{font-size:21px}
+  .sec{padding:40px 0}
+  .sec-h h2{font-size:22px}
+  .demo{grid-template-columns:1fr 1fr}
+  .demo .card:last-child{grid-column:1/-1}
+  .card .ph{min-height:190px}
+  .vids{grid-template-columns:1fr 1fr}
+}
+</style>
+</head>
+<body>
+<header class="hdr"><div class="hdr-in">
+  <a class="brand" href="../"><img src="../clipo_wordmark.svg" alt="CLIPO"><span>가이드</span></a>
+  <div class="hdr-r"><a class="btn-o" href="https://clipo.ai" target="_blank" rel="noopener">CLIPO 바로가기</a></div>
+</div></header>
+
+<section class="hero"><div class="wrap hero-in">
+  <div>
+    <span class="ev js-name">박람회 방문 혜택</span>
+    <h1 class="js-head">2주 동안 유료 이용권으로<br>매일 AI 크레딧 <b>200개</b></h1>
+    <p class="sub js-sub"></p>
+
+    <!-- 버튼을 누르면 이 자리가 그대로 번호 카드로 바뀐다(페이지 이동 · 스크롤 없음) -->
+    <div class="get js-get">
+      <a class="btn-w js-cta" href="#">쿠폰 번호 받기</a>
+      <span class="when js-when"></span>
+    </div>
+    <div class="ticket js-ticket" hidden>
+      <span class="lb">내 쿠폰 번호</span>
+      <div class="code"><b class="js-code" title="눌러서 복사"></b></div>
+      <p class="due js-due"></p>
+      <div class="acts">
+        <a class="btn js-open" href="https://clipo.ai/" target="_blank" rel="noopener">지금 등록하기</a>
+        <button type="button" class="btn-line js-share">나에게 보내기</button>
+      </div>
+      <p class="share-tip js-share-tip">나중에 등록하려면 번호를 나에게 보내 두세요</p>
+      <ol class="steps">
+        <li data-n="1">클리포에 로그인해요</li>
+        <li data-n="2">오른쪽 위 내 이름 → [이용권 관리]</li>
+        <li data-n="3">번호를 붙여넣고 등록해요</li>
+      </ol>
+      <p class="newbie">처음 가입했다면 교사 인증이 끝난 뒤에 등록할 수 있어요</p>
+      <p class="keep js-keep"></p>
+      <p class="retry js-retry" hidden>인터넷 연결을 확인하고 <button type="button">다시 불러오기</button></p>
+    </div>
+  </div>
+  <div>
+    <div class="video"><video controls preload="metadata" playsinline poster="promo_poster.jpg" src="promo.mp4"></video></div>
+    <p class="vcap">클리포를 쓰는 초 · 중 · 고 선생님 세 분의 이야기 · 5분 31초</p>
+  </div>
+</div></section>
+<div class="toast js-toast" role="status" hidden></div>
+
+<section class="sec"><div class="wrap">
+  <div class="sec-h">
+    <h2>손글씨 답안도 이렇게 채점해요</h2>
+    <p>AI가 채점기준에 맞춰 점수와 근거를 제안하고, 선생님이 확인해 확정해요.</p>
+  </div>
+  <div class="demo">
+    <div class="card"><div class="lb">학생 답안 (미적분 수행평가)</div><div class="ph" style="background-image:url(img/answer_math.jpg)" role="img" aria-label="학생 손글씨 답안"></div></div>
+    <div class="card"><div class="lb">클리포 채점 화면</div><div class="ph" style="background-image:url(img/shot_scoring.jpg)" role="img" aria-label="AI 채점 화면"></div></div>
+    <div class="card">
+      <div class="lb">AI가 제안한 점수와 근거</div>
+      <div class="res">
+        <div class="row"><span>도함수 구하기</span><b>2 / 2</b></div>
+        <div class="row"><span>증감표 · 극값 · 변곡점</span><b>2 / 2</b></div>
+        <div class="row"><span>점근선</span><b>0 / 1</b></div>
+        <div class="why">f′(x), f″(x)와 증감표는 바르게 정리했어요. x→∞일 때 극한을 끝까지 구하지 않아 점근선이 빠져 있어요.</div>
+        <div class="who">AI는 제안하고, 점수는 선생님이 결정해요.</div>
+      </div>
+    </div>
+  </div>
+</div></section>
+
+<section class="sec alt"><div class="wrap">
+  <div class="sec-h"><h2>사용법 영상</h2><p>1~3분이면 따라 할 수 있어요.</p></div>
+  <div class="vids">
+    <a class="vid" href="../video-S0.html"><span class="t">클리포는 어떤 서비스인가요?</span><span class="d">2:42</span></a>
+    <a class="vid" href="../video-B2.html"><span class="t">채점기준 AI로 만들기</span><span class="d">1:10</span></a>
+    <a class="vid" href="../video-D2.html"><span class="t">AI 채점하고 점수 확정하기</span><span class="d">1:38</span></a>
+    <a class="vid" href="../video-E0.html"><span class="t">채점 결과로 세특 초안 만들기</span><span class="d">1:29</span></a>
+  </div>
+</div></section>
+
+<footer class="ftr">© 2026. Datadriven Inc.<a href="../">클리포 가이드</a><a href="https://clipo.ai" target="_blank" rel="noopener">CLIPO 바로가기 ↗</a></footer>
+
+<script>
+/* ===== 박람회마다 여기만 바꾼다 =====
+   name  : 박람회 이름
+   until : 쿠폰 번호 받기 마감일(이날까지). 지나면 새로 받기는 끝(이미 받은 기기는 등록 마감까지 번호를 계속 보여 줌)
+   due   : 쿠폰 등록 마감일(이날까지) = 백오피스 쿠폰의 등록 기한과 같게. 현장에서 처음 가입한 선생님은
+           교사 인증이 끝나야 등록할 수 있어서 받기 마감보다 넉넉하게 둔다. 지나면 페이지가 「기간이 끝났어요」로 바뀐다
+   mode  : 'sheet' = 구글 시트 번호 배분기(앱스 스크립트)가 「쿠폰 번호 받기」를 누른 사람에게 번호를 하나씩 순서대로 줌
+                     (같은 번호가 두 사람에게 가지 않음. 설치 · 시트 모양 = clipo_expo_coupon/apps_script/Code.gs 맨 위)
+           'code'  = 공용 코드 하나를 모두에게 · 'link' = 쿠폰 링크(개발 뒤, 로그인하면 바로 등록) · 'form' = 이메일 남기기(옛 방식)
+   api   : mode 'sheet'일 때 앱스 스크립트 웹 앱 주소(…/exec)
+   code  : mode 'code'일 때 보여 줄 코드
+   url   : mode 'link' · 'form'일 때 버튼이 가는 곳 */
+const EXPO = {
+  name: '2026 경남 에듀테크',      // 박람회 12/14(월) · 15(화)
+  until: '2026-12-16',             // 끝나고 다음 날(수)까지 받기
+  due: '2026-12-23',               // 등록은 한 주 더(교사 인증 대기). 백오피스 등록 기한도 12/23으로
+  mode: 'sheet',
+  api: '',                         // ← 앱스 스크립트 웹 앱 주소(…/exec)를 넣을 것
+  code: '',
+  url: ''
+};
+
+(function(){
+  const $ = s => document.querySelector(s);
+  const day = s => new Date(s + 'T23:59:59+09:00');
+  const fmt = d => `${d.getMonth()+1}월 ${d.getDate()}일(${'일월화수목금토'[d.getDay()]})`;
+  const d = day(EXPO.until), md = fmt(d), dmd = fmt(day(EXPO.due || EXPO.until));
+  const KEY = 'expo_code_' + EXPO.name;
+  let saved = null; try { saved = localStorage.getItem(KEY); } catch (e) {}
+  // 받기 마감이 지나도 이 기기에서 이미 받은 번호는 등록 마감까지 다시 볼 수 있다
+  const ended = Date.now() > (saved ? day(EXPO.due || EXPO.until) : d).getTime();
+  const cta = $('.js-cta');
+  $('.js-name').textContent = EXPO.name + ' 방문 혜택';
+
+  if (ended) {
+    $('.js-head').innerHTML = `${EXPO.name} 쿠폰 받기 기간이<br>끝났어요`;
+    $('.js-sub').innerHTML = `${md}까지 받을 수 있었어요.<br>이용권 없이도 클리포는 매일 무료로 쓸 수 있어요.`;
+    $('.js-when').textContent = '첫 6개월 매일 AI 크레딧 50개 · 이후 매일 10개';
+    Object.assign(cta, { textContent: '무료로 시작하기', href: 'https://clipo.ai/', target: '_blank', rel: 'noopener' });
+    return;
+  }
+  $('.js-sub').innerHTML = EXPO.mode === 'link'
+    ? '로그인하고 시작일만 고르면 바로 등록돼요.'
+    : '번호를 받아 클리포에 등록하면 그날부터 2주예요.';
+  $('.js-when').textContent = `${md}까지 받을 수 있어요`;
+
+  if (EXPO.mode === 'link' || EXPO.mode === 'form') {
+    Object.assign(cta, { textContent: '쿠폰 받기', href: EXPO.url, target: '_blank', rel: 'noopener' });
+    cta.addEventListener('click', () => gtag('event', 'expo_coupon_click', { expo: EXPO.name, mode: EXPO.mode }));
+    return;
+  }
+
+  // ----- 번호 방식(sheet · code) -----
+  const codeEl = $('.js-code'), openBtn = $('.js-open'), toastEl = $('.js-toast');
+  let cur = '', tt;
+  const toast = m => { toastEl.textContent = m; toastEl.hidden = false; clearTimeout(tt); tt = setTimeout(() => toastEl.hidden = true, 2600); };
+  const msg = m => { cur = ''; codeEl.classList.add('msg'); codeEl.textContent = m; $('.js-due').hidden = $('.acts').hidden = $('.js-share-tip').hidden = $('.steps').hidden = $('.newbie').hidden = true; };
+  const showCode = v => {
+    cur = v; codeEl.classList.remove('msg'); codeEl.textContent = v; $('.js-due').hidden = $('.acts').hidden = $('.js-share-tip').hidden = $('.steps').hidden = $('.newbie').hidden = false;
+    $('.js-keep').textContent = '이 페이지를 다시 열어도 같은 번호가 보여요';
+    try { localStorage.setItem(KEY, v); } catch (e) {}
+  };
+  $('.js-due').innerHTML = `<b>${dmd}까지</b> 등록해 주세요`;
+  const reveal = () => { $('.js-get').hidden = true; $('.js-ticket').hidden = false; };
+  const copy = async () => {
+    if (!cur) return false;
+    try { await navigator.clipboard.writeText(cur); return true; }
+    catch (e) { const r = document.createRange(); r.selectNodeContents(codeEl); const s = getSelection(); s.removeAllRanges(); s.addRange(r); try { return document.execCommand('copy'); } catch (e2) { return false; } }
+  };
+  // 복사 버튼은 두지 않음(「지금 등록하기」가 복사까지 함). 번호를 눌러도 복사되게만 둠
+  codeEl.addEventListener('click', async () => { if (cur && await copy()) toast('번호를 복사했어요'); });
+  // 새 탭으로 클리포를 열고, 이 페이지(번호)는 원래 탭에 그대로 남는다
+  openBtn.addEventListener('click', () => { copy().then(ok => ok && toast('번호를 복사했어요')); gtag('event', 'expo_open_clipo', { expo: EXPO.name }); });
+  // 나중에 등록할 사람: 휴대폰 공유 창(카카오톡 나와의 채팅 · 메일 · 문자)으로 나에게 보내기. 공유 창이 없으면 안내 문구 복사
+  $('.js-share').addEventListener('click', async () => {
+    if (!cur) return;
+    const text = `[클리포] ${EXPO.name} 쿠폰 번호 ${cur}
+${dmd}까지 등록 · 등록한 날부터 2주 동안 매일 AI 크레딧 200개
+등록: clipo.ai 로그인 → 오른쪽 위 내 이름 → 이용권 관리 → 쿠폰 번호 입력
+처음 가입했다면 교사 인증이 끝난 뒤에 등록할 수 있어요
+https://clipo.ai/`;
+    gtag('event', 'expo_share', { expo: EXPO.name });
+    if (navigator.share) {
+      try { await navigator.share({ title: '클리포 박람회 쿠폰', text }); toast('보냈어요'); return; }
+      catch (e) { if (e.name === 'AbortError') return; }   // 공유 창을 닫은 경우는 안내 없음
+    }
+    // 공유 창이 없는 곳(PC · 일부 앱 안 브라우저): 안내 문구를 통째로 복사해 붙여 넣게
+    let ok = false;
+    try { await navigator.clipboard.writeText(text); ok = true; } catch (e) {}
+    toast(ok ? '쿠폰 안내를 복사했어요' : '화면을 캡처해 두세요');
+  });
+
+  let dev = null; try { dev = localStorage.getItem('expo_dev'); } catch (e) {}
+  if (!dev) { dev = (crypto.randomUUID ? crypto.randomUUID() : Date.now() + '-' + Math.random().toString(36).slice(2)).replace(/[^A-Za-z0-9-]/g, ''); try { localStorage.setItem('expo_dev', dev); } catch (e) {} }
+  const load = () => {
+    if (EXPO.mode === 'code') { EXPO.code ? showCode(EXPO.code) : msg('준비 중이에요'); return; }
+    if (!EXPO.api) { msg('준비 중이에요'); return; }
+    msg('번호를 준비하고 있어요');
+    fetch(EXPO.api + '?id=' + encodeURIComponent(dev) + '&expo=' + encodeURIComponent(EXPO.name))
+      .then(r => r.json()).then(j => {
+        if (j.ok) return showCode(j.code);
+        if (j.err === 'soldout' || j.err === 'empty') { msg('준비한 쿠폰이 모두 나갔어요'); $('.js-keep').textContent = '이용권 없이도 클리포는 매일 무료로 쓸 수 있어요.'; return; }
+        throw new Error(j.err);
+      }).catch(() => { msg('번호를 못 불러왔어요'); $('.js-retry').hidden = false; });
+  };
+  $('.js-retry button').addEventListener('click', () => { $('.js-retry').hidden = true; load(); });
+
+  // 처음 화면은 늘 버튼. 번호는 버튼을 누른 사람에게만 나간다(들어와 보기만 한 사람에게 번호를 쓰지 않음)
+  // 이 기기에서 이미 받은 번호가 있으면 버튼 이름만 바뀌고, 누르면 새 번호가 아니라 그 번호를 다시 보여 준다
+  if (saved) cta.textContent = '받은 쿠폰 번호 보기';
+  cta.addEventListener('click', e => {
+    e.preventDefault(); reveal();
+    if (saved) { showCode(saved); gtag('event', 'expo_code_again', { expo: EXPO.name }); return; }
+    gtag('event', 'expo_coupon_click', { expo: EXPO.name, mode: EXPO.mode }); load();
+  });
+})();
+</script>
+</body>
+</html>
