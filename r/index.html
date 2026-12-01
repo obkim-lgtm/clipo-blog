@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="no-referrer">
+<title>CLIPO로 이동 중</title>
+<style>
+  :root { color-scheme: light; }
+  body { margin: 0; background: #F5F7FB; font-family: Pretendard, 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif; color: #0F1B3D; }
+  main { max-width: 420px; margin: 18vh auto 0; padding: 0 16px; text-align: center; }
+  p { font-size: 16px; line-height: 1.6; margin: 0 0 20px; }
+  a { display: inline-flex; align-items: center; justify-content: center; line-height: 1; vertical-align: middle; padding: 14px 28px; border-radius: 12px; background: #416BFF; color: #fff; font-size: 16px; font-weight: 700; text-decoration: none; }
+</style>
+</head>
+<body>
+<main>
+  <p>CLIPO로 이동하고 있어요.</p>
+  <a id="go" href="https://clipo.ai/">바로 이동하기</a>
+</main>
+<script>
+/*
+ * CLIPO 메일(Gmail 키트) 클릭 이동 페이지 — guide.clipo.ai/r/ 에 올려 쓴다.
+ * 메일 링크: /r/?i=<받는 사람 ID>&c=<캠페인>&w=<키트 웹 앱 주소>&u=<원래 주소>
+ * 1) 웹 앱에 클릭을 기록(sendBeacon) 2) 원래 주소로 바로 넘긴다.
+ * 넘겨 줄 주소는 CLIPO · 구글폼 · 유튜브만 허용(다른 사이트로 넘기는 데 쓰이지 않게). 키트의 safeDestination과 같은 규칙.
+ */
+(function () {
+  var q = new URLSearchParams(location.search);
+  var allowed = /^https:\/\/(([\w-]+\.)*clipo\.ai|forms\.gle|docs\.google\.com|(www\.)?youtube\.com|youtu\.be)(?=[\/?#]|$)/i;
+  var dest = q.get('u') || '';
+  if (!allowed.test(dest)) dest = 'https://clipo.ai/';
+  document.getElementById('go').href = dest;
+  var hook = q.get('w') || '';
+  var id = q.get('i') || '';
+  if (/^https:\/\/script\.google\.com\/[\w\/.-]+\/exec$/.test(hook) && /^[\w-]{10,40}$/.test(id)) {
+    var log = hook + '?a=c&i=' + encodeURIComponent(id) + '&c=' + encodeURIComponent(q.get('c') || '') + '&u=' + encodeURIComponent(dest);
+    try {
+      if (!(navigator.sendBeacon && navigator.sendBeacon(log))) fetch(log, {method: 'POST', mode: 'no-cors', keepalive: true});
+    } catch (e) {}
+  }
+  location.replace(dest);
+})();
+</script>
+</body>
+</html>
