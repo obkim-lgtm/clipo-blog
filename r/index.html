@@ -22,7 +22,7 @@
 <script>
 /*
  * CLIPO 메일(Gmail 키트) 클릭 이동 페이지 — guide.clipo.ai/r/ 에 올려 쓴다.
- * 메일 링크: /r/?i=<받는 사람 ID>&c=<캠페인>&w=<키트 웹 앱 주소>&u=<원래 주소>
+ * 메일 링크: /r/?i=<받는 사람 ID>&g=<캠페인>&w=<키트 웹 앱 주소>&u=<원래 주소>
  * 1) 웹 앱에 클릭을 기록(sendBeacon) 2) 원래 주소로 바로 넘긴다.
  * 넘겨 줄 주소는 CLIPO · 구글폼 · 유튜브만 허용(다른 사이트로 넘기는 데 쓰이지 않게). 키트의 safeDestination과 같은 규칙.
  */
@@ -35,7 +35,7 @@
   var hook = q.get('w') || '';
   var id = q.get('i') || '';
   if (/^https:\/\/script\.google\.com\/[\w\/.-]+\/exec$/.test(hook) && /^[\w-]{10,40}$/.test(id)) {
-    var log = hook + '?a=c&i=' + encodeURIComponent(id) + '&c=' + encodeURIComponent(q.get('c') || '') + '&u=' + encodeURIComponent(dest);
+    var log = hook + '?a=c&i=' + encodeURIComponent(id) + '&g=' + encodeURIComponent(q.get('g') || q.get('c') || '') + '&u=' + encodeURIComponent(dest);
     try {
       if (!(navigator.sendBeacon && navigator.sendBeacon(log))) fetch(log, {method: 'POST', mode: 'no-cors', keepalive: true});
     } catch (e) {}
