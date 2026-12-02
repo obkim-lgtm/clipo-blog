@@ -238,8 +238,8 @@ if (!EXPO.name) location.replace('../');   // 목록에 없는 주소 = 박람�
   $('.js-name').textContent = EXPO.name + ' 방문 혜택';
 
   if (ended) {
-    $('.js-head').innerHTML = `${EXPO.name} 쿠폰 받기 기간이<br>끝났어요`;
-    $('.js-sub').innerHTML = `쿠폰은 박람회 기간(${period})에만 받을 수 있었어요.<br>이용권 없이도 클리포는 매일 무료로 쓸 수 있어요.`;
+    $('.js-head').innerHTML = '쿠폰 받기 기간이<br>끝났어요';
+    $('.js-sub').innerHTML = `쿠폰은 박람회 기간 ${period}에만 받을 수 있었어요.<br>이용권 없이도 클리포는 매일 무료로 쓸 수 있어요.`;
     $('.js-when').textContent = '첫 6개월 매일 AI 크레딧 50개 · 이후 매일 10개';
     Object.assign(cta, { textContent: '무료로 시작하기', href: 'https://clipo.ai/', target: '_blank', rel: 'noopener' });
     return;
@@ -247,7 +247,7 @@ if (!EXPO.name) location.replace('../');   // 목록에 없는 주소 = 박람�
   $('.js-sub').innerHTML = EXPO.mode === 'link'
     ? '로그인하고 시작일만 고르면 바로 등록돼요.'
     : '번호를 받아 클리포에 등록하면 그날부터 2주예요.';
-  $('.js-when').textContent = f ? `박람회 기간(${period})에만 받을 수 있어요` : `${md}까지 받을 수 있어요`;
+  $('.js-when').textContent = f ? `${period}에만 받을 수 있어요` : `${md}까지 받을 수 있어요`;
   if (saved && Date.now() > d.getTime()) $('.js-when').textContent = `받은 번호는 ${dmd}까지 등록할 수 있어요`;   // 박람회 뒤 다시 들른 사람
   if (before) {   // 박람회 전: 버튼은 꺼진 채로 보여 주고 언제 받는지만 알림
     cta.setAttribute('aria-disabled', 'true'); cta.addEventListener('click', e => e.preventDefault());
