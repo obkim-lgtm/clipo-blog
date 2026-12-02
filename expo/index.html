@@ -37,6 +37,7 @@ p{margin:0}
 .btn:hover{background:var(--blue-d)}
 .btn-w{background:#fff;color:var(--deep);border:0;padding:18px 30px;font-size:18px}
 .btn-w:hover{transform:translateY(-1px)}
+.btn-w[aria-disabled=true]{opacity:.55;cursor:default;transform:none}
 .btn-o{background:#fff;color:var(--blue);border:1px solid var(--blue-bd);padding:9px 14px;font-size:14px;font-weight:600}
 
 /* 헤더 = 가이드 사이트와 같은 모양 */
@@ -207,6 +208,7 @@ p{margin:0}
 <script>
 /* ===== 박람회마다 여기만 바꾼다 =====
    name  : 박람회 이름
+   from  : 쿠폰 번호 받기 시작일(박람회 첫날). 그전에는 버튼이 꺼진 채 「박람회 기간에 받을 수 있어요」
    until : 쿠폰 번호 받기 마감일(이날까지). 지나면 새로 받기는 끝(이미 받은 기기는 등록 마감까지 번호를 계속 보여 줌)
    due   : 쿠폰 등록 마감일(이날까지) = 백오피스 쿠폰의 등록 기한과 같게. 현장에서 처음 가입한 선생님은
            교사 인증이 끝나야 등록할 수 있어서 받기 마감보다 넉넉하게 둔다. 지나면 페이지가 「기간이 끝났어요」로 바뀐다
@@ -218,8 +220,9 @@ p{margin:0}
    url   : mode 'link' · 'form'일 때 버튼이 가는 곳 */
 const EXPO = {
   name: '2026 경남 에듀테크',      // 박람회 12/14(월) · 15(화)
-  until: '2026-12-16',             // 끝나고 다음 날(수)까지 받기
-  due: '2026-12-23',               // 등록은 한 주 더(교사 인증 대기). 백오피스 등록 기한도 12/23으로
+  from: '2026-12-14',              // 받기는 박람회 이틀만(12-02 올립: 부스에서 그 자리에서 받고 등록)
+  until: '2026-12-15',
+  due: '2026-12-31',               // 등록 마감(12-02 올립). 놓친 사람도 이 기기에서 받은 번호를 이날까지 다시 볼 수 있음. 백오피스 등록 기한도 12/31로
   mode: 'sheet',
   api: '',                         // ← 앱스 스크립트 웹 앱 주소(…/exec)를 넣을 것
   code: '',
@@ -231,6 +234,9 @@ const EXPO = {
   const day = s => new Date(s + 'T23:59:59+09:00');
   const fmt = d => `${d.getMonth()+1}월 ${d.getDate()}일(${'일월화수목금토'[d.getDay()]})`;
   const d = day(EXPO.until), md = fmt(d), dmd = fmt(day(EXPO.due || EXPO.until));
+  const f = EXPO.from ? new Date(EXPO.from + 'T00:00:00+09:00') : null;
+  const period = f ? (f.getMonth() === d.getMonth() ? `${fmt(f)} ~ ${d.getDate()}일(${'일월화수목금토'[d.getDay()]})` : `${fmt(f)} ~ ${md}`) : `${md}까지`;
+  const before = f && Date.now() < f.getTime();
   const KEY = 'expo_code_' + EXPO.name;
   let saved = null; try { saved = localStorage.getItem(KEY); } catch (e) {}
   // 받기 마감이 지나도 이 기기에서 이미 받은 번호는 등록 마감까지 다시 볼 수 있다
@@ -240,7 +246,7 @@ const EXPO = {
 
   if (ended) {
     $('.js-head').innerHTML = `${EXPO.name} 쿠폰 받기 기간이<br>끝났어요`;
-    $('.js-sub').innerHTML = `${md}까지 받을 수 있었어요.<br>이용권 없이도 클리포는 매일 무료로 쓸 수 있어요.`;
+    $('.js-sub').innerHTML = `쿠폰은 박람회 기간(${period})에만 받을 수 있었어요.<br>이용권 없이도 클리포는 매일 무료로 쓸 수 있어요.`;
     $('.js-when').textContent = '첫 6개월 매일 AI 크레딧 50개 · 이후 매일 10개';
     Object.assign(cta, { textContent: '무료로 시작하기', href: 'https://clipo.ai/', target: '_blank', rel: 'noopener' });
     return;
@@ -248,7 +254,12 @@ const EXPO = {
   $('.js-sub').innerHTML = EXPO.mode === 'link'
     ? '로그인하고 시작일만 고르면 바로 등록돼요.'
     : '번호를 받아 클리포에 등록하면 그날부터 2주예요.';
-  $('.js-when').textContent = `${md}까지 받을 수 있어요`;
+  $('.js-when').textContent = f ? `박람회 기간(${period})에만 받을 수 있어요` : `${md}까지 받을 수 있어요`;
+  if (saved && Date.now() > d.getTime()) $('.js-when').textContent = `받은 번호는 ${dmd}까지 등록할 수 있어요`;   // 박람회 뒤 다시 들른 사람
+  if (before) {   // 박람회 전: 버튼은 꺼진 채로 보여 주고 언제 받는지만 알림
+    cta.setAttribute('aria-disabled', 'true'); cta.addEventListener('click', e => e.preventDefault());
+    return;
+  }
 
   if (EXPO.mode === 'link' || EXPO.mode === 'form') {
     Object.assign(cta, { textContent: '쿠폰 받기', href: EXPO.url, target: '_blank', rel: 'noopener' });
