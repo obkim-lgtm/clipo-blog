@@ -139,9 +139,9 @@ p{margin:0}
 <section class="hero"><div class="wrap hero-in">
   <div>
     <span class="ev">박람회 방문 혜택</span>
-    <h1>지금 진행 중인<br>박람회가 없어요</h1>
+    <h1 class="js-h">지금 진행 중인<br>박람회가 없어요</h1>
     <p class="sub">박람회 쿠폰은 박람회 기간에 부스에서 안내하는 주소로 받을 수 있어요.<br>클리포는 이용권 없이도 매일 무료로 쓸 수 있어요.</p>
-    <div class="get">
+    <div class="get js-get">
       <a class="btn-w" href="https://clipo.ai/" target="_blank" rel="noopener">무료로 시작하기</a>
       <span class="when">첫 6개월 매일 AI 크레딧 50개 · 이후 매일 10개</span>
     </div>
@@ -153,5 +153,19 @@ p{margin:0}
 </div></section>
 
 <footer class="ftr">© 2026. Datadriven Inc.<a href="../">클리포 가이드</a><a href="https://clipo.ai" target="_blank" rel="noopener">CLIPO 바로가기 ↗</a></footer>
+<script src="expos.js"></script>
+<script>
+/* 부스 인쇄물 QR은 이 주소 하나로 고정(12-02 올립). 오늘이 받기 기간(from~until)인 박람회가 하나면 그 박람회 페이지로 보내고,
+   여럿이면 고르게, 없으면 「진행 중인 박람회가 없어요」. 박람회 목록 = expos.js */
+(function(){
+  const now = Date.now();
+  const on = (window.EXPOS || []).filter(x => now >= new Date(x.from + 'T00:00:00+09:00').getTime() && now <= new Date(x.until + 'T23:59:59+09:00').getTime());
+  if (on.length === 1) { location.replace(on[0].slug + '/'); return; }
+  if (on.length > 1) {
+    document.querySelector('.js-h').innerHTML = '어느 박람회에서<br>오셨어요?';
+    document.querySelector('.js-get').innerHTML = on.map(x => `<a class="btn-w" href="${x.slug}/">${x.name}</a>`).join('');
+  }
+})();
+</script>
 </body>
 </html>

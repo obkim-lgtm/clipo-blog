@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <!-- 박람회 페이지(guide.clipo.ai/expo/gyeongnam2026/ · 2026 경남 에듀테크) — build.py가 만들지 않는 독립 페이지. 올립이 직접 관리.
-     박람회마다 폴더를 따로 만든다. 바꿀 것은 맨 아래 <script>의 EXPO 한 곳뿐. 배경 · 결정 = clipo_expo_coupon/context.md
+     박람회마다 폴더를 따로 만들지만 파일은 모두 같다. 박람회 정보는 ../expos.js. 배경 · 결정 = clipo_expo_coupon/context.md
      CSP는 build.py와 같은 값 + connect-src에 구글 앱스 스크립트(번호 배분기) 두 곳 -->
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com; style-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net; font-src 'self' data: https://cdn.jsdelivr.net; img-src 'self' data: https://*.google-analytics.com https://www.googletagmanager.com; connect-src 'self' https://script.google.com https://script.googleusercontent.com https://*.google-analytics.com https://*.analytics.google.com https://www.googletagmanager.com; media-src 'self'; frame-src https://www.youtube.com https://www.youtube-nocookie.com; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
 <meta name="referrer" content="strict-origin-when-cross-origin">
@@ -206,33 +206,23 @@ p{margin:0}
 
 <footer class="ftr">© 2026. Datadriven Inc.<a href="../../">클리포 가이드</a><a href="https://clipo.ai" target="_blank" rel="noopener">CLIPO 바로가기 ↗</a></footer>
 
+<script src="../expos.js"></script>
 <script>
-/* ===== 박람회마다 폴더를 하나씩 만든다(expo/<박람회>/index.html) =====
-   주소가 박람회마다 달라야 다른 박람회 쿠폰이 섞이지 않는다(12-02 올립). 새 박람회 = 이 폴더를 복사 → 아래 값 · 새 시트 주소만 바꿈
-   영상 · 사진은 expo/ 바로 아래 것을 같이 쓴다
-   name  : 박람회 이름
-   from  : 쿠폰 번호 받기 시작일(박람회 첫날). 그전에는 버튼이 꺼진 채 「박람회 기간에 받을 수 있어요」
-   until : 쿠폰 번호 받기 마감일(이날까지). 지나면 새로 받기는 끝(이미 받은 기기는 등록 마감까지 번호를 계속 보여 줌)
-   due   : 쿠폰 등록 마감일(이날까지) = 백오피스 쿠폰의 등록 기한과 같게. 현장에서 처음 가입한 선생님은
-           교사 인증이 끝나야 등록할 수 있어서 받기 마감보다 넉넉하게 둔다. 지나면 페이지가 「기간이 끝났어요」로 바뀐다
-   mode  : 'sheet' = 구글 시트 번호 배분기(앱스 스크립트)가 「쿠폰 번호 받기」를 누른 사람에게 번호를 하나씩 순서대로 줌
-                     (같은 번호가 두 사람에게 가지 않음. 설치 · 시트 모양 = clipo_expo_coupon/apps_script/Code.gs 맨 위)
-           'code'  = 공용 코드 하나를 모두에게 · 'link' = 쿠폰 링크(개발 뒤, 로그인하면 바로 등록) · 'form' = 이메일 남기기(옛 방식)
-   api   : mode 'sheet'일 때 앱스 스크립트 웹 앱 주소(…/exec)
-   code  : mode 'code'일 때 보여 줄 코드
-   url   : mode 'link' · 'form'일 때 버튼이 가는 곳 */
-const EXPO = {
-  name: '2026 경남 에듀테크',      // 박람회 12/14(월) · 15(화)
-  from: '2026-12-14',              // 받기는 박람회 이틀만(12-02 올립: 부스에서 그 자리에서 받고 등록)
-  until: '2026-12-15',
-  due: '2026-12-31',               // 등록 마감(12-02 올립). 놓친 사람도 이 기기에서 받은 번호를 이날까지 다시 볼 수 있음. 백오피스 등록 기한도 12/31로
-  mode: 'sheet',
-  api: 'https://script.google.com/macros/s/AKfycbyKLxC4Vmdupd7p21Y1xkQz2uJiafYGXd3Cl-6nRT-ff2cpjHwz8sDpfanmfUQV8uOStA/exec',   // 시트 「박람회 쿠폰 번호 · 2026 경남 에듀테크」
-  code: '',
-  url: ''
-};
+/* ===== 박람회 쿠폰 페이지 — 모든 박람회가 똑같은 이 파일을 쓴다 =====
+   어느 박람회인지는 주소(expo/<slug>/)로 알고, 이름 · 기간은 ../expos.js 목록에서 읽는다.
+   새 박람회 = py -3 clipo_blog/tools/new_expo.py (목록 한 줄 + 이 파일을 복사한 폴더). 이 파일은 고치지 않는다
+   주소가 박람회마다 달라야 다른 박람회 쿠폰이 섞이지 않는다(12-02 올립). 영상 · 사진은 expo/ 바로 아래 것을 같이 쓴다
+   mode  : 'sheet' = 앱스 스크립트(번호 배분기)가 「쿠폰 번호 받기」를 누른 사람에게 번호를 하나씩 순서대로 줌
+                     (같은 번호가 두 사람에게 가지 않음. 시트 탭 이름 = slug. 설치 = clipo_expo_coupon/apps_script/Code.gs 맨 위)
+           'code' = 공용 코드 하나를 모두에게(목업 등) · 'link' = 쿠폰 링크(개발 뒤) · 'form' = 이메일 남기기(옛 방식)
+   window.EXPO_LOCAL 이 있으면 그 값을 덮어쓴다(사내 목업 사본이 예시 번호를 보여 줄 때) */
+const SLUG = (location.pathname.match(/\/expo\/([a-z0-9]+)\/?/) || [])[1] || '';
+const EXPO = Object.assign({ mode: 'sheet', api: window.EXPO_API || '', code: '', url: '' },
+  (window.EXPOS || []).find(x => x.slug === SLUG) || {}, window.EXPO_LOCAL || {});
+if (!EXPO.name) location.replace('../');   // 목록에 없는 주소 = 박람회 안내(/expo/)로
 
 (function(){
+  if (!EXPO.name) return;
   const $ = s => document.querySelector(s);
   const day = s => new Date(s + 'T23:59:59+09:00');
   const fmt = d => `${d.getMonth()+1}월 ${d.getDate()}일(${'일월화수목금토'[d.getDay()]})`;
@@ -316,7 +306,7 @@ https://clipo.ai/`;
     if (EXPO.mode === 'code') { EXPO.code ? showCode(EXPO.code) : msg('준비 중이에요'); return; }
     if (!EXPO.api) { msg('준비 중이에요'); return; }
     msg('번호를 준비하고 있어요');
-    fetch(EXPO.api + '?id=' + encodeURIComponent(dev) + '&expo=' + encodeURIComponent(EXPO.name))
+    fetch(EXPO.api + '?id=' + encodeURIComponent(dev) + '&expo=' + encodeURIComponent(EXPO.slug || SLUG))
       .then(r => r.json()).then(j => {
         if (j.ok) return showCode(j.code);
         if (j.err === 'soldout' || j.err === 'empty') { msg('준비한 쿠폰이 모두 나갔어요'); $('.js-keep').textContent = '이용권 없이도 클리포는 매일 무료로 쓸 수 있어요.'; return; }
