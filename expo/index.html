@@ -131,6 +131,9 @@ p{margin:0}
   .card .ph{min-height:190px}
   .vids{grid-template-columns:1fr 1fr}
 }
+/* 삼성 인터넷 다크 모드는 color-scheme만으로는 강제 어둡게를 안 끈다. 다크 전용 스타일(prefers-color-scheme: dark)이 있는 사이트는 그 스타일을 쓰므로,
+   다크에서도 밝은 색을 그대로 다시 적어 둔다(12-03 올립 휴대폰 QA) */
+@media (prefers-color-scheme:dark){html,body{background:#fff;color:#1f2333}.hdr,.ticket{background:#fff;color:#1f2333}}
 </style>
 </head>
 <body>
