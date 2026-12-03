@@ -74,7 +74,10 @@ p{margin:0}
 .code b.wait:before{content:"";display:inline-block;width:18px;height:18px;margin-right:10px;vertical-align:-4px;border:3px solid var(--blue-bd);border-top-color:var(--blue);border-radius:50%;animation:spin .8s linear infinite}
 @keyframes spin{to{transform:rotate(360deg)}}
 @media (prefers-reduced-motion:reduce){.code b.wait:before{animation-duration:2.4s}}
-.copy{flex:none;height:40px;padding:0 16px;border:1px solid var(--blue);background:#fff;color:var(--blue);font-size:15px}
+/* 번호 칸 밑에 붙은 「번호 복사」 줄(12-03 올립 D안) — 번호가 보일 때만 칸과 한 덩어리로 */
+.code.has-copy{border-radius:12px 12px 0 0;margin-bottom:0}
+.copy{display:flex;width:100%;height:46px;margin:0 0 14px;border:2px dashed var(--blue-bd);border-top:0;border-radius:0 0 12px 12px;background:#fff;color:var(--blue);font-size:15px}
+.copy:hover{background:var(--blue-bg)}
 .ticket .btn{width:100%}
 .due{margin:0 0 14px;font-size:15px;color:var(--ink-2)}
 .due b{color:var(--deep);font-size:17px}
@@ -129,7 +132,6 @@ p{margin:0}
   .get .btn-w,.ticket{max-width:none}
   .get .when{text-align:center}
   .code b{font-size:min(21px,4.8vw);letter-spacing:0}
-  .code{flex-wrap:wrap;padding:14px 12px}   /* 좁은 화면: 번호가 한 줄을 다 쓰면 복사 버튼은 아랫줄 가운데 */
   .sec{padding:40px 0}
   .sec-h h2{font-size:22px}
   .demo{grid-template-columns:1fr 1fr}
@@ -158,7 +160,8 @@ p{margin:0}
     </div>
     <div class="ticket js-ticket" hidden>
       <span class="lb">내 쿠폰 번호</span>
-      <div class="code"><b class="js-code" title="눌러서 복사"></b><button type="button" class="copy js-copy" hidden>복사</button></div>
+      <div class="code js-codebox"><b class="js-code" title="눌러서 복사"></b></div>
+      <button type="button" class="copy js-copy" hidden><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V6a2 2 0 0 1 2-2h9"/></svg>번호 복사</button>
       <p class="due js-due"></p>
       <div class="acts">
         <a class="btn js-open" href="https://clipo.ai/" target="_blank" rel="noopener">지금 등록하기</a>
@@ -276,9 +279,9 @@ if (!EXPO.name) location.replace('../');   // 목록에 없는 주소 = 박람�
   const codeEl = $('.js-code'), openBtn = $('.js-open'), toastEl = $('.js-toast');
   let cur = '', tt;
   const toast = m => { toastEl.textContent = m; toastEl.hidden = false; clearTimeout(tt); tt = setTimeout(() => toastEl.hidden = true, 2600); };
-  const msg = (m, wait) => { cur = ''; codeEl.classList.add('msg'); codeEl.classList.toggle('wait', !!wait); codeEl.textContent = m; $('.js-due').hidden = $('.acts').hidden = $('.js-share-tip').hidden = $('.steps').hidden = $('.newbie').hidden = $('.js-copy').hidden = true; };
+  const msg = (m, wait) => { cur = ''; codeEl.classList.add('msg'); codeEl.classList.toggle('wait', !!wait); codeEl.textContent = m; $('.js-due').hidden = $('.acts').hidden = $('.js-share-tip').hidden = $('.steps').hidden = $('.newbie').hidden = $('.js-copy').hidden = true; $('.js-codebox').classList.remove('has-copy'); };
   const showCode = v => {
-    cur = v; codeEl.classList.remove('msg', 'wait'); codeEl.textContent = v; $('.js-due').hidden = $('.acts').hidden = $('.js-share-tip').hidden = $('.steps').hidden = $('.newbie').hidden = $('.js-copy').hidden = false;
+    cur = v; codeEl.classList.remove('msg', 'wait'); codeEl.textContent = v; $('.js-due').hidden = $('.acts').hidden = $('.js-share-tip').hidden = $('.steps').hidden = $('.newbie').hidden = $('.js-copy').hidden = false; $('.js-codebox').classList.add('has-copy');
     $('.js-keep').textContent = '이 페이지를 다시 열어도 같은 번호가 보여요';
     try { localStorage.setItem(KEY, v); } catch (e) {}
   };

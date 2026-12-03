@@ -2,6 +2,11 @@
 // 다가오는 연수: title, date, dur, place, speaker, topic, form
 // 지난 연수:     title, date, tag(교과), speaker, topic, thumb, badge(영상·연수자료 제공 / 연수자료만 제공), materials(자료 링크)
 window.TRAININGS = [
+  { id: 't-2612-sci', title: '[12월] 과학과 실전 연수', date: '2026-12-22T19:00', dur: '90분',
+    place: 'Zoom 온라인 (신청 후 링크 발송)', speaker: '연성중학교 선생님',
+    topic: '클리포로 마감하는 생기부 - 세특,창체,행발 3종 세트',
+    form: 'https://forms.gle/ZfPsix1t2z5G4VZ5A' },
+
   { id: 'p-2611-eng', title: '[11월] 영어과 실전 연수', date: '2026-11-30', tag: '영어', speaker: '와우고 영어 선생님',
     topic: '설계부터 채점, 기록까지 : 클리포로 완성하는 평가 사이클', thumb: 'img/training/thumb_english_november.png', badge: '영상·연수자료 제공',
     materials: 'https://drive.google.com/drive/folders/1LW7L49xazU31Aup-2HRZE_hrm6BZrQcp?usp=drive_link' },
