@@ -8,8 +8,9 @@
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com; style-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net; font-src 'self' data: https://cdn.jsdelivr.net; img-src 'self' data: https://*.google-analytics.com https://www.googletagmanager.com; connect-src 'self' https://script.google.com https://script.googleusercontent.com https://*.google-analytics.com https://*.analytics.google.com https://www.googletagmanager.com; media-src 'self'; frame-src https://www.youtube.com https://www.youtube-nocookie.com; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<!-- 휴대폰 다크 모드에서 브라우저가 화면을 멋대로 검게 바꾸지 않게(12-03 올립 QA). 파란 첫 화면 · 흰 카드 그대로 -->
-<meta name="color-scheme" content="only light">
+<!-- 휴대폰 다크 모드에서 브라우저가 화면을 멋대로 검게 바꾸지 않게(12-03 올립 QA). 삼성 인터넷 · 크롬 자동 어둡게는 「only light」를 무시하기도 해서,
+     「다크도 직접 처리하는 페이지」라고 알려 강제 어둡게를 끄고(light dark), 색은 모두 직접 정해 둬 다크에서도 밝은 그대로 보인다 -->
+<meta name="color-scheme" content="light dark">
 <title>박람회 쿠폰 | 클리포</title>
 <script>window.dataLayer=window.dataLayer||[];window.gtag=function(){dataLayer.push(arguments);};
 if(!/^(localhost|127\.0\.0\.1|\[::1\])$/.test(location.hostname)){var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-DZBF275ZV0';document.head.appendChild(s);gtag('js',new Date());gtag('config','G-DZBF275ZV0');}</script>
@@ -24,9 +25,9 @@ if(!/^(localhost|127\.0\.0\.1|\[::1\])$/.test(location.hostname)){var s=document
 <meta property="og:image" content="https://guide.clipo.ai/expo/og.png">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard-gov.css" integrity="sha384-klXyWMjhBsc1T1Ep8bGAloOiKhy/97sHlSfndASeYaKd9dMP6lMT/Znzpq/iUnpk" crossorigin="anonymous">
 <style>
-:root{color-scheme:only light;--blue:#416bff;--blue-d:#365eef;--deep:#2c4fc9;--blue-bg:#eef3ff;--blue-bd:#c7d7fe;--ink:#1f2333;--ink-2:#3b3f4c;--mute:#6d7381;--line:#e8eaf0;--bg:#f7f8fc;--max:1080px}
+:root{color-scheme:light dark;--blue:#416bff;--blue-d:#365eef;--deep:#2c4fc9;--blue-bg:#eef3ff;--blue-bd:#c7d7fe;--ink:#1f2333;--ink-2:#3b3f4c;--mute:#6d7381;--line:#e8eaf0;--bg:#f7f8fc;--max:1080px}
 *{box-sizing:border-box}
-html{-webkit-text-size-adjust:100%}
+html{-webkit-text-size-adjust:100%;background:#fff;color:#1f2333}
 body{margin:0;background:#fff;color:var(--ink);font-family:'Pretendard GOV',-apple-system,sans-serif;font-size:16px;line-height:1.6;word-break:keep-all}
 a{color:inherit;text-decoration:none}
 img{display:block;max-width:100%}
