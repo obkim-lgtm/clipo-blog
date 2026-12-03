@@ -9,6 +9,8 @@
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>박람회 방문 혜택 | 클리포 가이드</title>
+<script>// 「나에게 보내기」 링크(#c=번호)로 열면 번호를 받아 두고 주소에서 지운다(GA에 번호가 남지 않게, GA보다 먼저)
+window.LINK_CODE=(location.hash.match(/^#c=([A-Za-z0-9_-]{6,64})$/)||[])[1]||'';if(window.LINK_CODE)history.replaceState(null,'',location.pathname+location.search);</script>
 <script>window.dataLayer=window.dataLayer||[];window.gtag=function(){dataLayer.push(arguments);};
 if(!/^(localhost|127\.0\.0\.1|\[::1\])$/.test(location.hostname)){var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-DZBF275ZV0';document.head.appendChild(s);gtag('js',new Date());gtag('config','G-DZBF275ZV0');}</script>
 <meta name="description" content="클리포 부스에 들러 주신 선생님께 드리는 혜택. 2주 동안 유료 이용권으로 매일 AI 크레딧 200개를 쓸 수 있어요.">
@@ -232,6 +234,9 @@ if (!EXPO.name) location.replace('../');   // 목록에 없는 주소 = 박람�
   const before = f && Date.now() < f.getTime();
   const KEY = 'expo_code_' + EXPO.name;
   let saved = null; try { saved = localStorage.getItem(KEY); } catch (e) {}
+  // 보낸 링크로 연 기기(PC 등)는 그 번호를 이 기기에서 받은 번호처럼 다룬다 → 바로 번호 카드
+  const fromLink = window.LINK_CODE || '';
+  if (fromLink) { saved = fromLink; try { localStorage.setItem(KEY, fromLink); } catch (e) {} }
   // 받기 마감이 지나도 이 기기에서 이미 받은 번호는 등록 마감까지 다시 볼 수 있다
   const ended = Date.now() > (saved ? day(EXPO.due || EXPO.until) : d).getTime();
   const cta = $('.js-cta');
@@ -284,11 +289,14 @@ if (!EXPO.name) location.replace('../');   // 목록에 없는 주소 = 박람�
   // 나중에 등록할 사람: 휴대폰 공유 창(카카오톡 나와의 채팅 · 메일 · 문자)으로 나에게 보내기. 공유 창이 없으면 안내 문구 복사
   $('.js-share').addEventListener('click', async () => {
     if (!cur) return;
-    const text = `[클리포] ${EXPO.name} 쿠폰 번호 ${cur}
+    // 번호를 칠 일이 없게: 링크를 열면(PC에서도) 번호 카드가 뜨고 「지금 등록하기」가 복사 + 클리포 열기를 한다
+    const link = location.origin + location.pathname + '#c=' + encodeURIComponent(cur);
+    const text = `[클리포] ${EXPO.name} 쿠폰 번호
+${cur}
 ${dmd}까지 등록 · 등록한 날부터 2주 동안 매일 AI 크레딧 200개
-등록: clipo.ai 로그인 → 오른쪽 위 내 이름 → 이용권 관리 → 쿠폰 번호 입력
-처음 가입했다면 교사 인증이 끝난 뒤에 등록할 수 있어요
-https://clipo.ai/`;
+아래 링크를 열고 「지금 등록하기」를 누르면 번호가 복사돼요. 클리포 이용권 관리에 붙여 넣으면 끝이에요
+${link}
+처음 가입했다면 교사 인증이 끝난 뒤에 등록할 수 있어요`;
     gtag('event', 'expo_share', { expo: EXPO.name });
     if (navigator.share) {
       try { await navigator.share({ title: '클리포 박람회 쿠폰', text }); toast('보냈어요'); return; }
@@ -323,6 +331,7 @@ https://clipo.ai/`;
     if (saved) { showCode(saved); gtag('event', 'expo_code_again', { expo: EXPO.name }); return; }
     gtag('event', 'expo_coupon_click', { expo: EXPO.name, mode: EXPO.mode }); load();
   });
+  if (fromLink) { reveal(); showCode(fromLink); gtag('event', 'expo_open_link', { expo: EXPO.name }); }
 })();
 </script>
 </body>
