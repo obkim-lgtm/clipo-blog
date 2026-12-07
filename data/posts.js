@@ -5,7 +5,7 @@ window.POSTS = [
   "type": "update",
   "date": "2026-12-07",
   "version": null,
-  "notice": null,
+  "notice": "https://clipo.ai/teachers/helps/notices/4X03YebvhkC_ELWGJ_KvsA",
   "title": "채점 근거가 답안의 어디를 보고 나왔는지 바로 보여요",
   "summary": "학생 [상세 보기]의 [인식 결과] 탭에서 AI가 채점 근거로 본 답안 부분이 점선으로 보여요. 채점 근거를 누르면 답안의 그 부분으로 이동하고, 답안의 점선을 누르면 연결된 근거로 이동해요.",
   "body": [
