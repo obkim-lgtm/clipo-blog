@@ -2,6 +2,10 @@
 // 다가오는 연수: title, date, dur, place, speaker, topic, form
 // 지난 연수:     title, date, tag(교과), speaker, topic, thumb, badge(영상·연수자료 제공 / 연수자료만 제공), materials(자료 링크)
 window.TRAININGS = [
+  { id: 't-2612-chn', title: '[12월] 중국어&한문과 실전 연수', date: '2026-12-17T19:00', dur: '90분',
+    place: 'Zoom 온라인 (신청 후 링크 발송)', speaker: '성남중학교 선생님',
+    topic: '중국어&한문과 서논술형 수행평가 설계부터 세특까지',
+    form: 'https://forms.gle/9Y5TNfTW3oDu75BW8' },
   { id: 't-2612-sci', title: '[12월] 과학과 실전 연수', date: '2026-12-22T19:00', dur: '90분',
     place: 'Zoom 온라인 (신청 후 링크 발송)', speaker: '연성중학교 선생님',
     topic: '클리포로 마감하는 생기부 - 세특,창체,행발 3종 세트',
