@@ -7,5 +7,4 @@
 window.EXPO_API = 'https://script.google.com/macros/s/AKfycbyKLxC4Vmdupd7p21Y1xkQz2uJiafYGXd3Cl-6nRT-ff2cpjHwz8sDpfanmfUQV8uOStA/exec';  // 번호 배분기 — 모든 박람회 공용, 시트 「박람회 쿠폰 번호」의 탭 = slug
 window.EXPOS = [
   { slug: 'gyeongnam2026', name: '2026 경남 에듀테크', from: '2026-12-14', until: '2026-12-15', due: '2026-12-31' },
-  { slug: 'test2026', name: '테스트 박람회', from: '2026-12-03', until: '2026-12-08', due: '2026-12-10' },
 ];
