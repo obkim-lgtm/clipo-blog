@@ -12,6 +12,14 @@
   // 글·영상마다 고유 주소(build.py가 post-<id>.html · video-<id>.html 을 만든다 — 공유 미리보기에 제목·그림이 따로 잡히게)
   var postUrl = function (id) { return 'post-' + id + '.html'; };
   var videoUrl = function (id, q) { return 'video-' + id + '.html' + (q ? '?' + q : ''); };
+  // 12-10 SEO(루카스): 영상 쪽 본문 = 요약 + 영상 순서대로 따라 하기(videos.js howto). build.py가 같은 HTML을 미리 넣는다(howto_html) — 고치면 둘 다
+  var howtoHtml = function (v) {
+    if (!v.howto) return '';
+    return '<h2 class="v-h">영상 순서대로 따라 하기</h2>' + (v.howtoIntro ? '<p>' + esc(v.howtoIntro) + '</p>' : '')
+      + '<ol class="v-steps">' + v.howto.map(function (s) { return '<li><b>' + esc(s[0]) + '</b><span>' + esc(s[1]) + '</span></li>'; }).join('') + '</ol>'
+      + (v.howtoNote ? '<p>' + esc(v.howtoNote) + '</p>' : '')
+      + '<p class="v-more">세특을 처음부터 끝까지 한 번에 보려면 <a href="seteuk-ai.html">세특 AI 작성법</a>을 읽어 보세요.</p>';
+  };
   var pageId = function (k) { return qs(k) || document.body.getAttribute('data-id'); };
   // 시작하기 재생목록(videos.js START) — 기능 탭 영상을 골라 이은 순서표
   var startList = function () { return (window.START || []).map(byId).filter(Boolean); };
@@ -375,13 +383,13 @@
     var vq = pageId('v'); if (window.ALIAS && ALIAS[vq]) vq = ALIAS[vq]; // 예전 시작하기 전용 주소 → 짝 영상
     var v = byId(vq) || { id: '', cat: 'start', title: '준비 중인 영상', dur: null, screen: '—' };
     var fromStart = qs('from') === 'start' || v.cat === 'start';
-    document.title = v.title + ' · 클리포 가이드';
+    document.title = (v.seo || v.title) + ' · 클리포 가이드'; // 검색 제목(seo)이 있으면 그것으로 — build.py와 같게
     if (v.id) document.body.setAttribute('data-share', videoUrl(v.id));
     $('#crumb').innerHTML = '<a href="learn.html">사용법</a> › <a href="learn.html">영상</a> › <a href="learn.html#' + v.cat + '">' + esc(CATS[v.cat].name) + '</a>';
     $('#player').innerHTML = playerInner(v, true); // 상세는 바로 재생 — 대표 이미지를 띄우지 않는다(잠깐 비쳐 옛 화면처럼 보임, 샐리 11-04)
     $('#v-title').textContent = v.title;
     $('#v-meta').innerHTML = '<span class="kind">' + esc(CATS[v.cat].name) + '</span><span>' + (v.dur ? esc(v.dur) : '준비 중') + '</span><span>관련 화면: ' + esc(v.screen) + '</span>';
-    $('#v-body').innerHTML = v.summary ? '<p>' + esc(v.summary) + '</p>' : '<p>영상 요약은 대본이 확정되면 들어가요.</p>';
+    $('#v-body').innerHTML = (v.summary ? '<p>' + esc(v.summary) + '</p>' : '<p>영상 요약은 대본이 확정되면 들어가요.</p>') + howtoHtml(v);
     // 같은 탭 재생목록 전체를 순서대로, 지금 보는 영상은 표시. 준비 중인 영상은 빼되 지금 영상은 남긴다
     // 시작하기에서 들어왔으면 시작하기 순서로(09-29)
     var rel = fromStart ? startList() : VIDEOS.filter(function (x) { return x.cat === v.cat && (x.dur || x.id === v.id); });
