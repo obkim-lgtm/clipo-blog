@@ -699,16 +699,116 @@ body[data-page=home] .band-bg:before{animation:drift 22s ease-in-out infinite}
 .feat:hover .tx b,.feat:hover .go{color:var(--blue)}
 @media (max-width:700px){.feat2{grid-template-columns:1fr}.feat{padding:16px 18px}}
 
-/* ---- 세특 AI 작성법(seteuk-ai.html, 12-10 SEO) — 글 쪽(.single) 틀에 안내 문서용 소제목 · 흐름 · 링크 줄 ---- */
+/* ---- 세특 AI 작성법(seteuk-ai.html) — 12-10 다시 만듦: 단계마다 CLIPO 화면을 HTML로 그린 예시 화면(.ui) + 캡션 ---- */
 .guide-doc .crumb{font-size:14px;color:var(--mute)}
+.guide-doc h1{margin-bottom:28px} /* 12-10 올립: 제목과 본문 카드 사이가 붙어 보임 */
 .guide-doc .crumb a{color:var(--mute)}
 .guide-doc .crumb a:hover{color:var(--blue)}
-.guide-doc .body h2{font-size:21px;font-weight:800;margin:36px 0 10px;color:var(--ink);scroll-margin-top:80px;word-break:keep-all}
-.guide-doc .body ol li,.guide-doc .body ul li{margin-bottom:8px}
-.guide-doc .body ol.flow{list-style:none;padding:0;margin:0 0 8px;display:flex;flex-wrap:wrap;gap:8px;counter-reset:fl}
-.guide-doc .body ol.flow li{counter-increment:fl;margin:0;padding:8px 14px;border-radius:999px;background:var(--blue-bg);color:var(--ink);font-size:15px;font-weight:600}
+.guide-doc .body h2{font-size:21px;font-weight:800;margin:40px 0 14px;color:var(--ink);scroll-margin-top:80px;word-break:keep-all}
+.guide-doc .body .flow a,.guide-doc .body a.chip{text-decoration:none;color:inherit}
+.guide-doc .flow-row{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px}
+.guide-doc .body ol.flow{list-style:none;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:8px;counter-reset:fl}
+.guide-doc .body ol.flow li{counter-increment:fl;margin:0;padding:8px 14px;border-radius:999px;background:var(--blue-bg);color:var(--ink);font-size:15px;font-weight:600;display:inline-flex;align-items:center;justify-content:center;line-height:1;vertical-align:middle}
 .guide-doc .body ol.flow li::before{content:counter(fl);display:inline-flex;align-items:center;justify-content:center;line-height:1;vertical-align:middle;width:20px;height:20px;margin-right:8px;border-radius:999px;background:var(--blue);color:#fff;font-size:12px}
-.guide-doc .sv-links{display:flex;flex-wrap:wrap;gap:8px;margin-top:4px}
+.guide-doc .body ol.flow li:hover{background:#e2eaff}
+.guide-doc .sv-links{display:flex;flex-wrap:wrap;gap:8px;margin:0}
 .guide-doc .sv-links:empty{display:none}
 .guide-doc .sv-links .chip i{font-style:normal;color:var(--mute);margin-left:4px}
 .guide-doc .faq-more{margin-top:12px;font-size:15px}
+.guide-doc .res{margin:32px 0 0;padding:16px 18px;border-radius:12px;background:var(--bg);display:flex;flex-direction:column;gap:10px} /* 12-10 올립: 단계마다 흩어진 영상 · 매뉴얼을 4단계 끝 한 곳으로 */
+.guide-doc .res>b{font-size:16px;color:var(--ink)}
+.guide-doc .faq-sec,.guide-doc .more-sec{margin:44px 0 0;scroll-margin-top:80px}
+.guide-doc .faq-sec h2,.guide-doc .more-sec h2{font-size:21px;font-weight:800;margin:0 0 14px;color:var(--ink);word-break:keep-all}
+.guide-doc .more-sec .alt{background:#fff;box-shadow:var(--sh)}
+/* 단계 바로 가기(12-10 올립: 칩은 순서 · 이동 버튼으로 안 느껴짐) — 같은 크기 네 칸 + 사이 화살표 + 「바로 가기 ↓」 */
+.guide-doc .body ol.stepnav{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
+.guide-doc .body ol.stepnav li{margin:0;position:relative}
+.guide-doc .body ol.stepnav li:not(:last-child)::after{content:"";position:absolute;right:-14px;top:50%;width:8px;height:8px;border:solid var(--mute);border-width:2px 2px 0 0;transform:translateY(-50%) rotate(45deg)}
+.guide-doc .body ol.stepnav a{display:flex;flex-direction:column;gap:6px;height:100%;padding:14px 14px 12px;border:1px solid var(--line-2);border-radius:12px;background:#fff;color:var(--ink);text-decoration:none;transition:border-color .12s,box-shadow .12s}
+.guide-doc .body ol.stepnav a:hover{border-color:var(--blue);box-shadow:0 8px 20px -12px rgba(65,107,255,.5)}
+.guide-doc .stepnav .sn{display:inline-flex;align-items:center;gap:6px;font-size:14px;font-weight:600;color:var(--blue)}
+.guide-doc .stepnav .sn i{font-style:normal;display:inline-flex;align-items:center;justify-content:center;line-height:1;width:22px;height:22px;border-radius:999px;background:var(--blue);color:#fff;font-size:13px}
+.guide-doc .stepnav b{font-size:16px;line-height:1.35;word-break:keep-all}
+.guide-doc .stepnav .go{margin-top:auto;font-size:14px;color:var(--mute)}
+.guide-doc .stepnav a:hover .go{color:var(--blue)}
+@media (max-width:600px){.guide-doc .body ol.stepnav{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.guide-doc .body ol.stepnav li::after{display:none}}
+.guide-doc .faq-sec + .cta-box{margin-top:32px}
+.sec .go-card{margin:0 0 18px} /* 사용법 탭 생기부 구역 머리 아래 → 세특 AI 작성법(12-10) */
+.sec .go-card[data-cat=record]{background:var(--t-record)} /* 12-10 올립: 구역 색(생기부 주황)에 맞춤 */
+.sec .go-card[data-cat=record] .ico{color:var(--i-record)}
+.sec .go-card[data-cat=record] .go-more{color:#b8541c}
+.sec .go-card[data-cat=record]:hover{box-shadow:0 10px 24px -14px rgba(238,122,58,.6)}
+.guide-doc .step{margin-top:8px}
+.guide-doc .step h2{display:flex;align-items:center;gap:10px}
+.guide-doc .step h2 .no{display:inline-flex;align-items:center;justify-content:center;line-height:1;width:28px;height:28px;flex:none;border-radius:999px;background:var(--blue);color:#fff;font-size:15px;font-weight:700}
+.guide-doc .step .cap{margin:14px 0 10px;font-size:16px;line-height:1.7}
+.guide-doc .tip{background:var(--bg);border-radius:12px;padding:0 16px;margin:0 0 8px}
+.guide-doc .tip summary{cursor:pointer;padding:12px 0;font-size:15px;font-weight:600;color:var(--ink)}
+.guide-doc .tip>div{padding:0 0 14px;font-size:15px;line-height:1.7}
+.guide-doc .alt-cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.guide-doc .alt{background:var(--bg);border-radius:12px;padding:16px;display:flex;flex-direction:column;gap:6px}
+.guide-doc .alt b{font-size:16px;color:var(--ink)}
+.guide-doc .alt>span{font-size:15px;line-height:1.6;flex:1}
+.guide-doc .alt .sv-links{margin-top:6px}
+.guide-doc .alt .chip{white-space:normal;text-align:left;line-height:1.4;border-radius:10px;justify-content:flex-start;width:100%}
+@media (max-width:700px){.guide-doc .alt-cards{grid-template-columns:1fr}}
+/* 예시 화면: CLIPO 디자인(바탕 #f2f4f8 · 파랑 #416bff · 선 #dde1e8)을 작게. 진짜 글자라 검색엔진이 읽고, 좁은 폭에선 칸이 아래로 쌓인다 */
+.guide-doc figure.ui{margin:0;border:1px solid var(--line-2);border-radius:12px;overflow:hidden;background:#f2f4f8;font-size:14px;line-height:1.55;color:#222631;container-type:inline-size}
+.ui-tabs{display:flex;gap:18px;padding:0 16px;background:#fff;border-bottom:1px solid #dde1e8;overflow:hidden;white-space:nowrap}
+.ui-tabs span{padding:11px 0 9px;font-size:13px;color:#6d7381;border-bottom:2px solid transparent}
+.ui-tabs span.on{color:#416bff;border-bottom-color:#416bff}
+.ui-body{padding:14px;display:flex;flex-direction:column;gap:10px}
+.ui-split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px;padding:14px}
+.ui-pane,.ui-card{background:#fff;border:1px solid #dde1e8;border-radius:10px;padding:12px 14px;display:flex;flex-direction:column;gap:8px;min-width:0}
+.guide-doc .body figure.ui p{margin:0}
+.ui-seg{display:inline-flex;align-self:flex-start;border:1px solid #dde1e8;border-radius:8px;overflow:hidden}
+.ui-seg span{padding:5px 10px;font-size:13px;color:#6d7381}
+.ui-seg span.on{background:#eef3ff;color:#416bff;font-weight:600}
+.ui-q{font-weight:600}
+.ui-ans{background:#f7f8fa;border-radius:8px;padding:8px 10px;color:#3b3f4c}
+.ui-h,.ui-title{font-weight:700}
+.ui-title{font-size:15px}
+.ui-el{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap}
+.ui-lv{display:inline-flex;gap:4px}
+.ui-lv i{font-style:normal;min-width:30px;padding:3px 0;text-align:center;border:1px solid #dde1e8;border-radius:6px;font-size:13px;color:#6d7381}
+.ui-lv i.on{background:#4b5563;border-color:#4b5563;color:#fff}
+.ui-sum{background:#eef3ff;border-radius:8px;padding:10px 12px;color:#3b3f4c}
+.ui-sum b{display:block;color:#416bff;font-size:13px;margin-bottom:4px}
+.ui-btn{display:inline-flex;align-items:center;justify-content:center;line-height:1;vertical-align:middle;align-self:flex-start;white-space:nowrap;padding:8px 12px;border-radius:8px;background:#416bff;color:#fff;font-size:13px;font-weight:600}
+.ui-btn.ghost{background:#fff;color:#416bff;border:1px solid #c7d7fe}
+.ui-btn.soft{border-radius:999px}
+.ui-btn.green{background:#1e9e5a}
+.ui-link{color:#416bff;font-size:13px;white-space:nowrap}
+.ui-card-h{display:flex;justify-content:space-between;align-items:flex-start;gap:10px;flex-wrap:wrap}
+.ui-card-h small{display:block;color:#6d7381;font-size:13px}
+.ui-acts{display:inline-flex;gap:6px;flex-wrap:wrap}
+.ui-row{display:grid;grid-template-columns:56px minmax(0,1.4fr) 76px minmax(0,1fr);gap:10px;align-items:center;padding:6px 0;border-top:1px solid #eef0f3}
+.ui-row.head{font-size:13px;color:#6d7381;border-top:0;padding-bottom:0}
+.ui-prog{display:flex;align-items:center;gap:8px}
+.ui-prog i{flex:1;height:8px;border-radius:99px;background:#416bff}
+.ui-prog em{font-style:normal;font-size:13px}
+.ui-count{background:#eef3ff;color:#416bff;border-radius:6px;padding:2px 8px;font-size:13px}
+.ui-check{display:flex;align-items:center;gap:8px;padding:8px 10px;border:1px solid #dde1e8;border-radius:8px}
+.ui-check i{width:16px;height:16px;flex:none;border:1px solid #c7cbd3;border-radius:4px;background:#fff}
+.ui-check.on{border-color:#416bff;background:#f5f8ff}
+.ui-check.on i{background:#416bff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M4 8.5l2.5 2.5L12 5.5' fill='none' stroke='%23fff' stroke-width='2'/%3E%3C/svg%3E") center/12px no-repeat;border-color:#416bff}
+.ui-check.off{color:#9aa0ab}
+.ui-check .ui-link{margin-left:auto}
+.ui-tool{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap}
+.ui-sel{background:#fff;border:1px solid #dde1e8;border-radius:8px;padding:6px 28px 6px 10px;font-size:13px;position:relative}
+.ui-sel:after{content:"";position:absolute;right:12px;top:50%;width:6px;height:6px;border:solid #6d7381;border-width:0 1.5px 1.5px 0;transform:translate(0,-70%) rotate(45deg)}
+.ui-rec{display:grid;grid-template-columns:76px minmax(0,1fr) minmax(0,1fr);gap:10px;background:#fff;border:1px solid #dde1e8;border-radius:10px;padding:12px}
+.ui-who small{display:block;color:#6d7381;font-size:13px}
+.ui-txt{background:#f7f8fa;border-radius:8px;padding:8px 10px;color:#3b3f4c}
+.ui-txt.mine{background:#fff;border:1px solid #dde1e8}
+.ui-txt small{display:block;color:#6d7381;font-size:13px;margin-bottom:2px}
+.ui-bar{display:flex;align-items:center;gap:10px;flex-wrap:wrap;background:#eef3ff;border-radius:10px;padding:10px 12px}
+.ui-bar b{color:#416bff;font-size:14px}
+.ui-bar span:not(.ui-btn){flex:1;min-width:180px;font-size:13px;color:#3b3f4c}
+@container (max-width:560px){
+  .ui-split{grid-template-columns:minmax(0,1fr)}
+  .ui-tabs span:not(.on):not(:has(+ .on)){display:none} /* 좁으면 지금 탭과 그 앞 탭만 */
+  .ui-rec{grid-template-columns:minmax(0,1fr)}
+  .ui-row{grid-template-columns:48px minmax(0,1fr) 70px}
+  .ui-row>:nth-child(4){display:none}
+}

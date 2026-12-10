@@ -169,6 +169,8 @@
   }
 
   if (page === 'learn') {
+    var SETEUK_GO = '<a class="go-card" data-cat="record" href="seteuk-ai.html"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h4"/></svg></span>'
+      + '<span class="go-t"><b>세특 AI 작성법</b><span>수행평가 채점 결과로 세특 초안을 만들고 다듬어 내려받기까지, 글로 알아봐요.</span></span><span class="go-more">전체 보기 ›</span></a>';
     var side = $('#side-cats'), main = $('#learn-main');
     var keys = Object.keys(CATS);
     side.innerHTML = keys.map(function (k) {
@@ -197,6 +199,7 @@
     keys.slice(1).forEach(function (k) {
       var list = VIDEOS.filter(function (v) { return v.cat === k; });
       html += '<section class="sec" id="' + k + '"><div class="sec-h"><h2>' + esc(CATS[k].name) + '<small>동영상 ' + list.length + '개</small></h2></div>'
+        + (k === 'record' ? SETEUK_GO : '')   // 12-10: 생기부 구역 맨 위 → 세특 AI 작성법
         + '<div class="grid">' + list.map(vcard).join('') + '</div></section>';
     });
     main.innerHTML = html;
