@@ -630,6 +630,10 @@ button.rv-img[hidden]{display:none}
 
 /* 과목별 채점 예시 (examples.html — tools/build_examples.py가 만든다): 학교급 탭 · 과목 바로가기 · 예시 카드(세트 탭 재사용) */
 .lv-tabs{grid-template-columns:repeat(3,1fr)}
+/* 12-10: 학교급 탭을 빼고 초등 · 중등 · 고등을 차례로 나열(길찾기는 블로그 빌드가 넣는 「한눈에 보기」) */
+.ex-lv-h{font-size:23px;font-weight:800;margin:56px 0 0;padding-top:28px;border-top:1px solid var(--line)}
+.ex-lv:first-child .ex-lv-h{margin-top:8px;padding-top:0;border-top:0}
+.ex-lv-h + .ex-subj .ex-sh{margin-top:20px}
 .ex-chips{display:flex;flex-wrap:wrap;gap:8px}
 .ex-chips a{display:inline-flex;align-items:center;justify-content:center;line-height:1;vertical-align:middle;height:36px;padding:0 14px;border:1px solid var(--line);border-radius:999px;background:#fff;color:var(--text);font-size:14.5px;text-decoration:none}
 .ex-chips a:hover{border-color:var(--blue);color:var(--blue)}
