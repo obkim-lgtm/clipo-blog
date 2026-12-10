@@ -698,3 +698,17 @@ body[data-page=home] .band-bg:before{animation:drift 22s ease-in-out infinite}
 .feat .go{font-size:22px;color:var(--ink-3,#9aa0ad);flex-shrink:0;line-height:1}
 .feat:hover .tx b,.feat:hover .go{color:var(--blue)}
 @media (max-width:700px){.feat2{grid-template-columns:1fr}.feat{padding:16px 18px}}
+
+/* ---- 세특 AI 작성법(seteuk-ai.html, 12-10 SEO) — 글 쪽(.single) 틀에 안내 문서용 소제목 · 흐름 · 링크 줄 ---- */
+.guide-doc .crumb{font-size:14px;color:var(--mute)}
+.guide-doc .crumb a{color:var(--mute)}
+.guide-doc .crumb a:hover{color:var(--blue)}
+.guide-doc .body h2{font-size:21px;font-weight:800;margin:36px 0 10px;color:var(--ink);scroll-margin-top:80px;word-break:keep-all}
+.guide-doc .body ol li,.guide-doc .body ul li{margin-bottom:8px}
+.guide-doc .body ol.flow{list-style:none;padding:0;margin:0 0 8px;display:flex;flex-wrap:wrap;gap:8px;counter-reset:fl}
+.guide-doc .body ol.flow li{counter-increment:fl;margin:0;padding:8px 14px;border-radius:999px;background:var(--blue-bg);color:var(--ink);font-size:15px;font-weight:600}
+.guide-doc .body ol.flow li::before{content:counter(fl);display:inline-flex;align-items:center;justify-content:center;line-height:1;vertical-align:middle;width:20px;height:20px;margin-right:8px;border-radius:999px;background:var(--blue);color:#fff;font-size:12px}
+.guide-doc .sv-links{display:flex;flex-wrap:wrap;gap:8px;margin-top:4px}
+.guide-doc .sv-links:empty{display:none}
+.guide-doc .sv-links .chip i{font-style:normal;color:var(--mute);margin-left:4px}
+.guide-doc .faq-more{margin-top:12px;font-size:15px}

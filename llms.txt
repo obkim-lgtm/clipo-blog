@@ -9,6 +9,10 @@
 - 본문 전체판: https://guide.clipo.ai/llms-full.txt
 
 
+## 세특 AI 작성법
+
+- [세특 AI 작성법, 채점 결과로 초안 만들기](https://guide.clipo.ai/seteuk-ai.html): 수행평가 채점 결과로 세특 초안을 만들고 다듬는 순서, 채점 없이 쓰는 세특 간편 생성기, 자주 묻는 질문
+
 ## AI 채점 안내
 
 - [AI 채점은 어떻게 동작하나요?](https://guide.clipo.ai/scoring/): 처음 AI 채점을 써 보는 선생님을 위한 안내예요. 채점기준을 쓰는 것부터 결과를 확인하는 것까지 차근차근 담았어요.
@@ -18,7 +22,7 @@
 - [이런 답안까지 채점돼요](https://guide.clipo.ai/scoring/ch4.html): 답안 형태별로 AI 채점이 잘 되는 것, 한 번 확인하면 좋은 것, 아직 어려운 것을 정리했어요.
 - [결과가 다를 땐 이렇게 해요](https://guide.clipo.ai/scoring/ch5.html): AI가 매긴 점수가 선생님 생각과 다를 때 확인하는 순서예요.
 - [자주 묻는 질문](https://guide.clipo.ai/scoring/ch6.html): 크레딧, 다시 채점, 파일 교체, 손글씨·외국어, 직접 채점에 대해 자주 나오는 질문을 모았어요.
-- [과목별 채점 예시](https://guide.clipo.ai/scoring/examples.html): 초등·중등·고등 과제의 채점기준과 채점 결과 화면, 과제물을 볼 수 있어요.
+- [수행평가 채점기준표 예시 37선, 초·중·고 과목별 루브릭](https://guide.clipo.ai/scoring/examples.html): 초등 6개 · 중학교 18개 · 고등학교 13개 서·논술형 수행평가의 채점기준표 예시를 과목별로 모았어요. 과제물과 AI 채점 결과 화면도 함께 봐요.
 - [선생님들이 찾은 채점기준 꿀팁](https://guide.clipo.ai/scoring/contest.html): 에듀테크 교사 연구회(에크연)와 클리포가 함께 연 공모전에서 현직 선생님들이 찾은 채점기준 꿀팁이에요. 고친 문장의 전과 후, 실제 평가 설계, 학생 답안 예시를 담았어요.
 
 ## 사용법 영상

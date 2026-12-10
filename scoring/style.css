@@ -814,6 +814,22 @@ h2[data-n]::before,.doc-body h3[data-n="📋"]::before,.doc-body h3[data-n="📝
 @media (max-width:820px){.hdr.blog-hdr .bh-in{padding:10px 16px;gap:8px 16px}}
 @media (max-width:640px){.wrap > .hero.lab .icon,.wrap > .hero.lab .sheet,.wrap > .hero.lab .flask{display:none}}
 
+/* ---- 채점기준표 예시 「한눈에 보기」(12-10 SEO) ---- */
+h2.ex-sh{font-size:19px;font-weight:700;line-height:1.4;letter-spacing:-.01em;margin:44px 0 10px}
+.exi{margin:0 0 32px;padding:24px;border:1px solid var(--line);border-radius:12px;background:#fff}
+.exi h2{font-size:20px;font-weight:800;margin:0 0 6px}
+.exi-d{font-size:15px;color:var(--sub);margin:0 0 16px}
+.exi-cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px 28px}
+.exi-col h3{font-size:16px;font-weight:700;margin:0 0 8px;padding-bottom:8px;border-bottom:1px solid var(--line)}
+.exi-col h3 span{color:var(--mute);font-weight:600;font-size:14px}
+.exi-col ol{list-style:none;margin:0;padding:0}
+.exi-col li a{display:flex;gap:8px;align-items:baseline;padding:6px 0;font-size:14px;color:var(--text);line-height:1.45}
+.exi-col li a:hover .exi-t{color:var(--blue);text-decoration:underline}
+.exi-no{flex:none;width:22px;color:var(--mute);font-variant-numeric:tabular-nums;text-align:right}
+.exi-s{flex:none;color:var(--blue);font-weight:600}
+.exi-t{word-break:keep-all}
+@media (max-width:600px){.exi{padding:18px 16px}}
+
 /* ---- 푸터 (블로그 style.css .ftr 복사) ---- */
 .ftr{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:8px 20px;color:#52525b;padding:36px 16px 32px;border-top:1px solid var(--line);margin-top:40px;text-align:center} /* 한 줄: 카피라이트 · CLIPO 바로가기 글자 링크 (10-15 올립: 버튼 말고 텍스트, 높이도 줄임) */
 .ftr-copy{margin:0;font-size:14px;font-weight:400;line-height:1.25}
