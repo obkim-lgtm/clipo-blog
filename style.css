@@ -820,3 +820,8 @@ body[data-page=home] .band-bg:before{animation:drift 22s ease-in-out infinite}
   .ui-row{grid-template-columns:48px minmax(0,1fr) 70px}
   .ui-row>:nth-child(4){display:none}
 }
+/* 12-11 루카스 검색 랜딩: 세특 AI 작성법 큰제목 아래 버튼 · 세특 영상 아래 버튼 2개 */
+.guide-doc .hero-cta{margin:4px 0 28px}
+.detail .body .v-cta{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 20px}
+.detail .body .v-cta a{text-decoration:none}
+.detail .body .v-cta .btn{color:#fff}
