@@ -855,11 +855,10 @@ html.exd-on{overflow:hidden}
 @media (max-width:720px){.exd-bar{gap:8px;padding:0 12px;height:56px}.exd-where{display:none}.exd-bar button{padding:0 10px;font-size:14px}.exd-prev,.exd-next{font-size:0!important;width:36px;padding:0!important;gap:0}.exd-prev::before,.exd-next::after{margin:0}.exd-body{padding:14px 12px 32px}.exd-t{font-size:15.5px}.exd-try-l{display:none}.exd-try{padding:0 10px;font-size:14px}}
 @media (max-width:420px){.exd-bar{flex-wrap:wrap;height:auto;row-gap:8px;padding:10px 12px}.exd-ttl{order:9;flex:1 0 100%}.exd-nav{margin-left:auto}}
 .exi{margin:0 0 32px;padding:24px;border:1px solid var(--line);border-radius:12px;background:#fff}
-.exi-top{display:flex;align-items:center;justify-content:space-between;gap:12px 20px;flex-wrap:wrap;margin:0 0 20px}
-.exi-top .exi-d{margin:0}
 .exi-d{font-size:16px;color:var(--sub);margin:0 0 20px}
-.exi-try{display:inline-flex;align-items:center;justify-content:center;line-height:1;vertical-align:middle;height:42px;padding:0 18px;border-radius:999px;background:var(--blue);color:#fff;font-size:15px;font-weight:700;text-decoration:none;white-space:nowrap}
-.exi-try:hover{filter:brightness(.92);color:#fff}
+.hero-cta{margin:16px 0 0}
+.hero-try{display:inline-flex;align-items:center;justify-content:center;line-height:1;vertical-align:middle;gap:6px;padding:12px 20px;border-radius:999px;background:#fff;border:1px solid #c7d7fe;color:var(--blue);font-size:15px;font-weight:600;text-decoration:none;white-space:nowrap}
+.hero-try:hover{border-color:var(--blue);color:var(--blue)}   /* 12-11 올립: 위 버튼은 테두리(보조), 주 버튼은 맨 아래 */
 .exi-cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:24px 28px}
 .exi-col h2{font-size:19px;font-weight:700;margin:0 0 8px;padding-bottom:10px;border-bottom:1px solid var(--line)}
 .exi-col h2 span{color:var(--mute);font-weight:600;font-size:15px}
