@@ -5,7 +5,7 @@
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com; style-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net; font-src 'self' data: https://cdn.jsdelivr.net; img-src 'self' data: https://*.google-analytics.com https://www.googletagmanager.com; connect-src 'self' https://*.google-analytics.com https://*.analytics.google.com https://www.googletagmanager.com; media-src 'self'; frame-src https://www.youtube.com https://www.youtube-nocookie.com; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>키워드와 일화로 행특 초안 만들기 · 클리포 가이드</title>
+<title>행특 AI 작성법: 키워드와 일화로 행동특성 및 종합의견 초안 만들기 · 클리포 가이드</title>
 <script>window.dataLayer=window.dataLayer||[];window.gtag=function(){dataLayer.push(arguments);};
 if(!/^(localhost|127\.0\.0\.1|\[::1\])$/.test(location.hostname)){var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-DZBF275ZV0';document.head.appendChild(s);gtag('js',new Date());gtag('config','G-DZBF275ZV0');}</script>
 <meta name="description" content="학생 그룹을 만들고 학생마다 키워드와 일화를 남겨요. 바로 적거나 엑셀로 한 번에 올릴 수 있어요. 학생을 골라 초안을 받고, 가져와 선생님 말로 고쳐 저장한 뒤 엑셀로 내려받아요.">
@@ -17,13 +17,13 @@ if(!/^(localhost|127\.0\.0\.1|\[::1\])$/.test(location.hostname)){var s=document
 <link rel="apple-touch-icon" sizes="180x180" href="icon-180.png">
 <meta property="og:type" content="video.other">
 <meta property="og:site_name" content="클리포 가이드">
-<meta property="og:title" content="키워드와 일화로 행특 초안 만들기 · 클리포 가이드">
+<meta property="og:title" content="행특 AI 작성법: 키워드와 일화로 행동특성 및 종합의견 초안 만들기 · 클리포 가이드">
 <meta property="og:description" content="학생 그룹을 만들고 학생마다 키워드와 일화를 남겨요. 바로 적거나 엑셀로 한 번에 올릴 수 있어요. 학생을 골라 초안을 받고, 가져와 선생님 말로 고쳐 저장한 뒤 엑셀로 내려받아요.">
 <meta property="og:url" content="https://guide.clipo.ai/video-E4.html">
 <meta property="og:image" content="https://guide.clipo.ai/video/e4_poster.jpg">
 <meta property="og:locale" content="ko_KR">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="키워드와 일화로 행특 초안 만들기 · 클리포 가이드">
+<meta name="twitter:title" content="행특 AI 작성법: 키워드와 일화로 행동특성 및 종합의견 초안 만들기 · 클리포 가이드">
 <meta name="twitter:description" content="학생 그룹을 만들고 학생마다 키워드와 일화를 남겨요. 바로 적거나 엑셀로 한 번에 올릴 수 있어요. 학생을 골라 초안을 받고, 가져와 선생님 말로 고쳐 저장한 뒤 엑셀로 내려받아요.">
 <meta name="twitter:image" content="https://guide.clipo.ai/video/e4_poster.jpg">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard-gov.css" integrity="sha384-klXyWMjhBsc1T1Ep8bGAloOiKhy/97sHlSfndASeYaKd9dMP6lMT/Znzpq/iUnpk" crossorigin="anonymous">
@@ -51,7 +51,7 @@ if(!/^(localhost|127\.0\.0\.1|\[::1\])$/.test(location.hostname)){var s=document
       <div class="player" id="player"></div>
       <h1 id="v-title">키워드와 일화로 행특 초안 만들기</h1>
       <div class="meta-row"><div class="meta" id="v-meta"></div><button type="button" class="btn-o sm share" id="share"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7 0l3-3a5 5 0 0 0-7-7l-1 1"/><path d="M14 11a5 5 0 0 0-7 0l-3 3a5 5 0 0 0 7 7l1-1"/></svg>공유</button></div>
-      <div class="body" id="v-body"><p>학생 그룹을 만들고 학생마다 키워드와 일화를 남겨요. 바로 적거나 엑셀로 한 번에 올릴 수 있어요. 학생을 골라 초안을 받고, 가져와 선생님 말로 고쳐 저장한 뒤 엑셀로 내려받아요.</p></div>
+      <div class="body" id="v-body"><p>학생 그룹을 만들고 학생마다 키워드와 일화를 남겨요. 바로 적거나 엑셀로 한 번에 올릴 수 있어요. 학생을 골라 초안을 받고, 가져와 선생님 말로 고쳐 저장한 뒤 엑셀로 내려받아요.</p><h2 class="v-h">단계별로 보기</h2><p>담임으로 한 해 동안 본 학생 모습을 키워드와 일화로 남겨 두면, 학생마다 행특 초안을 받을 수 있어요.</p><ol class="v-steps"><li><b>그룹 만들기</b><span>「행동특성 및 종합기록 지원」에서 그룹을 만들어요. 그룹 이름을 정하고 학급 학생을 골라 담아요. 그룹마다 입력, 생성, 편집 세 단계로 이어져요.</span></li><li><b>키워드 남기기</b><span>학생마다 키워드를 바로 적거나 엑셀로 한 번에 올려요. 키워드 사전에서 낱말을 누르면 고른 학생의 입력 칸에 들어가요. 적은 뒤 「저장」을 눌러요.</span></li><li><b>일화 더하기</b><span>일화를 한두 문장 더하면 기록이 더 구체적이에요. 학생마다 남긴 일화로 다른 초안이 나와요.</span></li><li><b>초안 만들기</b><span>초안을 받을 학생을 고르고 분량을 Byte로 적어 만들어요. 학생 한 명에 AI 크레딧 1개가 쓰이고, 만드는 동안 다른 화면에 다녀와도 괜찮아요.</span></li><li><b>가져와서 고치기</b><span>「가져오기」를 눌러 AI 초안을 「선생님 직접 작성」 칸으로 옮기고, 선생님의 말로 고쳐요.</span></li><li><b>저장하고 엑셀로 내려받기</b><span>선생님의 말로 다듬은 최종 기록을 저장하고 엑셀로 내려받아요.</span></li></ol><p class="v-more">세특 · 창체 · 행특 초안을 만드는 흐름은 <a href="seteuk-ai.html">세특 AI 작성법</a>에 한 번에 정리해 두었어요.</p></div>
       <div class="note" id="v-guide" style="display:none;margin-top:20px"></div>
     </article>
     <aside class="aside">
@@ -63,7 +63,7 @@ if(!/^(localhost|127\.0\.0\.1|\[::1\])$/.test(location.hostname)){var s=document
 </main>
 <!-- 푸터 = 간소화(10-15 올립: 가이드라 회사 정보·약관 링크 없이 CLIPO 바로가기 + 카피라이트만). 모양은 style.css .ftr*, 가이드 탭은 build_guide.py가 같은 것을 붙임 -->
 <footer class="ftr"><p class="ftr-copy">© 2026. Datadriven Inc. All rights reserved.</p><a class="ftr-go" href="learn.html">사용법 영상</a><a class="ftr-go" href="manual.html">매뉴얼</a><a class="ftr-go" href="faq.html">자주 묻는 질문</a><a class="ftr-go" href="https://training.clipo.ai/" target="_blank" rel="noopener">연수센터 바로가기 ↗</a><a class="ftr-go" href="https://clipo.ai/?utm_source=guide&amp;utm_medium=footer&amp;utm_campaign=guide" target="_blank" rel="noopener">CLIPO 바로가기 ↗</a></footer>
-<script src="data/art.js?v=7"></script><script src="data/icons.js?v=3"></script><script src="data/videos.js?v=97"></script><script src="data/posts.js?v=49"></script><script src="data/trainings.js?v=14"></script><script src="data/search_extra.js?v=8"></script><script src="data/manual.js?v=2"></script><script src="app.js?v=82"></script>
+<script src="data/art.js?v=7"></script><script src="data/icons.js?v=3"></script><script src="data/videos.js?v=100"></script><script src="data/posts.js?v=49"></script><script src="data/trainings.js?v=14"></script><script src="data/search_extra.js?v=8"></script><script src="data/manual.js?v=2"></script><script src="app.js?v=84"></script>
 <script>(function(){var p=document.body.getAttribute('data-page');var m={video:'learn',post:'news',manual:'learn',faq:'learn',seteuk:'learn'};var k=m[p]||p;var a=document.querySelector('[data-nav="'+k+'"]');if(a)a.classList.add('on');})();</script>
 </body>
 </html>

@@ -15,10 +15,10 @@
   // 12-10 SEO(루카스): 영상 쪽 본문 = 요약 + 영상 순서대로 따라 하기(videos.js howto). build.py가 같은 HTML을 미리 넣는다(howto_html) — 고치면 둘 다
   var howtoHtml = function (v) {
     if (!v.howto) return '';
-    return '<h2 class="v-h">영상 순서대로 따라 하기</h2>' + (v.howtoIntro ? '<p>' + esc(v.howtoIntro) + '</p>' : '')
+    return '<h2 class="v-h">단계별로 보기</h2>' + (v.howtoIntro ? '<p>' + esc(v.howtoIntro) + '</p>' : '')
       + '<ol class="v-steps">' + v.howto.map(function (s) { return '<li><b>' + esc(s[0]) + '</b><span>' + esc(s[1]) + '</span></li>'; }).join('') + '</ol>'
       + (v.howtoNote ? '<p>' + esc(v.howtoNote) + '</p>' : '')
-      + '<p class="v-more">세특을 처음부터 끝까지 한 번에 보려면 <a href="seteuk-ai.html">세특 AI 작성법</a>을 읽어 보세요.</p>';
+      + (v.cat === 'record' ? '<p class="v-more">세특 · 창체 · 행특 초안을 만드는 흐름은 <a href="seteuk-ai.html">세특 AI 작성법</a>에 한 번에 정리해 두었어요.</p>' : ''); // 생기부 묶음에만
   };
   var pageId = function (k) { return qs(k) || document.body.getAttribute('data-id'); };
   // 시작하기 재생목록(videos.js START) — 기능 탭 영상을 골라 이은 순서표
