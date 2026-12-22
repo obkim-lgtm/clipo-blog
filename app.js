@@ -114,13 +114,13 @@
     var open = TRAININGS.filter(function (t) { return t.form && new Date(t.date) >= new Date(); }).sort(function (a, b) { return a.date > b.date ? 1 : -1; });
     // 모집 중 줄(최대 3) + 2개 미만이면 지난 연수로 채움(1개→2줄, 0개→안내 한 줄+3줄) + 맨 아래 '지난 연수 보기' 링크
     var pastT = TRAININGS.filter(function (t) { return new Date(t.date) < new Date(); }).sort(function (a, b) { return a.date < b.date ? 1 : -1; });
-    var fill = open.length < 3 ? pastT.slice(0, 3 - open.length) : [];  // 10-15: 2개일 때도 1줄 채움(소식 상자와 높이 맞춘 뒤 생기던 흰 여백)
+    var fill = open.length < 2 ? pastT.slice(0, 2 - open.length) : [];  // 12-22 올립: 3개씩 필요 없음 → 2개  // 10-15: 2개일 때도 1줄 채움(소식 상자와 높이 맞춘 뒤 생기던 흰 여백)
     var noteTxt = open.length ? (open.every(function (t) { return /zoom|온라인/i.test(t.place || ''); }) ? 'Zoom 온라인으로 열려요. ' : '') + '신청은 구글 설문으로 30초면 돼요.' : '';
     $('#home-training').innerHTML = '<div class="tbox">'
-      + (open.length ? open.slice(0, 3).map(hrow).join('') : '<p class="tbox-empty">' + NO_TRAINING + '</p>')
+      + (open.length ? open.slice(0, 2).map(hrow).join('') : '<p class="tbox-empty">' + NO_TRAINING + '</p>')
       + (fill.length ? '<p class="tbox-cap">지난 연수</p>' + fill.map(prow).join('') : '')
       + '<p class="tbox-note"><span>' + noteTxt + '</span><a href="training.html#past">지난 연수 보기 ›</a></p></div>';
-    if (open.length > 3) $('#home-training').previousElementSibling.querySelector('a').textContent = '모집 중 ' + open.length + '개 모두 보기 ›';
+    if (open.length > 2) $('#home-training').previousElementSibling.querySelector('a').textContent = '모집 중 ' + open.length + '개 모두 보기 ›';
     // 주제 타일(10-16): 묶음별 영상 수를 데이터에서 센다(숫자가 글에 박혀 낡지 않게)
     document.querySelectorAll('[data-count]').forEach(function (el) {
       var n = VIDEOS.filter(function (v) { return v.dur && v.cat === el.getAttribute('data-count'); }).length;
@@ -175,7 +175,7 @@
         + '<span class="srow-t">' + esc(story.title) + '</span></span></a>'; }).join('') : '';
     // 이야기를 숨긴 동안은 업데이트 3건으로 칸을 채운다
     $('#home-updates').innerHTML = '<div class="newsbox">'
-      + (ups.length ? '<div class="nb-cap">업데이트</div><ul class="timeline">' + ups.slice(0, HIDE_STORIES ? 3 : 2).map(releaseItem).join('') + '</ul>' : '<div class="empty">업데이트 소식이 아직 없어요.</div>')
+      + (ups.length ? '<div class="nb-cap">업데이트</div><ul class="timeline">' + ups.slice(0, 2).map(function (p) { return releaseItem(p).replace(/<div class="tags">.*?<\/div><\/li>$/, '</li>'); })  /* 12-22 올립: 홈은 영상 칩 빼고 */.join('') + '</ul>' : '<div class="empty">업데이트 소식이 아직 없어요.</div>')
       + storyRow + '</div>';
   }
 
@@ -585,4 +585,52 @@
     };
     window.addEventListener('hashchange', show); show();
   }
+
+  // 12-22 선생님 설문 이야기(teacher-voice · 홈 칸): 글은 HTML에 그대로, 여기서는 움직임만(숫자 올라감 · 막대 · 후기 넘김 · 갈래 칩)
+  document.querySelectorAll('.lv').forEach(function (lv) {
+    lv.classList.add('lv-js');
+    var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    var nums = lv.querySelectorAll('[data-to]');
+    var start = function () {
+      if (lv.classList.contains('lv-in')) return;
+      lv.classList.add('lv-in');
+      if (reduce) return;
+      var t0 = Date.now();
+      nums.forEach(function (el) { el.textContent = '0'; });
+      var tick = setInterval(function () {
+        var p = Math.min(1, (Date.now() - t0) / 1400), e = 1 - Math.pow(1 - p, 3);
+        nums.forEach(function (el) { var v = parseFloat(el.getAttribute('data-to')); el.textContent = (v * e).toFixed(+el.getAttribute('data-dec')); });
+        if (p >= 1) clearInterval(tick);
+      }, 40);
+    };
+    if ('IntersectionObserver' in window) { var io = new IntersectionObserver(function (es) { if (es.some(function (x) { return x.isIntersecting; })) { start(); io.disconnect(); } }, { threshold: 0.15 }); io.observe(lv.querySelector('.lv-sec,.lv-hgrid') || lv); } else start();
+    var rot = lv.querySelector('[data-lv-rot]'); if (!rot) return;
+    var all = [].slice.call(rot.querySelectorAll('.lv-q')), ctrl = rot.querySelector('.lv-ctrl'), dots = rot.querySelector('.lv-dots'), pos = rot.querySelector('.lv-pos');
+    var cat = '', list = all, i = 0, paused = false;
+    var show = function (n) {
+      i = (n + list.length) % list.length;
+      all.forEach(function (q) { q.classList.remove('on'); });
+      list[i].classList.add('on');
+      dots.innerHTML = list.map(function (q, j) { return '<button type="button" class="' + (j === i ? 'on' : '') + '" aria-label="' + (j + 1) + '번째 후기"></button>'; }).join('');
+      pos.textContent = (i + 1) + ' / ' + list.length;
+    };
+    ctrl.hidden = false;
+    rot.addEventListener('click', function (e) {
+      var b = e.target.closest('button'); if (!b) return;
+      if (b.hasAttribute('data-d')) show(i + +b.getAttribute('data-d'));
+      else if (b.parentNode === dots) show([].indexOf.call(dots.children, b));
+    });
+    rot.addEventListener('mouseenter', function () { paused = true; });
+    rot.addEventListener('mouseleave', function () { paused = false; });
+    var chips = lv.querySelector('.lv-chips');
+    if (chips) chips.addEventListener('click', function (e) {
+      var c = e.target.closest('.lv-chip'); if (!c) return;
+      chips.querySelectorAll('.lv-chip').forEach(function (x) { x.classList.toggle('on', x === c); });
+      cat = c.getAttribute('data-k');
+      list = cat ? all.filter(function (q) { return q.getAttribute('data-k') === cat; }) : all;
+      show(0);
+    });
+    show(0);
+    if (!reduce) setInterval(function () { if (!paused && !document.hidden) show(i + 1); }, 5000);
+  });
 })();
