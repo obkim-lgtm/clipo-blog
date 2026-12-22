@@ -826,3 +826,46 @@ body[data-page=home] .band-bg:before{animation:drift 22s ease-in-out infinite}
 .detail .body .v-cta{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 20px}
 .detail .body .v-cta a{text-decoration:none}
 .detail .body .v-cta .btn{color:#fff}
+
+/* 12-22 선생님 설문 이야기(teacher-voice.html) · 소식 머리 안내 카드 */
+.voice .v-stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:0 0 20px}
+.voice .v-stat{background:var(--bg);border-radius:14px;padding:18px 20px;display:flex;flex-direction:column;gap:6px}
+.voice .v-k{font-size:14px;font-weight:700;color:var(--ink-2)}
+.voice .v-n{font-size:30px;font-weight:800;color:var(--blue);line-height:1.2;letter-spacing:-.01em}
+.voice .v-n small{font-size:16px;font-weight:700;margin-left:2px;color:var(--ink-2)}
+.voice .v-d{font-size:14px;color:var(--mute);line-height:1.5}
+.voice .v-dist{margin:0 0 20px;padding:18px 20px;border:1px solid var(--line);border-radius:14px}
+.voice .v-dist figcaption{font-size:14px;font-weight:700;color:var(--ink-2);margin-bottom:12px}
+.voice .v-seg{display:flex;height:20px;border-radius:6px;overflow:hidden;margin-bottom:10px}
+.voice .v-legend{display:flex;flex-wrap:wrap;gap:6px 16px;margin:0 0 20px;font-size:14px;color:var(--ink-2)}
+.voice .v-legend span{display:inline-flex;align-items:center;line-height:1;gap:6px}
+.voice .v-legend i{display:inline-block;width:10px;height:10px;border-radius:3px}
+.voice .v-seg span{display:block}
+.voice .s-hi{background:var(--blue)}.voice .s-mid{background:#a9beff}.voice .s-lo{background:var(--line-2)}
+.voice .v-bars{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(11,minmax(0,1fr));gap:6px;align-items:end;height:150px}
+.voice .v-bars li{display:flex;flex-direction:column;align-items:center;justify-content:flex-end;gap:4px;margin:0;height:100%}
+.voice .v-bars i{display:block;width:100%;max-width:36px;background:var(--line-2);border-radius:4px 4px 0 0;order:2}
+.voice .v-bars li.mid i{background:#a9beff}.voice .v-bars li.hi i{background:var(--blue)}
+.voice .v-bars em{font-style:normal;font-size:14px;color:var(--ink-2);order:1}
+.voice .v-bars span{font-size:14px;color:var(--mute);order:3}
+.voice .v-why{background:var(--blue-bg);border-radius:12px;padding:14px 18px;margin:0}
+.voice .v-why b{color:var(--blue)}
+.voice .v-feat{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:10px}
+.voice .v-feat li{display:grid;grid-template-columns:160px minmax(0,1fr) 56px;align-items:center;gap:12px;margin:0;font-size:15px}
+.voice .v-feat i{display:block;height:12px;background:var(--line);border-radius:999px;overflow:hidden}
+.voice .v-feat i b{display:block;height:100%;background:var(--blue);border-radius:999px}
+.voice .v-feat em{font-style:normal;font-weight:700;text-align:right}
+.voice .v-jump{display:flex;flex-wrap:wrap;gap:8px;margin:4px 0 8px}
+.voice .v-group h3{font-size:18px;font-weight:800;margin:28px 0 12px;scroll-margin-top:80px}
+.voice .v-group blockquote{margin:0 0 10px;padding:16px 20px;background:var(--bg);border-radius:14px}
+.voice .v-group blockquote p{margin:0;font-size:16px;line-height:1.7;color:var(--ink)}
+.voice .v-group blockquote p b{color:var(--blue)}
+.voice .v-group cite{display:block;margin-top:8px;font-style:normal;font-size:14px;color:var(--mute)}
+.voice .v-note{margin:32px 0 0;padding-top:16px;border-top:1px solid var(--line);font-size:14px;color:var(--mute)}
+.voice .v-note b{color:var(--ink-2);margin-right:6px}
+@media (max-width:600px){.voice .v-stats{grid-template-columns:minmax(0,1fr)}.voice .v-feat li{grid-template-columns:112px minmax(0,1fr) 52px;font-size:14px}.voice .v-bars{gap:3px}}
+.v-promo{display:flex;flex-direction:column;gap:4px;background:var(--blue-bg);border-radius:var(--r);padding:18px 22px;margin-bottom:20px;color:var(--ink)}
+.v-promo:hover{background:#e2eaff}
+.v-promo-k{font-size:14px;font-weight:700;color:var(--blue)}
+.v-promo b{font-size:18px;font-weight:800}
+.v-promo span:last-child{font-size:15px;color:var(--ink-2)}
