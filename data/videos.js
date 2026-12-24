@@ -28,9 +28,9 @@ window.ALIAS = { S1: 'A1', S2: 'A8', S3: 'B2', S4: 'B1', S5: 'D2', D5: 'D3', S6:
 
 window.VIDEOS = [
   // 시작하기
-  { id: 'S0', cat: 'start', art: 'intro', guide: 'index.html', title: '클리포는 어떤 서비스인가요?', dur: '2:42', yt: 'NVWU4g-dmls',
-    mp4: 'video/s0.mp4?v=2', poster: 'video/s0_poster.jpg?v=2', screen: '전체', isNew: false,
-    summary: '서·논술형 채점부터 생기부 기록까지, 선생님의 한 학기를 클리포로 어떻게 보내는지 2분 40초로 봐요. AI가 점수와 기록을 정하지 않아요. 제안을 읽고 결정하는 건 언제나 선생님이에요.' },
+  { id: 'S0', cat: 'start', art: 'intro', guide: 'index.html', title: '클리포는 어떤 서비스인가요?', dur: '2:47', yt: 'NVWU4g-dmls',
+    mp4: 'video/s0.mp4?v=3', poster: 'video/s0_poster.jpg?v=2', screen: '전체', isNew: false,
+    summary: '서·논술형 채점부터 생기부 기록까지, 선생님의 한 학기를 클리포로 어떻게 보내는지 3분 안에 봐요. AI가 점수와 기록을 정하지 않아요. 제안을 읽고 결정하는 건 언제나 선생님이에요.' },
 
   // 수업·참여 학생 — 수업 단위. 학생 '계정'(등록·비밀번호)은 학교 설정 탭
   { id: 'A8', cat: 'class', art: 'cat_class', title: '수업 만들고 수정·보관·삭제하기', dur: '1:20', yt: '_mBaESykMoE',
@@ -150,8 +150,8 @@ window.VIDEOS = [
     ],
     howtoNote: "기준을 고치기 전과 후의 채점 결과는 「채점기준 잘 쓰는 법」 영상에서 볼 수 있어요." },
   // 원칙 영상(2~3분) — AI 채점 가이드 2장 기반, 시연 계정 실제 화면. 영상 소스 clipo_promo_video `Learn-Rubric` (09-23 첫 게시, 내용은 다듬는 중)
-  { id: 'R1', cat: 'design', art: 'compass', guide: 'contest.html#tips', next: 'R2', title: '채점기준 잘 쓰는 법', dur: '4:26', yt: 'H-0xPIjg94c',
-    mp4: 'video/rubric.mp4?v=18', poster: 'video/rubric_poster.jpg?v=10', screen: '수행평가 설계', isNew: false,
+  { id: 'R1', cat: 'design', art: 'compass', guide: 'contest.html#tips', next: 'R2', title: '채점기준 잘 쓰는 법', dur: '5:22', yt: 'H-0xPIjg94c',
+    mp4: 'video/rubric.mp4?v=19', poster: 'video/rubric_poster.jpg?v=10', screen: '수행평가 설계', isNew: false,
     summary: '초4 사회·고1 미술·고1 영어·중2 역사·중2 수학 선생님이 채점기준을 어떻게 고쳤고, 그랬더니 AI 채점이 어떻게 달라졌는지 봐요. 어디를 볼지, 어떻게 가를지, 만점을 어디까지 둘지 세 가지로 정리해요.' },
   // B5 = 직접 쓰는 과제 한 편에 다문항(09-22) + 작성 과정 기록을 함께
   { id: 'B5', cat: 'design', art: 'writing_log', since: '2026-09-22', title: '학생이 클리포에 직접 쓰는 과제 만들기', dur: '1:13', yt: 'bw80QR9gW8k',
@@ -217,9 +217,9 @@ window.VIDEOS = [
   { id: 'D1', cat: 'grading', art: 'magnifier', guide: 'ch4.html', title: 'AI로 채점할 수 있는 답안', dur: '1:15', yt: 'JDw__d2ni64',
     mp4: 'video/d1.mp4?v=9', poster: 'video/d1_poster.jpg?v=4', screen: '수행평가 채점', isNew: false,
     summary: '줄글·수식·표·그림 답안은 채점돼요. 직접 그린 그래프나 개수 세기는 결과를 한 번 확인하고, 지도 위 표기는 아직 어려워요.' },
-  { id: 'D2', cat: 'grading', art: 'bubble_score', guide: 'ch5.html', title: 'AI 채점 결과 보고 점수 확정하기', dur: '2:10', yt: '4YvlRBDv0gI',
-    mp4: 'video/d2.mp4?v=12', poster: 'video/d2_poster.jpg?v=5', screen: '수행평가 채점', isNew: false,
-    summary: '학급 채점 현황 1단계에서 AI 채점을 실행하면 학생마다 AI 점수와 근거가 나와요. 상세 보기에서 「채점 근거 한 눈에 보기」로 답안의 강점과 보완할 점을 먼저 훑어요. 점수를 직접 정할 학생은 근거를 읽고 급간 점수를 골라 저장하고, AI 점수를 그대로 쓸 학생은 2단계에서 한 번에 확정해요. 1단계에서 다시 채점하면 AI 크레딧이 다시 쓰이고 AI 피드백은 새로 만들어지며, 선생님이 정해 둔 점수는 그대로 남아요.',
+  { id: 'D2', cat: 'grading', art: 'bubble_score', guide: 'ch5.html', title: 'AI 채점 결과 보고 점수 확정하기', dur: '2:18', yt: '4YvlRBDv0gI',
+    mp4: 'video/d2.mp4?v=13', poster: 'video/d2_poster.jpg?v=5', screen: '수행평가 채점', isNew: false,
+    summary: '학급 채점 현황 1단계에서 AI 채점을 실행하면 학생마다 AI 점수와 근거가 나와요. 상세 보기에서 「채점 근거 한 눈에 보기」로 답안의 강점과 보완할 점을 먼저 훑어요. 점수를 직접 정할 학생은 근거를 읽고 급간 점수를 골라 저장하고, AI 점수를 그대로 쓸 학생은 2단계에서 한 번에 확정해요. 1단계에서 다시 채점하면 AI 크레딧이 다시 차감되고 AI 점수 · 근거 · 피드백은 새 결과로 바뀌며, 선생님이 저장한 점수는 그대로 남아요.',
     seo: "서술형 수행평가 AI 채점 사용법: 채점 결과 보고 점수 확정하기",
     howtoIntro: "과제물을 올렸다면, 학급마다 AI 채점을 실행하고 근거를 읽어 선생님이 점수를 확정할 수 있어요.",
     howto: [
@@ -228,7 +228,7 @@ window.VIDEOS = [
       ["상세 보기 열기", "채점이 끝나면 학생마다 AI 점수가 채워져요. 「상세 보기」에서 답안과 채점 결과를 나란히 봐요."],
       ["총평으로 먼저 훑기", "「채점 근거 한 눈에 보기」가 있으면 답안의 강점과 보완할 점부터 봐요. 약하게 나온 채점요소는 근거를 끝까지 읽어 봐요."],
       ["점수 고르기", "근거를 읽고 급간 점수를 눌러 선생님이 점수를 정해요. 고른 점수는 총점에 바로 반영되고, 「저장 후 다음」으로 다음 학생을 이어서 봐요."],
-      ["필요하면 다시 채점하기", "1단계에서 다시 채점하면 AI 크레딧이 또 쓰여요. 「채점 근거 한 눈에 보기」도 새로 만들어지지만, 선생님이 정해 둔 점수는 그대로 남아요."],
+      ["필요하면 다시 채점하기", "학급 채점 현황 1단계에서 다시 채점하면 AI 크레딧이 또 차감돼요. AI 점수 · 근거 · 피드백과 「채점 근거 한 눈에 보기」는 새 결과로 바뀌고, 선생님이 저장한 점수는 그대로 남아요."],
       ["한 번에 확정하기", "AI 점수 그대로 확정할 학생은 2단계 「점수 일괄 확정하기」에서 골라 「일괄 적용하기」를 눌러요. 확정한 점수는 최종 점수 칸에 들어가요."],
       ["3단계로 넘어가기", "점수를 확정했으면 3단계에서 학생에게 결과를 공개해요."]
     ],
@@ -303,12 +303,12 @@ window.VIDEOS = [
       ["한 학생만 다시 받기", "「다시 생성」을 누르면 그 학생 기록을 만들 때 쓴 설정이 채워진 채로 열려요. 이 학생에게 맞게 바꿔 다시 받을 수 있고, AI 크레딧 1개가 쓰여요."],
       ["저장하고 엑셀로 내려받기", "선생님의 말로 다듬은 최종 기록을 「저장」하고, 엑셀로 내려받아 나이스에 옮겨요."]
     ],
-    howtoNote: "여러 학생의 초안을 한 번에 다듬으려면 「세특 초안 다듬기」 영상을, 채점한 과제물이 없는 수업이라면 「채점 없이 세특 만들기 (간편 생성기)」 영상을 이어서 볼 수 있어요." },
+    howtoNote: "여러 학생의 초안을 한 번에 다듬으려면 「세특 초안 다듬기」 영상을, 채점한 과제물이 없는 수업이라면 「활동 키워드로 세특 초안 만들기 (간편 생성기)」 영상을 이어서 볼 수 있어요." },
   { id: 'E1', cat: 'record', art: 'compass', since: '2026-07-22', title: '세특 초안 다듬기', dur: '0:54', yt: 'P5HYhWfETYk',
     mp4: 'video/e1.mp4?v=8', poster: 'video/e1_poster.jpg?v=4', screen: '세부능력 및 특기사항 지원 · 세특 간편 생성기', isNew: false,
     summary: '세특 표 아래 AI 기록 다듬기에서 학생을 여러 명 고르고 바꿀 방향을 한 줄 적으면 다듬은 기록이 새로 생겨요. 화살표로 다듬기 전 기록과 견줘 고르고, 가져와 고쳐 저장해요.' },
-  { id: 'E2', cat: 'record', art: 'book_tags', title: '채점 없이 세특 만들기 (간편 생성기)', dur: '1:57', yt: 'evENbBOl_e4',
-    mp4: 'video/e2.mp4?v=10', poster: 'video/e2_poster.jpg?v=5', screen: '세특 간편 생성기', isNew: false,
+  { id: 'E2', cat: 'record', art: 'book_tags', title: '활동 키워드로 세특 초안 만들기 (간편 생성기)', dur: '1:59', yt: 'evENbBOl_e4',
+    mp4: 'video/e2.mp4?v=11', poster: 'video/e2_poster.jpg?v=6', screen: '세특 간편 생성기', isNew: false,
     summary: '채점한 과제물이 없어도 그룹을 만들고 과목·성취기준을 골라요. 학생이 쓴 자기평가서를 올려 활동 내용을 뽑거나, 선생님이 키워드와 학생의 활동을 한 문장으로 적으면 초안이 나와요. 고쳐 저장하고 엑셀로 내려받아요.',
     seo: "채점 없이 세특 AI 초안 만들기: 세특 간편 생성기 사용법",
     desc: "채점한 과제가 없어도 세특 AI 초안을 만들 수 있어요. 과목·성취기준을 고르고 자기평가서나 키워드를 넣으면 학생별 초안이 나와요. 다듬어 엑셀로 받아요.",
@@ -341,7 +341,7 @@ window.VIDEOS = [
       ["초안 만들고 다듬기", "「기록 생성 및 수정」에서 분량을 Byte로 적고 학생마다 기록 초안을 만들어요. 초안을 가져와 선생님의 말로 다듬어 저장하고, 엑셀로 내려받아요."]
     ] },
   { id: 'E4', cat: 'record', art: 'quote', title: '키워드와 일화로 행특 초안 만들기', dur: '1:57', yt: 'm3tzdTVI2lk',
-    mp4: 'video/e4.mp4?v=11', poster: 'video/e4_poster.jpg?v=5', screen: '행동특성 및 종합기록 지원', isNew: false,
+    mp4: 'video/e4.mp4?v=12', poster: 'video/e4_poster.jpg?v=5', screen: '행동특성 및 종합기록 지원', isNew: false,
     summary: '학생 그룹을 만들고 학생마다 키워드와 일화를 남겨요. 바로 적거나 엑셀로 한 번에 올릴 수 있어요. 학생을 골라 초안을 받고, 가져와 선생님 말로 고쳐 저장한 뒤 엑셀로 내려받아요.',
     seo: "행특 AI 작성법: 키워드와 일화로 행동특성 및 종합의견 초안 만들기",
     howtoIntro: "담임으로 한 해 동안 본 학생 모습을 키워드와 일화로 남겨 두면, 학생마다 행특 초안을 받을 수 있어요.",
