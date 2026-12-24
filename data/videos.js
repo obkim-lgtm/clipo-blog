@@ -28,7 +28,7 @@ window.ALIAS = { S1: 'A1', S2: 'A8', S3: 'B2', S4: 'B1', S5: 'D2', D5: 'D3', S6:
 
 window.VIDEOS = [
   // 시작하기
-  { id: 'S0', cat: 'start', art: 'intro', guide: 'index.html', title: '클리포는 어떤 서비스인가요?', dur: '2:47', yt: 'NVWU4g-dmls',
+  { id: 'S0', cat: 'start', art: 'intro', guide: 'index.html', title: '클리포는 어떤 서비스인가요?', dur: '2:47', yt: 'ur5zwUVFnj4',
     mp4: 'video/s0.mp4?v=3', poster: 'video/s0_poster.jpg?v=2', screen: '전체', isNew: false,
     summary: '서·논술형 채점부터 생기부 기록까지, 선생님의 한 학기를 클리포로 어떻게 보내는지 3분 안에 봐요. AI가 점수와 기록을 정하지 않아요. 제안을 읽고 결정하는 건 언제나 선생님이에요.' },
 
@@ -150,7 +150,7 @@ window.VIDEOS = [
     ],
     howtoNote: "기준을 고치기 전과 후의 채점 결과는 「채점기준 잘 쓰는 법」 영상에서 볼 수 있어요." },
   // 원칙 영상(2~3분) — AI 채점 가이드 2장 기반, 시연 계정 실제 화면. 영상 소스 clipo_promo_video `Learn-Rubric` (09-23 첫 게시, 내용은 다듬는 중)
-  { id: 'R1', cat: 'design', art: 'compass', guide: 'contest.html#tips', next: 'R2', title: '채점기준 잘 쓰는 법', dur: '5:22', yt: 'H-0xPIjg94c',
+  { id: 'R1', cat: 'design', art: 'compass', guide: 'contest.html#tips', next: 'R2', title: '채점기준 잘 쓰는 법', dur: '5:22', yt: 'qseAFZG1B6k',
     mp4: 'video/rubric.mp4?v=19', poster: 'video/rubric_poster.jpg?v=10', screen: '수행평가 설계', isNew: false,
     summary: '초4 사회·고1 미술·고1 영어·중2 역사·중2 수학 선생님이 채점기준을 어떻게 고쳤고, 그랬더니 AI 채점이 어떻게 달라졌는지 봐요. 어디를 볼지, 어떻게 가를지, 만점을 어디까지 둘지 세 가지로 정리해요.' },
   // B5 = 직접 쓰는 과제 한 편에 다문항(09-22) + 작성 과정 기록을 함께
@@ -217,7 +217,7 @@ window.VIDEOS = [
   { id: 'D1', cat: 'grading', art: 'magnifier', guide: 'ch4.html', title: 'AI로 채점할 수 있는 답안', dur: '1:15', yt: 'JDw__d2ni64',
     mp4: 'video/d1.mp4?v=9', poster: 'video/d1_poster.jpg?v=4', screen: '수행평가 채점', isNew: false,
     summary: '줄글·수식·표·그림 답안은 채점돼요. 직접 그린 그래프나 개수 세기는 결과를 한 번 확인하고, 지도 위 표기는 아직 어려워요.' },
-  { id: 'D2', cat: 'grading', art: 'bubble_score', guide: 'ch5.html', title: 'AI 채점 결과 보고 점수 확정하기', dur: '2:18', yt: '4YvlRBDv0gI',
+  { id: 'D2', cat: 'grading', art: 'bubble_score', guide: 'ch5.html', title: 'AI 채점 결과 보고 점수 확정하기', dur: '2:18', yt: 'MsjwQlwQsLg',
     mp4: 'video/d2.mp4?v=13', poster: 'video/d2_poster.jpg?v=5', screen: '수행평가 채점', isNew: false,
     summary: '학급 채점 현황 1단계에서 AI 채점을 실행하면 학생마다 AI 점수와 근거가 나와요. 상세 보기에서 「채점 근거 한 눈에 보기」로 답안의 강점과 보완할 점을 먼저 훑어요. 점수를 직접 정할 학생은 근거를 읽고 급간 점수를 골라 저장하고, AI 점수를 그대로 쓸 학생은 2단계에서 한 번에 확정해요. 1단계에서 다시 채점하면 AI 크레딧이 다시 차감되고 AI 점수 · 근거 · 피드백은 새 결과로 바뀌며, 선생님이 저장한 점수는 그대로 남아요.',
     seo: "서술형 수행평가 AI 채점 사용법: 채점 결과 보고 점수 확정하기",
@@ -307,7 +307,7 @@ window.VIDEOS = [
   { id: 'E1', cat: 'record', art: 'compass', since: '2026-07-22', title: '세특 초안 다듬기', dur: '0:54', yt: 'P5HYhWfETYk',
     mp4: 'video/e1.mp4?v=8', poster: 'video/e1_poster.jpg?v=4', screen: '세부능력 및 특기사항 지원 · 세특 간편 생성기', isNew: false,
     summary: '세특 표 아래 AI 기록 다듬기에서 학생을 여러 명 고르고 바꿀 방향을 한 줄 적으면 다듬은 기록이 새로 생겨요. 화살표로 다듬기 전 기록과 견줘 고르고, 가져와 고쳐 저장해요.' },
-  { id: 'E2', cat: 'record', art: 'book_tags', title: '활동 키워드로 세특 초안 만들기 (간편 생성기)', dur: '1:59', yt: 'evENbBOl_e4',
+  { id: 'E2', cat: 'record', art: 'book_tags', title: '활동 키워드로 세특 초안 만들기 (간편 생성기)', dur: '1:59', yt: 'Prid_LHBFKM',
     mp4: 'video/e2.mp4?v=11', poster: 'video/e2_poster.jpg?v=6', screen: '세특 간편 생성기', isNew: false,
     summary: '채점한 과제물이 없어도 그룹을 만들고 과목·성취기준을 골라요. 학생이 쓴 자기평가서를 올려 활동 내용을 뽑거나, 선생님이 키워드와 학생의 활동을 한 문장으로 적으면 초안이 나와요. 고쳐 저장하고 엑셀로 내려받아요.',
     seo: "채점 없이 세특 AI 초안 만들기: 세특 간편 생성기 사용법",
@@ -340,7 +340,7 @@ window.VIDEOS = [
       ["AI 분석으로 활동 고르기", "「AI 자료 분석」에서 「일괄 AI 분석」을 누르고 분석할 학생을 고른 뒤 「자료 분석」을 누르면 기록할 활동을 추천해요. 「발견한 역량」과 「추천 근거」를 읽고, 기록에 넣을 활동을 선생님이 골라요."],
       ["초안 만들고 다듬기", "「기록 생성 및 수정」에서 분량을 Byte로 적고 학생마다 기록 초안을 만들어요. 초안을 가져와 선생님의 말로 다듬어 저장하고, 엑셀로 내려받아요."]
     ] },
-  { id: 'E4', cat: 'record', art: 'quote', title: '키워드와 일화로 행특 초안 만들기', dur: '1:57', yt: 'm3tzdTVI2lk',
+  { id: 'E4', cat: 'record', art: 'quote', title: '키워드와 일화로 행특 초안 만들기', dur: '1:57', yt: 'pCQeZqYrT5U',
     mp4: 'video/e4.mp4?v=12', poster: 'video/e4_poster.jpg?v=5', screen: '행동특성 및 종합기록 지원', isNew: false,
     summary: '학생 그룹을 만들고 학생마다 키워드와 일화를 남겨요. 바로 적거나 엑셀로 한 번에 올릴 수 있어요. 학생을 골라 초안을 받고, 가져와 선생님 말로 고쳐 저장한 뒤 엑셀로 내려받아요.',
     seo: "행특 AI 작성법: 키워드와 일화로 행동특성 및 종합의견 초안 만들기",
