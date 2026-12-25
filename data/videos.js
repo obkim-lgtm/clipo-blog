@@ -28,12 +28,12 @@ window.ALIAS = { S1: 'A1', S2: 'A8', S3: 'B2', S4: 'B1', S5: 'D2', D5: 'D3', S6:
 
 window.VIDEOS = [
   // 시작하기
-  { id: 'S0', cat: 'start', art: 'intro', guide: 'index.html', title: '클리포는 어떤 서비스인가요?', dur: '2:47', yt: 'ur5zwUVFnj4',
+  { id: 'S0', cat: 'start', art: 'intro', guide: 'index.html', title: '클리포는 어떤 서비스인가요?', dur: '2:47', yt: 'KPQCto3Wpv4',
     mp4: 'video/s0.mp4?v=4', poster: 'video/s0_poster.jpg?v=2', screen: '전체', isNew: false,
     summary: '서·논술형 채점부터 생기부 기록까지, 선생님의 한 학기를 클리포로 어떻게 보내는지 3분 안에 봐요. AI가 점수와 기록을 정하지 않아요. 제안을 읽고 결정하는 건 언제나 선생님이에요.' },
 
   // 수업·참여 학생 — 수업 단위. 학생 '계정'(등록·비밀번호)은 학교 설정 탭
-  { id: 'A8', cat: 'class', art: 'cat_class', title: '수업 만들고 수정·보관·삭제하기', dur: '1:24', yt: '_mBaESykMoE',
+  { id: 'A8', cat: 'class', art: 'cat_class', title: '수업 만들고 수정·보관·삭제하기', dur: '1:24', yt: 'UOvbf9e8C_4',
     mp4: 'video/a8.mp4?v=11', poster: 'video/a8_poster.jpg?v=7', screen: '홈 · 내 수업', isNew: false,
     summary: '홈의 수업 만들기에서 학기·학년, 과목, 수업명을 정하고 학생 등록 방식을 골라요. 학적 기준반은 참여할 학급을 고르면 그 학급 학생이 함께 들어가고, 이동수업반은 학생 단위로 두고 반 이름을 적어요. 학생을 등록하기 전에도 수업을 먼저 만들 수 있어요. 만든 수업은 카드 메뉴에서 고치고, 다 쓴 수업은 보관해요. 삭제한 수업은 복구할 수 없어요.',
     seo: "클리포 수업 만들기: 학급 · 이동수업반 학생 등록과 수업 수정 · 보관 · 삭제",
@@ -47,7 +47,7 @@ window.VIDEOS = [
       ["보관하거나 삭제하기", "다 쓴 수업은 보관해요. 보관한 수업은 홈에서 「보관한 수업 보기」를 켜면 볼 수 있어요. 삭제한 수업은 복구할 수 없으니, 망설여지면 보관해요."]
     ],
     howtoNote: "수업을 만든 뒤 학생이 바뀌면 「참여 학생 더하고 빼기」 영상을 이어서 볼 수 있어요." },
-  { id: 'A9', cat: 'class', art: 'people_plus', title: '참여 학생 더하고 빼기', dur: '1:09', yt: 'lAI_QiqAnv0',
+  { id: 'A9', cat: 'class', art: 'people_plus', title: '참여 학생 더하고 빼기', dur: '1:09', yt: '0l8aV4Hh958',
     mp4: 'video/a9.mp4?v=10', poster: 'video/a9_poster.jpg?v=6', screen: '수업 홈 · 참여 학생 관리 · 참여 학생 추가 / 제외', isNew: false,
     summary: '수업 홈의 참여 학생 옆 관리를 누르면 학급마다 들어온 학생 수가 보여요. 참여 학생 추가 / 제외에서 왼쪽 학생을 체크해 추가해요. 학생을 제외하면 이 수업의 과제 · 평가 기록과 관찰 기록이 지워지고 되돌릴 수 없어요. 남겨야 할 기록이 없는지 확인한 뒤 오른쪽에서 체크해 제외하고 저장해요. 이동수업반은 반마다 따로 고치고, 목록에 없는 학생은 학교 설정에서 먼저 등록해요.',
     seo: "수업 참여 학생 추가 · 제외: 반 명단이 바뀌었을 때 고치는 법",
@@ -61,7 +61,7 @@ window.VIDEOS = [
       ["수행평가 시작하기", "명단을 맞췄으면 수업 홈의 「수행평가 설계하기」로 이 학생들과 수행평가를 시작해요."]
     ],
     howtoNote: "전학생을 수업에 넣는 방법은 「전학생 등록하고 수업에 추가하기」 영상에서 볼 수 있어요." },
-  { id: 'A11', cat: 'class', art: 'person_in', since: '2026-11-17', title: '전학생 등록하고 수업에 추가하기', dur: '1:13', yt: 'yW3uJ1eEhDQ',
+  { id: 'A11', cat: 'class', art: 'person_in', since: '2026-11-17', title: '전학생 등록하고 수업에 추가하기', dur: '1:13', yt: 'G8Qt6xNM32o',
     mp4: 'video/a11.mp4?v=4', poster: 'video/a11_poster.jpg?v=2', screen: '학교 설정 · 학생 / 수업 홈 · 전학생 안내', isNew: false,
     summary: '학교 설정에서 학생을 등록할 때 전학생이에요를 체크하면 학년도와 학년이 같은 수업 홈에 안내가 떠요. 확인하기에서 학생을 확인하고 추가하며, 이동수업반은 학생마다 넣을 반을 골라요. 안내된 학생을 이 수업에 하나도 넣지 않을 때만 다시 보지 않기를 눌러요. 잘못 체크했다면 학생 목록의 수정에서 해제해요.',
     seo: "클리포에 전학생 등록하고 수업 참여 학생으로 추가하기",
@@ -73,7 +73,7 @@ window.VIDEOS = [
       ["넣지 않을 수업 정리하기", "추가하면 안내가 사라지고 참여 학생 수가 늘어요. 안내된 전학생을 이 수업에 하나도 넣지 않을 때만 「다시 보지 않기」를 눌러요. 지금 안내된 학생 모두에게 적용돼요."],
       ["잘못 체크했을 때", "학생 목록 「정보 수정」 열의 「수정」에서 「전학생이에요」를 해제해요. 아직 추가하지 않은 수업의 안내에서 빠지고, 이미 추가한 수업은 그대로예요."]
     ] },
-  { id: 'A6', cat: 'class', art: 'phone', title: '참여 학생에게 로그인 방법 안내하기', dur: '1:22', yt: '_ULVuA5Doro',
+  { id: 'A6', cat: 'class', art: 'phone', title: '참여 학생에게 로그인 방법 안내하기', dur: '1:22', yt: 'phFRkXb7QpI',
     mp4: 'video/a6.mp4?v=9', poster: 'video/a6_poster.jpg?v=4', screen: '학생 로그인 화면 · 학교 설정 · 학생', isNew: false,
     summary: '학생은 가입하지 않아요. clipo.ai의 학생 로그인에서 학년도와 학교를 고르고, 아이디(학번)와 초기 비밀번호(이름을 영문 자판으로 친 글자)로 들어와요. 학생이 비밀번호를 잊으면 「학교 설정」의 「학생」 목록에서 한 명씩 또는 학급 학생을 모두 골라 바꿔 줄 수 있어요. 학생 매뉴얼을 받아 나눠 주면 안내가 쉬워요. 학생은 첫 로그인 뒤 안내에 따라 새 비밀번호로 바꿔요.',
     seo: "클리포 학생 로그인 방법: 아이디 · 초기 비밀번호 안내와 비밀번호 바꾸기",
@@ -90,10 +90,10 @@ window.VIDEOS = [
   // 수행평가 설계 — 순서 = 제품 `수행평가 만들기` 메뉴(새로 만들기 · 복사해서 만들기 · 평가계획에서 가져오기) → 채점기준 AI → 원칙 → 직접 쓰는 과제
   // B1 = 새로 만들기 한 편에 성취기준 고르기(고르면 상·중·하 자동, 직접 고칠 수 있음) · 채점기준 직접 추가 · 미제출·미응시 처리까지(옛 B3·B7 합침)
   // 이론 묶음 R0 → R1 → R2. R0는 설계 탭 맨 앞. next = 영상 끝 '다음 영상 보기'가 묶음을 건너 잇는 곳
-  { id: 'R0', cat: 'design', art: 'compass', guide: 'ch1.html', next: 'R1', title: '수행평가, AI와 함께 제대로 하는 법', dur: '2:20', yt: '6t6dOyvgztI',
+  { id: 'R0', cat: 'design', art: 'compass', guide: 'ch1.html', next: 'R1', title: '수행평가, AI와 함께 제대로 하는 법', dur: '2:20', yt: 'ArOTPgO3jv8',
     mp4: 'video/r0.mp4?v=9', poster: 'video/r0_poster.jpg?v=3', screen: '연수 자료 · 수행평가의 원칙', isNew: false,
     summary: '서·논술형 수행평가가 왜 필요하고 왜 늘리기 어려운지, AI와 함께 어떤 원칙으로 풀지 짚어요. 클리포는 답안을 읽고 피드백 초안을 만들고, 기준과 점수는 선생님이 정해요.' },
-  { id: 'B1', cat: 'design', art: 'target', title: '수행평가 새로 만들기', dur: '1:18', yt: '4x1CO7-g4Xg',
+  { id: 'B1', cat: 'design', art: 'target', title: '수행평가 새로 만들기', dur: '1:18', yt: '8hB1HxgUSxU',
     mp4: 'video/b1.mp4?v=8', poster: 'video/b1_poster.jpg?v=5', screen: '수행평가 설계', isNew: false,
     summary: '수행평가 만들기 › 새로 만들기를 골라 이름과 공개 여부를 정해요. 성취기준을 검색해 고르면 대부분의 과목은 성취수준이 함께 들어오고, 채점기준은 직접 추가로 채점요소를 적고 요소의 급간마다 점수·기준을 적어요. 점수 산출 방법, 미제출·미응시 점수, 과제물 받는 방법을 정해 설계를 저장해요.',
     seo: "서술형 수행평가 만들기: 성취기준 · 채점기준(루브릭) 설정 방법",
@@ -135,7 +135,7 @@ window.VIDEOS = [
       ["설계를 평가계획으로 남기기", "반대로 수업에서 만든 설계를 다른 수업에서도 쓰려면 「평가계획으로 내보내기」를 눌러 평가계획으로 남겨요."]
     ] },
   // B2 = 채점기준 AI 생성 창의 방법들(한두 문장 · 활동지 올리기 · 쓰던 채점기준표 사진)을 한 편에(옛 B4·B8 합침)
-  { id: 'B2', cat: 'design', art: 'tags', guide: 'ch2.html', title: '채점기준 AI로 만들기: 문장·활동지·사진', dur: '1:10', yt: 'bvNmzOaDg-A',
+  { id: 'B2', cat: 'design', art: 'tags', guide: 'ch2.html', title: '채점기준 AI로 만들기: 문장·활동지·사진', dur: '1:10', yt: 'q_eFl9I1PKA',
     mp4: 'video/b2.mp4?v=9', poster: 'video/b2_poster.jpg?v=5', screen: '수행평가 설계', isNew: false,
     summary: '채점기준 AI 생성 창에서 한두 문장으로 적거나, 활동지·채점기준표 사진을 올리거나, 채점요소와 급간 수만 정해 초안을 받아요. 받은 기준 가운데 쓸 것만 골라 담고, 선생님 기준으로 고쳐 써요.',
     seo: "채점기준표(루브릭) AI로 만들기: 문장 · 활동지 · 채점기준표 사진으로",
@@ -150,11 +150,11 @@ window.VIDEOS = [
     ],
     howtoNote: "기준을 고치기 전과 후의 채점 결과는 「채점기준 잘 쓰는 법」 영상에서 볼 수 있어요." },
   // 원칙 영상(2~3분) — AI 채점 가이드 2장 기반, 시연 계정 실제 화면. 영상 소스 clipo_promo_video `Learn-Rubric` (09-23 첫 게시, 내용은 다듬는 중)
-  { id: 'R1', cat: 'design', art: 'compass', guide: 'contest.html#tips', next: 'R2', title: '채점기준 잘 쓰는 법', dur: '5:20', yt: 'qseAFZG1B6k',
+  { id: 'R1', cat: 'design', art: 'compass', guide: 'contest.html#tips', next: 'R2', title: '채점기준 잘 쓰는 법', dur: '5:20', yt: 'OtJg49e_XZI',
     mp4: 'video/rubric.mp4?v=20', poster: 'video/rubric_poster.jpg?v=10', screen: '수행평가 설계', isNew: false,
     summary: '초4 사회·고1 미술·고1 영어·중2 역사·중2 수학 선생님이 채점기준을 어떻게 고쳤고, 그랬더니 AI 채점이 어떻게 달라졌는지 봐요. 어디를 볼지, 어떻게 가를지, 만점을 어디까지 둘지 세 가지로 정리해요.' },
   // B5 = 직접 쓰는 과제 한 편에 다문항(09-22) + 작성 과정 기록을 함께
-  { id: 'B5', cat: 'design', art: 'writing_log', since: '2026-09-22', title: '학생이 클리포에 직접 쓰는 과제 만들기', dur: '1:13', yt: 'bw80QR9gW8k',
+  { id: 'B5', cat: 'design', art: 'writing_log', since: '2026-09-22', title: '학생이 클리포에 직접 쓰는 과제 만들기', dur: '1:13', yt: 'Yero7aAD9_0',
     mp4: 'video/b5.mp4?v=8', poster: 'video/b5_poster.jpg?v=5', screen: '수행평가 설계 · 과제물 관리', isNew: false,
     summary: '학생 직접 입력 또는 제출을 고르고 클리포에서 직접 작성으로 문항을 여러 개 낼 수 있어요. 문항마다 권장 글자 수를 정하고, 과제 전체에 붙여넣기 막기와 파일 제출을 고르며, 제출 기간은 학급별로 정할 수 있어요. 제출 뒤에는 과제물 관리에서 작성 과정 기록을 답안을 이해하는 참고 정보로 볼 수 있어요.',
     seo: "학생이 직접 쓰는 서술형 과제 만들기: 온라인 제출과 작성 과정 기록",
@@ -202,7 +202,7 @@ window.VIDEOS = [
       ["일괄 업로드는 다시 쓰지 않기", "몇 명만 바꿀 땐 학급 일괄 업로드를 다시 쓰지 않아요. 일괄로 다시 올리면 과제물과 채점 결과가 지워져요."],
       ["바꾼 파일로 다시 채점하기", "마감 전이라면 언제든 학생별로 바꿀 수 있어요. 파일만 바꾸면 점수는 그대로라, 수행평가 채점에서 그 학생을 다시 채점해요. 학생 한 명에 AI 크레딧 1개가 다시 쓰여요."]
     ] },
-  { id: 'C4', cat: 'files', art: 'send', title: '학생 작성 과정 기록 보기', dur: '0:49', yt: 'zM6kXb0Sh5A',
+  { id: 'C4', cat: 'files', art: 'send', title: '학생 작성 과정 기록 보기', dur: '0:49', yt: 'FslKhsMhEfk',
     mp4: 'video/c4.mp4?v=7', poster: 'video/c4_poster.jpg?v=4', screen: '과제물 관리', isNew: false,
     summary: '학생이 클리포에서 직접 쓴 과제는 과제 제출 현황에서 글자 수와 작성 기록을 볼 수 있어요. 글자 수가 늘어난 흐름, 다른 화면을 본 횟수와 작성 화면을 벗어난 시간이 그래프로 나와요. 부정행위를 판단하는 기록이 아니라 평가와 상담의 참고자료예요.' },
   { id: 'C6', cat: 'files', art: 'phone_up', title: '학생 제출 화면 살펴보기', dur: '0:52', yt: '9-Z4fFEZFxY',
@@ -217,7 +217,7 @@ window.VIDEOS = [
   { id: 'D1', cat: 'grading', art: 'magnifier', guide: 'ch4.html', title: 'AI로 채점할 수 있는 답안', dur: '1:15', yt: 'JDw__d2ni64',
     mp4: 'video/d1.mp4?v=9', poster: 'video/d1_poster.jpg?v=4', screen: '수행평가 채점', isNew: false,
     summary: '줄글·수식·표·그림 답안은 채점돼요. 직접 그린 그래프나 개수 세기는 결과를 한 번 확인하고, 지도 위 표기는 아직 어려워요.' },
-  { id: 'D2', cat: 'grading', art: 'bubble_score', guide: 'ch5.html', title: 'AI 채점 결과 보고 점수 확정하기', dur: '2:17', yt: 'MsjwQlwQsLg',
+  { id: 'D2', cat: 'grading', art: 'bubble_score', guide: 'ch5.html', title: 'AI 채점 결과 보고 점수 확정하기', dur: '2:17', yt: 'kWzY0WCtJAo',
     mp4: 'video/d2.mp4?v=14', poster: 'video/d2_poster.jpg?v=5', screen: '수행평가 채점', isNew: false,
     summary: '학급 채점 현황 1단계에서 AI 채점을 실행하면 학생마다 AI 점수와 근거가 나와요. 상세 보기에서 「채점 근거 한 눈에 보기」로 답안의 강점과 보완할 점을 먼저 훑어요. 점수를 직접 정할 학생은 근거를 읽고 급간 점수를 골라 저장하고, AI 점수를 그대로 쓸 학생은 2단계에서 한 번에 확정해요. 1단계에서 다시 채점하면 AI 크레딧이 다시 차감되고 AI 점수 · 근거 · 피드백은 새 결과로 바뀌며, 선생님이 저장한 점수는 그대로 남아요.',
     seo: "서술형 수행평가 AI 채점 사용법: 채점 결과 보고 점수 확정하기",
@@ -307,7 +307,7 @@ window.VIDEOS = [
   { id: 'E1', cat: 'record', art: 'compass', since: '2026-07-22', title: '세특 초안 다듬기', dur: '0:54', yt: 'P5HYhWfETYk',
     mp4: 'video/e1.mp4?v=8', poster: 'video/e1_poster.jpg?v=4', screen: '세부능력 및 특기사항 지원 · 세특 간편 생성기', isNew: false,
     summary: '세특 표 아래 AI 기록 다듬기에서 학생을 여러 명 고르고 바꿀 방향을 한 줄 적으면 다듬은 기록이 새로 생겨요. 화살표로 다듬기 전 기록과 견줘 고르고, 가져와 고쳐 저장해요.' },
-  { id: 'E2', cat: 'record', art: 'book_tags', title: '활동 키워드로 세특 초안 만들기 (간편 생성기)', dur: '1:59', yt: 'Prid_LHBFKM',
+  { id: 'E2', cat: 'record', art: 'book_tags', title: '활동 키워드로 세특 초안 만들기 (간편 생성기)', dur: '1:59', yt: '4rbgd-J8OW4',
     mp4: 'video/e2.mp4?v=12', poster: 'video/e2_poster.jpg?v=6', screen: '세특 간편 생성기', isNew: false,
     summary: '채점한 과제물이 없어도 그룹을 만들고 과목·성취기준을 골라요. 학생이 쓴 자기평가서를 올려 활동 내용을 뽑거나, 선생님이 키워드와 학생의 활동을 한 문장으로 적으면 초안이 나와요. 고쳐 저장하고 엑셀로 내려받아요.',
     seo: "채점 없이 세특 AI 초안 만들기: 세특 간편 생성기 사용법",
@@ -340,7 +340,7 @@ window.VIDEOS = [
       ["AI 분석으로 활동 고르기", "「AI 자료 분석」에서 「일괄 AI 분석」을 누르고 분석할 학생을 고른 뒤 「자료 분석」을 누르면 기록할 활동을 추천해요. 「발견한 역량」과 「추천 근거」를 읽고, 기록에 넣을 활동을 선생님이 골라요."],
       ["초안 만들고 다듬기", "「기록 생성 및 수정」에서 분량을 Byte로 적고 학생마다 기록 초안을 만들어요. 초안을 가져와 선생님의 말로 다듬어 저장하고, 엑셀로 내려받아요."]
     ] },
-  { id: 'E4', cat: 'record', art: 'quote', title: '키워드와 일화로 행특 초안 만들기', dur: '1:57', yt: 'pCQeZqYrT5U',
+  { id: 'E4', cat: 'record', art: 'quote', title: '키워드와 일화로 행특 초안 만들기', dur: '1:57', yt: 'z8idQKfnHVM',
     mp4: 'video/e4.mp4?v=13', poster: 'video/e4_poster.jpg?v=5', screen: '행동특성 및 종합기록 지원', isNew: false,
     summary: '학생 그룹을 만들고 학생마다 키워드와 일화를 남겨요. 바로 적거나 엑셀로 한 번에 올릴 수 있어요. 학생을 골라 초안을 받고, 가져와 선생님 말로 고쳐 저장한 뒤 엑셀로 내려받아요.',
     seo: "행특 AI 작성법: 키워드와 일화로 행동특성 및 종합의견 초안 만들기",
@@ -384,16 +384,16 @@ window.VIDEOS = [
     ],
     howtoNote: "공동 평가는 지금 Beta예요. 사용 의견은 1:1 문의로 보낼 수 있어요." },
 
-  { id: 'A1', cat: 'school', art: 'sheet', title: '학생 계정 만들기 (한 명씩·엑셀로)', dur: '0:55', yt: 'cNA-aTi8A6U',
+  { id: 'A1', cat: 'school', art: 'sheet', title: '학생 계정 만들기 (한 명씩·엑셀로)', dur: '0:55', yt: 'Kib294YHC-k',
     mp4: 'video/a1.mp4?v=9', poster: 'video/a1_poster.jpg?v=5', screen: '학교 설정 · 학생', isNew: false,
     summary: '학교 설정의 학생에서 한 명씩(개별 생성) 또는 엑셀 양식으로 학생 계정을 만들어요. 아이디는 학년·반·번호로 만들어지고, 초기 비밀번호는 학생에게 따로 알려 줘요. 등록한 학생은 수업을 만들 때 학급으로 불러와요.' },
-  { id: 'A2', cat: 'school', art: 'lock', title: '학생 비밀번호 바꾸고 정보 고치기', dur: '0:56', yt: 'iDlsQlwVVII',
+  { id: 'A2', cat: 'school', art: 'lock', title: '학생 비밀번호 바꾸고 정보 고치기', dur: '0:56', yt: 'Bhp3RkhOl4k',
     mp4: 'video/a2.mp4?v=8', poster: 'video/a2_poster.jpg?v=4', screen: '학교 설정 · 학생', isNew: false,
     summary: '학생을 체크하고 비밀번호 변경에서 새 비밀번호를 넣어요. 학급 전체를 한 번에 바꿀 수도 있어요. 반·번호·이름은 정보 수정에서 고치고, 계정을 삭제하면 다른 선생님이 남긴 평가 기록까지 지워지고 되돌릴 수 없으니, 대표교사가 평가한 선생님의 동의를 받은 뒤에 해요.' },
-  { id: 'A5', cat: 'school', art: 'stamp', title: '선생님 인증 승인하고 권한 바꾸기', dur: '0:51', yt: '999lPGHDB3A',
+  { id: 'A5', cat: 'school', art: 'stamp', title: '선생님 인증 승인하고 권한 바꾸기', dur: '0:51', yt: 'hV3ge6FZRNI',
     mp4: 'video/a5.mp4?v=7', poster: 'video/a5_poster.jpg?v=4', screen: '학교 설정 · 선생님', isNew: false,
     summary: '대표교사가 선생님 탭의 인증 대기에서 새 선생님을 승인하거나 거절하고, 권한 변경에서 대표교사·일반교사를 바꿔요. 대표교사는 여러 명 둘 수 있고, 대표교사와 연락이 닿지 않으면 고객센터 1:1 문의로 알려 주시면 돼요.' },
-  { id: 'A10', cat: 'school', art: 'coins', title: '학교 이용권·공유 크레딧 관리하기', dur: '0:50', yt: 'vsoOQWf4wHA',
+  { id: 'A10', cat: 'school', art: 'coins', title: '학교 이용권·공유 크레딧 관리하기', dur: '0:50', yt: '9vuFMB6ESmY',
     mp4: 'video/a10.mp4?v=7', poster: 'video/a10_poster.jpg?v=4', screen: '학교 설정 · 학교 이용권 관리', isNew: false,
     summary: '대표교사가 학교 이용권 관리에서 빈 자리의 사용자 등록으로 쓸 선생님을 등록해요. 사용자 변경이나 공석은 고객센터로 문의하고, 추가 충전 크레딧은 공유 크레딧 관리에서 선생님께 나눠 줘요.' },
   { id: 'F4', cat: 'school', art: 'swap_school', title: '학교 옮길 때 소속 바꾸기', dur: '0:56', yt: '_DqPVh4W2AQ',
