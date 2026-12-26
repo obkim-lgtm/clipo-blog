@@ -108,7 +108,7 @@ window.VIDEOS = [
     ],
     howtoNote: "채점기준 초안을 AI로 받고 싶다면 「채점기준 AI로 만들기: 문장·활동지·사진」 영상을 이어서 볼 수 있어요." },
   // B6 = 복사는 평가계획 쪽(평가계획 만들기 → 복사해서 만들기, 다른 선생님의 평가계획) → 수행평가 설계에서 평가계획에서 가져오기
-  { id: 'B6', cat: 'design', art: 'book_tags', title: '다른 선생님 평가계획 복사해서 쓰기', dur: '1:20', yt: 'cbebQoDCah4',
+  { id: 'B6', cat: 'design', art: 'book_tags', title: '다른 선생님 평가계획 복사해서 쓰기', dur: '1:20', yt: 'tjehoGIsBeo',
     mp4: 'video/b6.mp4?v=9', poster: 'video/b6_poster.jpg?v=5', screen: '평가계획 · 수행평가 설계', isNew: false,
     summary: '평가계획 메뉴의 평가계획 만들기 › 복사해서 만들기에서 다른 선생님의 평가계획을 찾아 복사 생성해요. 내용이 채워진 채 열리면 우리 반에 맞게 고쳐 저장하고, 수업의 수행평가 설계에서 평가계획에서 가져오기로 불러와요. 수업에서는 수행평가 만들기 › 평가계획에서 가져오기로 복사한 계획을 불러와 시작해요.',
     seo: "다른 선생님 평가계획 복사해서 수행평가 만들기",
@@ -121,7 +121,7 @@ window.VIDEOS = [
       ["수업에서 가져오기", "수업의 「수행평가 만들기」에서 「평가계획에서 가져오기」를 골라, 복사한 계획을 적용해요."],
       ["받는 방법 정해 저장하기", "과제물 받는 방법을 정해 저장하면 수행평가가 만들어져요."]
     ] },
-  { id: 'P1', cat: 'design', art: 'clipboard', title: '평가계획에서 가져와 만들기', dur: '1:08', yt: '85benoh-b0k',
+  { id: 'P1', cat: 'design', art: 'clipboard', title: '평가계획에서 가져와 만들기', dur: '1:08', yt: 'cgefMzPZ8Ss',
     mp4: 'video/p1.mp4?v=8', poster: 'video/p1_poster.jpg?v=5', screen: '평가계획 · 수행평가 설계', isNew: false,
     summary: '평가계획 메뉴에서 성취기준과 채점기준을 담은 평가계획을 만들어 두면, 수업마다 수행평가 만들기 › 평가계획에서 가져오기로 불러와 시작할 수 있어요. 수업에서 만든 설계를 평가계획으로 내보낼 수도 있어요.',
     seo: "평가계획 하나로 여러 수업의 수행평가 만들기",
@@ -171,7 +171,7 @@ window.VIDEOS = [
 
   // 과제물 관리
   // 순서 = 올리는 방법(스캔 PDF · 여러 파일 · 한 명) → 학생 제출 보기 → 학생 화면 → 원칙. 과제물 인식(OCR) 확인은 채점 탭 D6
-  { id: 'C3', cat: 'files', art: 'scanner', guide: 'ch4.html', since: '2026-12-17', title: '반 전체 스캔 PDF 학생별로 나눠 올리기', dur: '1:26', yt: 'fCLKCvRMFGo',
+  { id: 'C3', cat: 'files', art: 'scanner', guide: 'ch4.html', since: '2026-12-17', title: '반 전체 스캔 PDF 학생별로 나눠 올리기', dur: '1:26', yt: 'OMxL3pzawRM',
     mp4: 'video/c3.mp4?v=11', poster: 'video/c3_poster.jpg?v=8', screen: '과제물 관리', isNew: false,
     summary: '학급 일괄 업로드는 평가 설계에서 선생님 직접 일괄 업로드를 고른 과제에서 보여요. 일부 학생만 바꿀 땐 학생 줄에서 따로 올려요. 업로드 방식에서 「반 전체를 스캔한 PDF 1개」를 고르고 PDF를 올린 뒤 「학번 자동 인식 시작」을 누르면, AI가 페이지마다 학번과 이름을 읽어 학생별로 나눠요. 표와 왼쪽 화면에서 나뉜 결과를 확인하고, 다르게 나뉜 학생은 페이지 번호를 수정해요. 페이지가 배정되지 않은 학생은 미제출로 남아요. 「파일 업로드」를 누르면 미제출 학생이 있을 때 몇 명에게 올라가는지 확인하고, 반에 이미 올린 과제가 있으면 채점 결과와 함께 지워진다는 확인을 한 번 더 받아요. 이때 미제출로 둔 학생의 기존 과제도 지워져요. 올린 뒤에는 수행평가 채점에서 AI 채점을 실행해요.',
     seo: "스캔 PDF 학생별 분할 업로드: 학번 자동 인식으로 반 전체 답안 한 번에 올리기",
@@ -186,10 +186,10 @@ window.VIDEOS = [
       ["AI 채점 실행하기", "학생마다 파일이 들어가고 미제출 학생이 남아요. 수행평가 채점에서 AI 채점을 실행해요."]
     ],
     howtoNote: "학생별로 나뉜 파일이 따로 있다면 「여러 학생 파일 한 번에 올리기」를, 한 학생 것만 바꾸려면 「학생 한 명 과제물 따로 올리거나 바꾸기」 영상을 이어서 볼 수 있어요." },
-  { id: 'C2', cat: 'files', art: 'upload_many', since: '2026-08-06', title: '여러 학생 파일 한 번에 올리기', dur: '1:06', yt: 'nCWtSYMuFco',
+  { id: 'C2', cat: 'files', art: 'upload_many', since: '2026-08-06', title: '여러 학생 파일 한 번에 올리기', dur: '1:06', yt: '6I-Kp1zvCgo',
     mp4: 'video/c2.mp4?v=11', poster: 'video/c2_poster.jpg?v=5', screen: '과제물 관리', isNew: false,
     summary: '학급 일괄 업로드는 평가 설계에서 선생님 직접 일괄 업로드를 고른 과제에서 보이고, 그 반 과제물을 새로 등록해요. 일부 학생만 바꿀 땐 학생 줄에서 따로 올려요. 이미 등록된 과제물이 있으면 초기화에 동의할지 묻고, 동의하면 그 반의 과제물과 채점 결과가 모두 지워져요. 학생별로 나뉜 과제물 파일을 한 번에 고르면, 파일 이름의 학생 이름으로 학생과 짝지어져요. 목록을 펼쳐 짝이 맞는지 확인하고, 짝을 못 찾은 파일은 「확인 필요」에서 학생을 직접 고르거나 등록 안 함을 골라요. 등록한 뒤, 수행평가 채점에서 AI 채점을 실행해요.' },
-  { id: 'C1', cat: 'files', art: 'upload_one', title: '학생 한 명 과제물 따로 올리거나 바꾸기', dur: '1:05', yt: '92XrBfRaTdg',
+  { id: 'C1', cat: 'files', art: 'upload_one', title: '학생 한 명 과제물 따로 올리거나 바꾸기', dur: '1:05', yt: 'pfBveG1D3jg',
     mp4: 'video/c1.mp4?v=10', poster: 'video/c1_poster.jpg?v=5', screen: '과제물 관리', isNew: false,
     summary: '과제 제출 현황 맨 오른쪽 과제물 관리에서 미제출 학생은 업로드, 이미 낸 학생은 변경/삭제로 그 학생의 파일만 올리거나 바꿔요. 몇 명만 바꿀 때 학급 일괄 업로드를 다시 쓰면 기존 과제와 채점 결과가 모두 지워져요. 바꾼 학생은 수행평가 채점에서 다시 채점해요(학생 한 명에 AI 크레딧 1개가 다시 쓰여요).',
     seo: "학생 한 명 과제물 따로 올리기 · 파일 바꾸기",
@@ -205,16 +205,16 @@ window.VIDEOS = [
   { id: 'C4', cat: 'files', art: 'send', title: '학생 작성 과정 기록 보기', dur: '0:49', yt: 'FslKhsMhEfk',
     mp4: 'video/c4.mp4?v=7', poster: 'video/c4_poster.jpg?v=4', screen: '과제물 관리', isNew: false,
     summary: '학생이 클리포에서 직접 쓴 과제는 과제 제출 현황에서 글자 수와 작성 기록을 볼 수 있어요. 글자 수가 늘어난 흐름, 다른 화면을 본 횟수와 작성 화면을 벗어난 시간이 그래프로 나와요. 부정행위를 판단하는 기록이 아니라 평가와 상담의 참고자료예요.' },
-  { id: 'C6', cat: 'files', art: 'phone_up', title: '학생 제출 화면 살펴보기', dur: '0:52', yt: '9-Z4fFEZFxY',
+  { id: 'C6', cat: 'files', art: 'phone_up', title: '학생 제출 화면 살펴보기', dur: '0:52', yt: 'YRGMROdBqfU',
     mp4: 'video/c6.mp4?v=7', poster: 'video/c6_poster.jpg?v=4', screen: '학생 화면', isNew: false,
     summary: '학생은 과제 목록에서 제출하기를 눌러 안내를 확인하고, 과제 안내와 문항을 읽고 답을 써요. 다 쓰면 과제 제출을 누르고, 마감 전이라면 고쳐서 다시 낼 수 있어요.' },
-  { id: 'R2', cat: 'files', art: 'compass', guide: 'ch3.html', next: 'C3', title: 'AI가 잘 읽는 과제물 준비하기', dur: '1:59', yt: 'MxoXT7aDIlY',
+  { id: 'R2', cat: 'files', art: 'compass', guide: 'ch3.html', next: 'C3', title: 'AI가 잘 읽는 과제물 준비하기', dur: '1:59', yt: 'yugqZGuH74A',
     mp4: 'video/prepare.mp4?v=11', poster: 'video/prepare_poster.jpg?v=5', screen: '과제물 관리', isNew: false,
     summary: '종이 과제물은 AI가 글씨를 먼저 읽어요. 활동지를 만들 때, 학생이 쓸 때, 걷어서 올릴 때, 잘못 읽히기 쉬운 것과 대신 할 것을 봐요.' },
 
   // 수행평가 채점
   // 순서 = 채점 전 확인 → 점수 매기기(근거·고치기·재실행·확정) → 피드백·공개
-  { id: 'D1', cat: 'grading', art: 'magnifier', guide: 'ch4.html', title: 'AI로 채점할 수 있는 답안', dur: '1:13', yt: 'JDw__d2ni64',
+  { id: 'D1', cat: 'grading', art: 'magnifier', guide: 'ch4.html', title: 'AI로 채점할 수 있는 답안', dur: '1:13', yt: 'gOFhG2sC9G8',
     mp4: 'video/d1.mp4?v=10', poster: 'video/d1_poster.jpg?v=4', screen: '수행평가 채점', isNew: false,
     summary: '줄글·수식·표·그림 답안은 채점돼요. 직접 그린 그래프나 개수 세기는 결과를 한 번 확인하고, 지도 위 표기는 아직 어려워요.' },
   { id: 'D2', cat: 'grading', art: 'bubble_score', guide: 'ch5.html', title: 'AI 채점 결과 보고 점수 확정하기', dur: '2:17', yt: 'kWzY0WCtJAo',
@@ -249,10 +249,10 @@ window.VIDEOS = [
   { id: 'D12', cat: 'grading', art: 'magnifier', since: '2026-12-07', title: '채점 근거, 답안에서 바로 찾기', dur: '0:53', yt: '-9i6K6bKwk0',
     mp4: 'video/d12.mp4?v=2', poster: 'video/d12_poster.jpg?v=1', screen: '수행평가 채점 · 학생 상세 · 인식 결과', isNew: true,
     summary: '학생 상세의 인식 결과 탭에서 AI가 채점 근거로 본 답안 부분에 점선과 번호가 보여요. 채점 근거를 누르면 답안의 그 부분이 칠해지고, 다시 누르면 다음 곳으로 넘어가요. 답안의 점선을 누르면 그 채점요소의 근거로 이동해요. 근거와 답안을 맞춰 보고 점수를 정해요.' },
-  { id: 'D9', cat: 'grading', art: 'export', title: '채점 결과 엑셀로 받기', dur: '0:54', yt: '3fE7z67c_bk',
+  { id: 'D9', cat: 'grading', art: 'export', title: '채점 결과 엑셀로 받기', dur: '0:54', yt: 'mdNA_cylA5g',
     mp4: 'video/d9.mp4?v=3', poster: 'video/d9_poster.jpg?v=1', screen: '수행평가 채점 · 학급 채점 현황', isNew: true,
     summary: '채점 목록의 결과 확인에서 학급 점수 분포를 먼저 보고, 학급 채점 현황의 채점 결과 다운로드로 엑셀을 받아요. 학생마다 총점과 채점요소 점수, 선생님 작성 피드백이 들어 있어요. 선생님이 점수를 정해 저장한 학생만 점수가 채워져요.' },
-  { id: 'D11', cat: 'grading', art: 'lock', title: '수행평가 마감하고 다시 열기', dur: '1:01', yt: 'P7VJ517dSNY',
+  { id: 'D11', cat: 'grading', art: 'lock', title: '수행평가 마감하고 다시 열기', dur: '1:01', yt: 'TIAcStMLhd0',
     mp4: 'video/d11.mp4?v=4', poster: 'video/d11_poster.jpg?v=2', screen: '수행평가 채점', isNew: true,
     summary: '한 명이라도 채점했으면 채점 목록에서 마감할 수 있어요. 마감하면 학생에게 점수와 피드백도 같이 공개돼요. 확인창에는 이 말이 없어요. 마감한 수행평가로 세특 초안을 만들 수 있어요. 마감 중에는 과제물 저장, 다시 채점, 점수 고치기가 잠겨요. 늦게 낸 답안을 반영하려면 「마감 취소」를 눌러요. 확인창 없이 바로 풀리고 결과 공개도 같이 꺼져요. 답안을 올려 채점한 뒤 다시 마감해요.',
     seo: "수행평가 마감과 마감 취소: 늦게 낸 답안 채점하는 법",
@@ -264,7 +264,7 @@ window.VIDEOS = [
       ["마감 취소하기", "고칠 게 생기면 「마감 취소」를 눌러요. 확인창 없이 바로 마감 전으로 돌아가고, 결과 공개도 같이 꺼져요."],
       ["고치고 다시 마감하기", "늦게 낸 답안을 올리고 그 학생만 채점해요. 다 됐으면 다시 마감하고 세특으로 넘어가요."]
     ] },
-  { id: 'D3', cat: 'grading', art: 'bubble_pen', title: '피드백 다듬고 학생에게 공개하기', dur: '1:37', yt: 'b1yuPYfBvY8',
+  { id: 'D3', cat: 'grading', art: 'bubble_pen', title: '피드백 다듬고 학생에게 공개하기', dur: '1:37', yt: '5VHvj4_qEY8',
     mp4: 'video/d3.mp4?v=9', poster: 'video/d3_poster.jpg?v=4', screen: '수행평가 채점', isNew: false,
     summary: 'AI 피드백 초안을 선생님 피드백 칸으로 옮겨 다듬어요. 결과 공개에서 클리포로 볼지 PDF로 받을지 정해요. 클리포로 공개할 때는 학생과 항목 · 기간을 골라 미리보기로 확인한 뒤 저장하고, PDF는 출력 화면에서 한 번에 또는 학생마다 출력해요.',
     seo: "서술형 피드백 AI 초안 다듬고 학생에게 채점 결과 공개하기",
