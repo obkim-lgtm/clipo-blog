@@ -233,8 +233,8 @@ window.VIDEOS = [
       ["3단계로 넘어가기", "점수를 확정했으면 3단계에서 학생에게 결과를 공개해요."]
     ],
     howtoNote: "점수가 기대와 많이 다르면 「인식 결과 확인하고 다시 채점하기」 영상에서 원인을 찾는 순서를 볼 수 있어요." },
-  { id: 'D6', cat: 'grading', art: 'scan_text', since: '2026-11-17', title: '인식 결과 확인하고 다시 채점하기', dur: '1:26', yt: 'Q83Bst1ursc',
-    mp4: 'video/d6.mp4?v=5', poster: 'video/d6_poster.jpg?v=3', screen: '수행평가 채점 · 학생 상세 · 인식 결과', isNew: false,
+  { id: 'D6', cat: 'grading', art: 'scan_text', since: '2026-11-17', title: '인식 결과 확인하고 다시 채점하기', dur: '1:42', yt: 'Q83Bst1ursc',
+    mp4: 'video/d6.mp4?v=6', poster: 'video/d6_poster.jpg?v=3', screen: '수행평가 채점 · 학생 상세 · 인식 결과', isNew: false,
     summary: '점수가 생각과 다르면 인식 결과 탭에서 AI가 읽은 답을 먼저 살펴봐요. 확인 필요가 붙은 문항부터 원본과 맞춰 보고, 잘못 읽힌 곳은 결과 수정에서 바로잡아 다시 채점해요. 읽은 답이 맞으면 다시 채점에서 점수 수준을 조정해요.',
     seo: "AI 채점 점수가 다를 때: 손글씨 인식 결과 확인하고 다시 채점하기",
     howtoIntro: "AI 점수가 기대와 다르다면, AI가 답을 제대로 읽었는지부터 확인하고 고쳐서 다시 채점할 수 있어요.",
@@ -246,8 +246,8 @@ window.VIDEOS = [
       ["개선 의견 보내기", "잘못 읽힌 곳이 있었다면 「개선 의견 보내기」로 그 유형을 알려 줄 수 있어요. 인식 품질을 높이는 데 쓰여요."],
       ["읽은 답이 맞으면 점수 수준 조절하기", "읽은 답은 맞는데 점수가 다르면 「다시 채점」에서 「점수 수준」을 「직전보다 낮게」나 「직전보다 높게」로 골라 다시 채점해요. 이때도 학생 한 명에 AI 크레딧 1개가 쓰이고, 선생님이 확정한 점수는 그대로 남아요."]
     ] },
-  { id: 'D12', cat: 'grading', art: 'magnifier', since: '2026-12-07', title: '채점 근거, 답안에서 바로 찾기', dur: '0:53', yt: '-9i6K6bKwk0',
-    mp4: 'video/d12.mp4?v=2', poster: 'video/d12_poster.jpg?v=1', screen: '수행평가 채점 · 학생 상세 · 인식 결과', isNew: true,
+  { id: 'D12', cat: 'grading', art: 'magnifier', since: '2026-12-07', title: '채점 근거, 답안에서 바로 찾기', dur: '0:57', yt: '-9i6K6bKwk0',
+    mp4: 'video/d12.mp4?v=3', poster: 'video/d12_poster.jpg?v=1', screen: '수행평가 채점 · 학생 상세 · 인식 결과', isNew: true,
     summary: '학생 상세의 인식 결과 탭에서 AI가 채점 근거로 본 답안 부분에 점선과 번호가 보여요. 채점 근거를 누르면 답안의 그 부분이 칠해지고, 다시 누르면 다음 곳으로 넘어가요. 답안의 점선을 누르면 그 채점요소의 근거로 이동해요. 근거와 답안을 맞춰 보고 점수를 정해요.' },
   { id: 'D9', cat: 'grading', art: 'export', title: '채점 결과 엑셀로 받기', dur: '0:54', yt: 'mdNA_cylA5g',
     mp4: 'video/d9.mp4?v=3', poster: 'video/d9_poster.jpg?v=1', screen: '수행평가 채점 · 학급 채점 현황', isNew: true,
@@ -281,8 +281,8 @@ window.VIDEOS = [
     ] },
 
   // 생기부 — 순서 = 수업 세특 → 다듬기 → 간편 생성기 → 창체 → 행특. 초등 교과학습발달상황(E6)은 뺌, NEIS 글자 수(E5)는 E0·E1 안에서
-  { id: 'E0', cat: 'record', art: 'notebook', title: '채점 결과로 세특 초안 만들기', dur: '1:46', yt: 'hYQOmiOtVi8',
-    mp4: 'video/e0.mp4?v=8', poster: 'video/e0_poster.jpg?v=4', screen: '수행평가 채점 · 세부능력 및 특기사항 지원', isNew: false,
+  { id: 'E0', cat: 'record', art: 'notebook', title: '채점 결과로 세특 초안 만들기', dur: '1:51', yt: 'hYQOmiOtVi8',
+    mp4: 'video/e0.mp4?v=9', poster: 'video/e0_poster.jpg?v=4', screen: '수행평가 채점 · 세부능력 및 특기사항 지원', isNew: false,
     summary: '세특 탭의 채점 결과 기반 카드에서 시작해요. 수행평가를 마감하고 생성 옵션에서 수행평가 · 학생을 고른 뒤 분량을 Byte로 적고, 수행 수준과 요청사항을 정하면 학생마다 다른 초안이 나와요. 기록 근거를 보며 선생님 칸에서 고쳐 저장하고, 학생마다 설정을 바꿔 다시 생성할 수 있어요.',
     seo: "세특 AI 사용법: 채점 결과로 세특 초안 만들기",
     // 12-11 루카스 검색 랜딩: 검색 설명 · 화면 큰제목 · 제목 꼬리표 없음 · 영상 아래 버튼 2개
@@ -305,7 +305,7 @@ window.VIDEOS = [
     ],
     howtoNote: "여러 학생의 초안을 한 번에 다듬으려면 「세특 초안 다듬기」 영상을, 채점한 과제물이 없는 수업이라면 「활동 키워드로 세특 초안 만들기 (간편 생성기)」 영상을 이어서 볼 수 있어요." },
   { id: 'E1', cat: 'record', art: 'compass', since: '2026-07-22', title: '세특 초안 다듬기', dur: '0:54', yt: 'P5HYhWfETYk',
-    mp4: 'video/e1.mp4?v=8', poster: 'video/e1_poster.jpg?v=4', screen: '세부능력 및 특기사항 지원 · 세특 간편 생성기', isNew: false,
+    mp4: 'video/e1.mp4?v=9', poster: 'video/e1_poster.jpg?v=4', screen: '세부능력 및 특기사항 지원 · 세특 간편 생성기', isNew: false,
     summary: '세특 표 아래 AI 기록 다듬기에서 학생을 여러 명 고르고 바꿀 방향을 한 줄 적으면 다듬은 기록이 새로 생겨요. 화살표로 다듬기 전 기록과 견줘 고르고, 가져와 고쳐 저장해요.' },
   { id: 'E2', cat: 'record', art: 'book_tags', title: '활동 키워드로 세특 초안 만들기 (간편 생성기)', dur: '1:59', yt: '4rbgd-J8OW4',
     mp4: 'video/e2.mp4?v=12', poster: 'video/e2_poster.jpg?v=6', screen: '세특 간편 생성기', isNew: false,
@@ -326,8 +326,8 @@ window.VIDEOS = [
       ["다듬고 엑셀로 내려받기", "「기록 편집」에서 초안을 가져와 선생님의 말로 고쳐요. 여러 기록의 표현을 함께 바꾸려면 화면 아래 「AI 기록 다듬기」를 써요. 저장한 뒤 엑셀로 내려받아 나이스에 옮겨요."]
     ],
     howtoNote: "간편 생성기는 수업에서 채점 결과로 만드는 세특과 참고하는 정보가 달라 결과도 다르게 나와요. 채점한 수행평가가 있다면 학생 답안과 채점 결과를 근거로 초안을 만들 수 있어요. 방법은 「채점 결과로 세특 초안 만들기」에서 볼 수 있어요." },
-  { id: 'E3', cat: 'record', art: 'clipboard', since: '2026-11-10', title: '활동지·설문 올려 창체 초안 만들기', dur: '2:01', yt: 'V-gv5VkE4FY',
-    mp4: 'video/e3.mp4?v=8', poster: 'video/e3_poster.jpg?v=4', screen: '창의적 체험활동', isNew: false,
+  { id: 'E3', cat: 'record', art: 'clipboard', since: '2026-11-10', title: '활동지·설문 올려 창체 초안 만들기', dur: '2:06', yt: 'V-gv5VkE4FY',
+    mp4: 'video/e3.mp4?v=9', poster: 'video/e3_poster.jpg?v=4', screen: '창의적 체험활동', isNew: false,
     summary: '활동을 만들 때 한 학급 전체를 넣거나 여러 학급에서 학생을 골라요. 학생마다 낸 활동지는 파일로, 설문은 응답 엑셀로 올린 뒤 분석할 학생을 고르면 AI가 기록할 활동을 추천하고, 고른 활동으로 초안을 만들어 엑셀로 내려받아요.',
     seo: "창체 AI 기록 작성법: 활동지 · 설문 올려 창의적 체험활동 초안 만들기",
     howtoIntro: "동아리 · 자율 활동에서 학생들이 낸 활동지와 설문이 있다면, 한 번에 올려 학생마다 창체 기록 초안을 받을 수 있어요.",
@@ -353,8 +353,8 @@ window.VIDEOS = [
       ["가져와서 고치기", "「가져오기」를 눌러 AI 초안을 「선생님 직접 작성」 칸으로 옮기고, 선생님의 말로 고쳐요."],
       ["저장하고 엑셀로 내려받기", "선생님의 말로 다듬은 최종 기록을 저장하고 엑셀로 내려받아요."]
     ] },
-  { id: 'E5', cat: 'record', art: 'checklist', title: '수업 중 관찰 기록 남기기', dur: '1:06', yt: 'KP9KSBQf-js',
-    mp4: 'video/e5.mp4?v=3', poster: 'video/e5_poster.jpg?v=1', screen: '수업 홈 · 관찰 기록', isNew: true,
+  { id: 'E5', cat: 'record', art: 'checklist', title: '수업 중 관찰 기록 남기기', dur: '1:07', yt: 'KP9KSBQf-js',
+    mp4: 'video/e5.mp4?v=4', poster: 'video/e5_poster.jpg?v=1', screen: '수업 홈 · 관찰 기록', isNew: true,
     summary: '수업 홈의 관찰 기록에서 학생을 고르고 키워드를 누르거나 본 모습을 한 줄로 적어 등록해요. 상세 보기에서 학생별 기록을 모아 보고, 잘못 남긴 기록을 지우고, 엑셀로 받아요. 자주 쓸 키워드 목록은 키워드 편집에서 바꿔요. 남긴 관찰 기록은 세특 초안을 만들 때 기록 근거로 함께 쓰여요.',
     seo: "수업 관찰 기록 남기기: 세특 근거가 되는 학생 관찰 메모",
     howtoIntro: "수업 중 본 학생 모습을 그때그때 남겨 두면, 세특 초안을 만들 때 근거로 함께 쓰여요.",
@@ -369,8 +369,8 @@ window.VIDEOS = [
 
   // 학교 설정 — 제품 메뉴 [학교 설정](학생 · 선생님 · 학교 이용권 · 공유 크레딧). 목록은 다음 차례에 정의
   // 학교 설정 — 화면 탭 순서(학생 → 선생님 → 학교 이용권 → 공유 크레딧) + 소속 변경
-  { id: 'D7', cat: 'coeval', art: 'quote', since: '2026-10-01', title: '공동 평가로 동료 선생님과 함께 검토하기', dur: '1:47', yt: '9srDtFRtxw8',
-    mp4: 'video/d7.mp4?v=6', poster: 'video/d7_poster.jpg?v=2', screen: '공동 평가', isNew: false,
+  { id: 'D7', cat: 'coeval', art: 'quote', since: '2026-10-01', title: '공동 평가로 동료 선생님과 함께 검토하기', dur: '1:50', yt: '9srDtFRtxw8',
+    mp4: 'video/d7.mp4?v=7', poster: 'video/d7_poster.jpg?v=2', screen: '공동 평가', isNew: false,
     summary: '내 수업을 같은 학교 선생님에게 공유하면, 그 선생님은 홈에서 공유 받은 수업 보기를 켜고 공유받은 범위(수행평가만 또는 세특까지)의 화면을 보며 댓글로 의견을 남겨요. 점수와 기록은 수업을 맡은 선생님만 고쳐요. 공동 평가는 지금 Beta예요.',
     seo: "공동 평가: 같은 학교 선생님과 채점 결과 함께 검토하기",
     howtoIntro: "채점이 애매한 답안을 같은 학교 선생님과 함께 보고 싶다면, 수업을 공유하고 댓글로 의견을 나눌 수 있어요.",
@@ -397,18 +397,18 @@ window.VIDEOS = [
     mp4: 'video/a10.mp4?v=7', poster: 'video/a10_poster.jpg?v=4', screen: '학교 설정 · 학교 이용권 관리', isNew: false,
     summary: '대표교사가 학교 이용권 관리에서 빈 자리의 사용자 등록으로 쓸 선생님을 등록해요. 사용자 변경이나 공석은 고객센터로 문의하고, 추가 충전 크레딧은 공유 크레딧 관리에서 선생님께 나눠 줘요.' },
   { id: 'F4', cat: 'school', art: 'swap_school', title: '학교 옮길 때 소속 바꾸기', dur: '0:56', yt: '_DqPVh4W2AQ',
-    mp4: 'video/f4.mp4?v=7', poster: 'video/f4_poster.jpg?v=4', screen: '내 정보', isNew: false,
+    mp4: 'video/f4.mp4?v=8', poster: 'video/f4_poster.jpg?v=4', screen: '내 정보', isNew: false,
     summary: '내 정보의 소속 변경을 누르면 지워지는 수업·생기부 기록과 학교 이용권 종료를 확인하는 화면이 나와요. 필요한 자료는 진행 전에 학급 단위로 내려받고, 바꾼 뒤 새 학교로 교사 인증을 요청해요.' },
 
   // 계정·이용권
   // 계정·이용권 — 3편
-  { id: 'F1', cat: 'account', art: 'coins', title: 'AI 크레딧 알아보기', dur: '0:55', yt: 'muu-5l-fiGA',
-    mp4: 'video/f1.mp4?v=7', poster: 'video/f1_poster.jpg?v=2', screen: '이용권 관리', isNew: false,
+  { id: 'F1', cat: 'account', art: 'coins', title: 'AI 크레딧 알아보기', dur: '0:56', yt: 'muu-5l-fiGA',
+    mp4: 'video/f1.mp4?v=8', poster: 'video/f1_poster.jpg?v=2', screen: '이용권 관리', isNew: false,
     summary: 'AI를 실행하면 학생 한 명에 크레딧 1개가 쓰여요. 데일리 크레딧부터 먼저 쓰이고, 다 쓰면 추가 크레딧에서 이어서 써요. 가입 후 6개월은 매일 50개, 그 뒤에도 매일 10개가 무료로 들어와요.' },
   { id: 'F2', cat: 'account', art: 'ticket', title: '이용권 사고 쿠폰 등록하기', dur: '0:55', yt: '2vT3NHq3eM8',
-    mp4: 'video/f2.mp4?v=7', poster: 'video/f2_poster.jpg?v=2', screen: '요금제 알아보기 · 이용권 관리', isNew: false,
+    mp4: 'video/f2.mp4?v=8', poster: 'video/f2_poster.jpg?v=2', screen: '요금제 알아보기 · 이용권 관리', isNew: false,
     summary: '요금제 알아보기의 개인 탭에서 이용권을 고르고 이용 기간과 금액을 확인해 결제해요. 쿠폰과 구매 내역은 이용권 관리에서 봐요. 구매 취소는 결제일로부터 7일 안에, 영수증 같은 서류는 고객센터 1:1 문의로 요청해요.' },
-  { id: 'F3', cat: 'account', art: 'building', title: '학교 단체로 도입하기', dur: '0:57', yt: 'NKjO5tPT3Ao',
-    mp4: 'video/f3.mp4?v=6', poster: 'video/f3_poster.jpg?v=2', screen: '요금제 알아보기 · 학교 도입', isNew: false,
+  { id: 'F3', cat: 'account', art: 'building', title: '학교 단체로 도입하기', dur: '0:58', yt: 'NKjO5tPT3Ao',
+    mp4: 'video/f3.mp4?v=7', poster: 'video/f3_poster.jpg?v=2', screen: '요금제 알아보기 · 학교 도입', isNew: false,
     summary: '같은 학교 5명 이상이 함께 사면 인원에 따라 최대 30%까지 할인되고 학교 공유 크레딧도 받아요. 예상 견적 계산으로 금액을 미리 보고, 학교장터로 사거나 도입 문의를 남겨요. 학운위 심의 서류 양식도 받을 수 있어요.' },
 ];
