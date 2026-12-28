@@ -1,5 +1,5 @@
 {
- "version": "클리포_선생님_매뉴얼_261217",
+ "version": "클리포_선생님_매뉴얼_261228",
  "total_pages": 151,
  "full_mb": 32,
  "full_url": "manual/clipo_manual_full.pdf",
@@ -13,7 +13,7 @@
    "to": 16,
    "pages": 12,
    "file": "manual/clipo_manual_01.pdf",
-   "mb": 1.7,
+   "mb": 2.6,
    "faq": [
     "가입/인증/권한"
    ],
@@ -120,7 +120,7 @@
    "to": 36,
    "pages": 10,
    "file": "manual/clipo_manual_03.pdf",
-   "mb": 1.6,
+   "mb": 2.0,
    "faq": [
     "평가계획"
    ],
@@ -428,7 +428,7 @@
    "to": 113,
    "pages": 12,
    "file": "manual/clipo_manual_10.pdf",
-   "mb": 1.7,
+   "mb": 2.1,
    "faq": [
     "세특 간편 생성기"
    ],
