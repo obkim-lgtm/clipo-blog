@@ -1172,3 +1172,10 @@ body :is(.wrap,.exd) button:not([hidden]),.hero-try,.tip-go,.bh-cta,.case-nav a,
 .wrap .side>ul>li>a.active .num{background:var(--blue);color:#fff}
 .wrap .side>ul>li>a:hover:not(.active){background:var(--neutral);color:var(--ink)}
 .steps.flow li:nth-child(n)::before{background:var(--blue-bg);color:var(--blue-d)}
+/* ===== 휴대폰 폭 점검 반영(2026-12-28) ===== */
+@media (max-width:600px){.ftr-go:before{display:none}}
+@media (max-width:900px){
+  .tip-go,.case-nav a{min-height:36px}
+  .doc-body .sc .sc-more>summary{min-height:36px}
+  .wrap>.side{min-height:0}
+}

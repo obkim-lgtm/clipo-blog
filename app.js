@@ -76,7 +76,7 @@
     var d = new Date(t.date), days = ['일', '월', '화', '수', '목', '금', '토'];
     return '<div class="trow past"><div class="day"><b>' + d.getDate() + '</b><span>' + (d.getMonth() + 1) + '월 ' + days[d.getDay()] + '</span></div>'
       + '<div class="trow-in"><div class="trow-t">' + esc(t.title) + '</div><div class="trow-m">' + (t.tag ? esc(t.tag) + ' · ' : '') + esc(t.speaker) + '</div></div>'
-      + (t.materials ? '<a class="trow-link" href="' + t.materials + '" target="_blank" rel="noopener">자료 ↗</a>' : '<span></span>') + '</div>';
+      + '<a class="trow-link" href="training.html#past">자료 보기 ›</a></div>';  // 12-28 올립: 드라이브로 바로 나가지 않고 가이드의 지난 연수 화면으로(거기서 과목별로 고름)
   }
   function acard(t) {
     var vid = /영상/.test(t.badge || '');
@@ -108,7 +108,7 @@
   var page = document.body.getAttribute('data-page');
   // 이야기 갈래 숨김(build.py HIDE_STORIES → body data-hide-stories): 소식 탭·홈 소식 칸에 업데이트만 보인다. 이야기 글은 주소로만 열린다
   // 리뷰용 주소(?draft=1)로 들어오면 숨긴 이야기·초안까지 다 보인다(10-13 올립: 블로그 리뷰 회의용). 일반 주소는 그대로 업데이트만
-  var HIDE_STORIES = document.body.hasAttribute('data-hide-stories') && !SHOW_DRAFTS;  var NO_TRAINING = '다음 연수까지 기다리지 마세요. 지난 연수 자료에서 지금 바로 시작할 수 있어요.';
+  var HIDE_STORIES = document.body.hasAttribute('data-hide-stories') && !SHOW_DRAFTS;  var NO_TRAINING = '지금은 모집 중인 연수가 없어요. 지난 연수 자료는 바로 볼 수 있어요.';
 
   if (page === 'home') {
     var open = TRAININGS.filter(function (t) { return t.form && new Date(t.date) >= new Date(); }).sort(function (a, b) { return a.date > b.date ? 1 : -1; });
@@ -118,8 +118,8 @@
     var noteTxt = open.length ? (open.every(function (t) { return /zoom|온라인/i.test(t.place || ''); }) ? 'Zoom 온라인으로 열려요. ' : '') + '신청은 구글 설문으로 30초면 돼요.' : '';
     $('#home-training').innerHTML = '<div class="tbox">'
       + (open.length ? open.slice(0, 2).map(hrow).join('') : '<p class="tbox-empty">' + NO_TRAINING + '</p>')
-      + (fill.length ? '<p class="tbox-cap">지난 연수</p>' + fill.map(prow).join('') : '')
-      + '<p class="tbox-note"><span>' + noteTxt + '</span><a href="training.html#past">지난 연수 보기 ›</a></p></div>';
+      + (fill.length ? '<p class="tbox-cap">최근 지난 연수</p>' + fill.map(prow).join('') : '')
+      + '<p class="tbox-note"><span>' + noteTxt + '</span><a href="training.html#past">지난 연수 자료 전체 보기 ›</a></p></div>';
     if (open.length > 2) $('#home-training').previousElementSibling.querySelector('a').textContent = '모집 중 ' + open.length + '개 모두 보기 ›';
     // 주제 타일(10-16): 묶음별 영상 수를 데이터에서 센다(숫자가 글에 박혀 낡지 않게)
     document.querySelectorAll('[data-count]').forEach(function (el) {
@@ -128,6 +128,7 @@
     });
     // 홈 검색(10-16): 영상 제목·요약, AI 채점 안내 장 제목, 업데이트 글 제목을 한 번에. 서버 없이 페이지 안 데이터로
     var hq = $('#hq'), hres = $('#hs-res');
+    if (hq && window.innerWidth < 480) hq.placeholder = '무엇이 궁금하세요? 예: 채점기준';  // 12-28 휴대폰 폭에서 안내 글자가 중간에 잘리던 것
     var INDEX = VIDEOS.filter(function (v) { return v.dur; }).map(function (v) { return { k: '영상', t: v.title, s: v.summary || '', m: v.dur, u: 'video-' + v.id + '.html' }; })
       .concat(published(POSTS).filter(function (p) { return p.type === 'update'; }).map(function (p) { return { k: '업데이트', t: p.title, s: p.summary || '', m: fmtDate(p.date), u: postUrl(p.id) }; }));
     INDEX = (window.SEARCH_EXTRA || []).concat(INDEX)  // 과목별 채점 예시·선생님 사례(build_guide.py가 만듦)를 앞에: '영어'처럼 과목을 치면 예시가 먼저
@@ -241,7 +242,7 @@
     var now = new Date();
     var openT = TRAININGS.filter(function (t) { return t.form && new Date(t.date) >= now; }).sort(function (a, b) { return a.date > b.date ? 1 : -1; });
     var pastT = TRAININGS.filter(function (t) { return !t.form || new Date(t.date) < now; }).sort(function (a, b) { return a.date < b.date ? 1 : -1; });
-    $('#t-open').innerHTML = openT.length ? '<div class="tlist">' + openT.map(tcard).join('') + '</div>' : '<div class="empty">' + NO_TRAINING + '</div>';
+    $('#t-open').innerHTML = openT.length ? '<div class="tlist">' + openT.map(tcard).join('') + '</div>' : '<div class="empty">' + NO_TRAINING + '<a class="btn-o sm" href="#past">지난 연수 자료 보기</a></div>';
     $('#t-past').innerHTML = pastT.length ? '<div class="grid">' + pastT.map(acard).join('') + '</div>' : '<div class="empty">지난 연수 자료가 아직 없어요.</div>';
     
     // 과목 필터 (지난 연수)

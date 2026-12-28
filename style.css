@@ -1802,3 +1802,24 @@ a.v-promo:hover, a.v-promo:focus-visible { border-color: var(--blue) }
 }
 /* 소식 배너에 마우스를 올리면 진한 파랑 단색으로 덮이던 것 고침(12-28 올립): 옛 단색 배너 때의 hover가 남아 있었음. 면은 그대로 두고 파랑만 한 단계 짙게 */
 a.v-promo:hover,a.v-promo:focus-visible{background:linear-gradient(var(--grid) 1px,transparent 1px) center/32px 32px,linear-gradient(90deg,var(--grid) 1px,transparent 1px) center/32px 32px,linear-gradient(110deg,var(--paper) 15%,#eef3ff 54%,#cfdcff);border-color:var(--blue)}
+/* 모집 중인 연수가 없을 때: 안내 한 줄 + 지난 연수로 가는 버튼(12-28 올립) */
+[data-page=training] .empty{display:flex;align-items:center;justify-content:center;gap:12px 20px;flex-wrap:wrap}
+[data-page=training] .empty .btn-o{background:#fff;flex:none}
+.tbox-note a{color:var(--blue-d);font-weight:700}
+/* ===== 휴대폰 폭 점검 반영(2026-12-28, 340·375·414·768px) ===== */
+body[data-page=home]{overflow-x:clip} /* 기능 구역 바탕(50vw)이 스크롤바 폭만큼 넘쳐 화면이 8px 밀리던 것 */
+@media (max-width:600px){.trow .trow-link{grid-column:2;justify-self:start}}
+@media (max-width:900px){
+  [data-page=voice] .lv-hero-stats{flex-direction:column;flex-wrap:nowrap}
+  [data-page=voice] .lv-hero-stats>div{flex:none}
+  .sec-h a{display:inline-flex;align-items:center;min-height:36px}
+  .mrel-l a{display:inline-block;padding:6px 0}
+  .chip,.btn.sm,.btn-o.sm{min-height:36px}
+  [data-page=training] .side{min-height:0;margin-bottom:20px}
+}
+@media (max-width:480px){
+  [data-page=training] .side .cats{display:grid;grid-template-columns:1fr 1fr;overflow:visible}
+  [data-page=training] .side .cats a{justify-content:center}
+}
+.guide-doc .lead.lead-cta{padding-bottom:18px}
+.vcard .foot>span:empty{display:none}
