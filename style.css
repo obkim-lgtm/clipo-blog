@@ -1439,7 +1439,7 @@ body[data-page=home] .qchip:hover{border-color:var(--blue);color:var(--blue-d);b
 
 /* 소식 타임라인 */
 .v-promo{border-radius:var(--r-lg);background:var(--ink);color:white;border-color:var(--ink);margin-bottom:32px}
-.v-promo:hover{background:var(--ink-2);border-color:var(--ink-2)}
+
 .v-promo .v-promo-k{color:#cbd7ff}
 .v-promo .v-promo-tx>span:last-child{font-size:var(--text);color:#eceff7}
 .v-promo-go{background:white;color:var(--blue-d)}
@@ -1595,7 +1595,7 @@ nav.sub a.on .n{color:var(--blue-d)}
 .side .search:focus-within{border-color:var(--blue);box-shadow:0 0 0 3px #416bff24}
 /* 안쪽 화면의 큰 배너(12-28 올립: 검정은 우리 서비스 색이 아님): 잉크색 면 → 클리포 파랑. 흰 글자가 읽히도록 짙은 쪽 파랑을 쓴다 */
 [data-page=training] .hb,.v-promo,[data-page=voice] .lv-band{background:var(--blue-d);border-color:var(--blue-d);color:#fff}
-.v-promo:hover{background:#2343b4;border-color:#2343b4}
+
 .hb p,.v-promo .v-promo-tx>span:last-child,[data-page=voice] .lv-band p{color:#eef2ff}
 .v-promo .v-promo-k{color:#d5deff}
 [data-page=training] .hb .fi{background:#fff}
@@ -1800,3 +1800,5 @@ a.v-promo:hover, a.v-promo:focus-visible { border-color: var(--blue) }
 @media (max-width: 370px) {
   [data-page=voice] .lv-band { display: flex }
 }
+/* 소식 배너에 마우스를 올리면 진한 파랑 단색으로 덮이던 것 고침(12-28 올립): 옛 단색 배너 때의 hover가 남아 있었음. 면은 그대로 두고 파랑만 한 단계 짙게 */
+a.v-promo:hover,a.v-promo:focus-visible{background:linear-gradient(var(--grid) 1px,transparent 1px) center/32px 32px,linear-gradient(90deg,var(--grid) 1px,transparent 1px) center/32px 32px,linear-gradient(110deg,var(--paper) 15%,#eef3ff 54%,#cfdcff);border-color:var(--blue)}
