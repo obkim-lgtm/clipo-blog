@@ -73,7 +73,7 @@ window.VIDEOS = [
       ["넣지 않을 수업 정리하기", "추가하면 안내가 사라지고 참여 학생 수가 늘어요. 안내된 전학생을 이 수업에 하나도 넣지 않을 때만 「다시 보지 않기」를 눌러요. 지금 안내된 학생 모두에게 적용돼요."],
       ["잘못 체크했을 때", "학생 목록 「정보 수정」 열의 「수정」에서 「전학생이에요」를 해제해요. 아직 추가하지 않은 수업의 안내에서 빠지고, 이미 추가한 수업은 그대로예요."]
     ] },
-  { id: 'A6', cat: 'class', art: 'phone', title: '참여 학생에게 로그인 방법 안내하기', dur: '1:24', yt: 'phFRkXb7QpI',
+  { id: 'A6', cat: 'class', art: 'phone', title: '참여 학생에게 로그인 방법 안내하기', dur: '1:24', yt: 'hfUpcegfWpA',
     mp4: 'video/a6.mp4?v=10', poster: 'video/a6_poster.jpg?v=5', screen: '학생 로그인 화면 · 학교 설정 · 학생', isNew: false,
     summary: '학생은 가입하지 않아요. clipo.ai의 학생 로그인에서 학년도와 학교를 고르고, 학번과 초기 비밀번호(이름을 영문 자판으로 친 글자)로 들어와요. 학생이 비밀번호를 잊으면 「학교 설정」의 「학생」 목록에서 한 명씩 또는 학급 학생을 모두 골라 바꿔 줄 수 있어요. 학생 매뉴얼을 받아 나눠 주면 안내가 쉬워요. 학생은 첫 로그인 뒤 안내에 따라 새 비밀번호로 바꿔요.',
     seo: "클리포 학생 로그인 방법: 학번 · 초기 비밀번호 안내와 비밀번호 바꾸기",
@@ -387,7 +387,7 @@ window.VIDEOS = [
   { id: 'A1', cat: 'school', art: 'sheet', title: '학생 계정 만들기 (한 명씩·엑셀로)', dur: '0:55', yt: 'Kib294YHC-k',
     mp4: 'video/a1.mp4?v=9', poster: 'video/a1_poster.jpg?v=5', screen: '학교 설정 · 학생', isNew: false,
     summary: '학교 설정의 학생에서 한 명씩(개별 생성) 또는 엑셀 양식으로 학생 계정을 만들어요. 아이디는 학년·반·번호로 만들어지고, 초기 비밀번호는 학생에게 따로 알려 줘요. 등록한 학생은 수업을 만들 때 학급으로 불러와요.' },
-  { id: 'A2', cat: 'school', art: 'lock', title: '학생 비밀번호 바꾸고 정보 고치기', dur: '0:56', yt: 'Bhp3RkhOl4k',
+  { id: 'A2', cat: 'school', art: 'lock', title: '학생 비밀번호 바꾸고 정보 고치기', dur: '0:56', yt: 'dPUPnD8MbxE',
     mp4: 'video/a2.mp4?v=9', poster: 'video/a2_poster.jpg?v=4', screen: '학교 설정 · 학생', isNew: false,
     summary: '학생을 체크하고 비밀번호 변경에서 새 비밀번호를 넣어요. 학급 전체를 한 번에 바꿀 수도 있어요. 반·번호·이름은 정보 수정에서 고치고, 계정을 삭제하면 다른 선생님이 남긴 평가 기록까지 지워지고 되돌릴 수 없으니, 대표교사가 평가한 선생님의 동의를 받은 뒤에 해요.' },
   { id: 'A5', cat: 'school', art: 'stamp', title: '선생님 인증 승인하고 권한 바꾸기', dur: '0:51', yt: 'hV3ge6FZRNI',
