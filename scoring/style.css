@@ -1179,3 +1179,16 @@ body :is(.wrap,.exd) button:not([hidden]),.hero-try,.tip-go,.bh-cta,.case-nav a,
   .doc-body .sc .sc-more>summary{min-height:36px}
   .wrap>.side{min-height:0}
 }
+/* 긴 영상 카드(12-28 올립: 채점 안내 첫 화면 「언제 무엇을 하면 되나요」 아래). 누르면 유튜브 새 창 */
+.doc-body a.long-v{display:flex;align-items:center;gap:24px;margin:0 0 28px;padding:20px;border:1px solid var(--line);border-radius:16px;background:#fff;color:inherit;text-decoration:none}
+.doc-body a.long-v:hover{border-color:var(--ink)}
+.long-v .lv-t{position:relative;flex:0 0 340px;max-width:100%;border-radius:10px;overflow:hidden;line-height:0}
+.doc-body .long-v .lv-t img{display:block;width:100%;height:auto;margin:0;border:0;border-radius:0;box-shadow:none}
+.long-v .lv-t:before{content:"";position:absolute;left:50%;top:50%;width:56px;height:56px;margin:-28px 0 0 -28px;border-radius:50%;background:var(--blue-d)}
+.long-v .lv-t:after{content:"";position:absolute;left:50%;top:50%;margin:-11px 0 0 -6px;border:solid transparent;border-width:11px 0 11px 17px;border-left-color:#fff}
+.long-v .lv-t em{position:absolute;right:8px;bottom:8px;padding:5px 8px;border-radius:5px;background:rgba(0,0,0,.8);color:#fff;font-size:14px;font-style:normal;font-weight:700;line-height:1}
+.long-v .lv-b{display:block;min-width:0;word-break:keep-all}
+.long-v .lv-b b{display:block;margin-bottom:8px;color:var(--ink);font-size:20px;line-height:1.4}
+.long-v .lv-b span{display:block;color:var(--ink-2);font-size:16px;line-height:1.6}
+.long-v .lv-b i{display:block;margin-top:10px;color:var(--blue-d);font-size:15px;font-style:normal;font-weight:700}
+@media(max-width:760px){.doc-body a.long-v{display:block;padding:16px}.long-v .lv-t{display:block}.long-v .lv-b{margin-top:16px}}
