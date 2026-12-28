@@ -208,13 +208,13 @@ window.VIDEOS = [
   { id: 'C6', cat: 'files', art: 'phone_up', title: '학생 제출 화면 살펴보기', dur: '0:52', yt: 'YRGMROdBqfU',
     mp4: 'video/c6.mp4?v=7', poster: 'video/c6_poster.jpg?v=4', screen: '학생 화면', isNew: false,
     summary: '학생은 과제 목록에서 제출하기를 눌러 안내를 확인하고, 과제 안내와 문항을 읽고 답을 써요. 다 쓰면 과제 제출을 누르고, 마감 전이라면 고쳐서 다시 낼 수 있어요.' },
-  { id: 'R2', cat: 'files', art: 'compass', guide: 'ch3.html', next: 'C3', title: 'AI가 잘 읽는 과제물 준비하기', dur: '2:07', yt: 'yugqZGuH74A',
+  { id: 'R2', cat: 'files', art: 'compass', guide: 'ch3.html', next: 'C3', title: 'AI가 잘 읽는 과제물 준비하기', dur: '2:07', yt: 'sFVaF-ZBxFw',
     mp4: 'video/prepare.mp4?v=12', poster: 'video/prepare_poster.jpg?v=5', screen: '과제물 관리', isNew: false,
     summary: '종이 과제물은 AI가 글씨를 먼저 읽어요. 활동지를 만들 때, 학생이 쓸 때, 걷어서 올릴 때, 잘못 읽히기 쉬운 것과 대신 할 것을 봐요.' },
 
   // 수행평가 채점
   // 순서 = 채점 전 확인 → 점수 매기기(근거·고치기·재실행·확정) → 피드백·공개
-  { id: 'D1', cat: 'grading', art: 'magnifier', guide: 'ch4.html', title: 'AI로 채점할 수 있는 답안', dur: '1:22', yt: 'gOFhG2sC9G8',
+  { id: 'D1', cat: 'grading', art: 'magnifier', guide: 'ch4.html', title: 'AI로 채점할 수 있는 답안', dur: '1:22', yt: 'nqHTXPFeMJk',
     mp4: 'video/d1.mp4?v=11', poster: 'video/d1_poster.jpg?v=4', screen: '수행평가 채점', isNew: false,
     summary: '줄글·수식·표·그림 답안은 채점돼요. 직접 그린 그래프나 개수 세기는 결과를 한 번 확인하고, 지도 위 표기는 아직 어려워요.' },
   { id: 'D2', cat: 'grading', art: 'bubble_score', guide: 'ch5.html', title: 'AI 채점 결과 보고 점수 확정하기', dur: '2:17', yt: 'kWzY0WCtJAo',
