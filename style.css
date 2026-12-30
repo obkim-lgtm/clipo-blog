@@ -1823,3 +1823,627 @@ body[data-page=home]{overflow-x:clip} /* 기능 구역 바탕(50vw)이 스크롤
 }
 .guide-doc .lead.lead-cta{padding-bottom:18px}
 .vcard .foot>span:empty{display:none}
+
+/* ===== 이용권 구매 방법(buy.html) ===== */
+/* 1. 페이지 틀 */
+
+.wrap.buy-wrap {
+  padding-top: 32px;
+}
+
+.single.buy-doc {
+  max-width: none;
+  min-width: 0;
+}
+
+.buy-doc [hidden] {
+  display: none !important;
+}
+
+.buy-doc h1 {
+  margin: 14px 0 20px;
+}
+
+.buy-doc .buy-h {
+  margin: 32px 0 8px;
+  color: var(--ink);
+  font-size: 22px;
+  font-weight: 700;
+  line-height: 1.4;
+  word-break: keep-all;
+}
+
+.buy-doc [data-panel] > .buy-h:first-child {
+  margin-top: 28px;
+}
+
+.buy-doc .buy-sub {
+  margin: 0;
+  color: var(--ink-2);
+  font-size: 16px;
+  line-height: 1.6;
+  word-break: keep-all;
+}
+
+.buy-doc button {
+  cursor: pointer;
+}
+
+.buy-doc mark {
+  background: none;
+  color: var(--blue-d);
+  font-weight: 600;
+}
+
+.buy-doc .acts {
+  margin-top: 16px;
+}
+
+.buy-doc .buy-contact {
+  color: var(--blue-d);
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+  overflow-wrap: anywhere;
+}
+
+.buy-doc .buy-contact:hover {
+  text-decoration-thickness: 2px;
+}
+
+.buy-sr {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+  border: 0;
+}
+
+
+/* 2. 상위 구매 구분 */
+
+.buy-seg{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px;padding:4px;border:1px solid var(--line-2);border-radius:14px;background:#f4f5f8}
+.buy-seg button{display:inline-flex;align-items:center;justify-content:center;line-height:1;vertical-align:middle;min-height:48px;border:1px solid transparent;border-radius:10px;background:none;color:var(--ink);font-size:17px;font-weight:700}
+.buy-seg button[aria-pressed="true"]{background:#fff;border-color:var(--line-2);color:var(--blue-d)}
+
+
+/* 3. 학교 결제 방법 */
+
+.buy-pay {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  margin: 16px 0 0;
+}
+
+.buy-pay button {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 4px;
+  min-width: 0;
+  min-height: 84px;
+  margin: 0;
+  padding: 14px 16px;
+  border: 1px solid var(--line-2);
+  border-radius: 12px;
+  background: var(--card);
+  color: var(--ink);
+  text-align: left;
+  word-break: keep-all;
+}
+
+.buy-pay button b {
+  font-size: 17px;
+  font-weight: 700;
+  line-height: 1.4;
+}
+
+.buy-pay button span {
+  color: var(--ink-2);
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+
+.buy-pay button[aria-pressed="true"] {
+  border-color: var(--blue);
+  background: var(--blue-bg);
+  box-shadow: inset 0 0 0 1px var(--blue);
+}
+
+.buy-pay button[aria-pressed="true"] b {
+  color: var(--blue-d);
+}
+
+@media (hover: hover) {
+  .buy-pay button[aria-pressed="false"]:hover {
+    border-color: var(--blue);
+  }
+}
+
+
+/* 4. 선택한 구매 방법과 절차의 연결 */
+
+.buy-flow-head {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 4px 16px;
+  margin-top: 28px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid var(--line-2);
+}
+
+.buy-flow-head h3 {
+  margin: 0;
+  color: var(--ink);
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 1.4;
+}
+
+.buy-flow-head p {
+  margin: 0;
+  color: var(--mute);
+  font-size: 16px;
+  line-height: 1.6;
+  word-break: keep-all;
+}
+
+
+/* 5. 학교·개인 공통 순서 */
+
+.buy-flow,
+.buy-path {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  counter-reset: buy-step;
+}
+
+.buy-flow > li,
+.buy-path > li {
+  display: grid;
+  align-items: start;
+  gap: 12px;
+  min-width: 0;
+  padding: 18px 0;
+  border-bottom: 1px solid var(--line);
+  counter-increment: buy-step;
+}
+
+.buy-flow > li {
+  grid-template-columns: 28px 64px minmax(0, 1fr);
+}
+
+.buy-path > li {
+  grid-template-columns: 28px minmax(0, 1fr);
+}
+
+.buy-flow > li::before,
+.buy-path > li::before {
+  content: counter(buy-step);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: var(--ink);
+  color: var(--card);
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 1;
+}
+
+.buy-who {
+  display: flex;
+  align-items: center;
+  min-height: 28px;
+  color: var(--mute);
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 1.5;
+  white-space: nowrap;
+}
+
+.buy-do,
+.buy-row,
+.buy-path > li > div {
+  min-width: 0;
+}
+
+.buy-do > b,
+.buy-path > li > div > b {
+  display: block;
+  min-height: 28px;
+  color: var(--ink);
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 1.55;
+  word-break: keep-all;
+}
+
+.buy-row > p,
+.buy-path > li > div > p {
+  margin: 4px 0 0;
+  color: var(--ink-2);
+  font-size: 16px;
+  line-height: 1.65;
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+}
+
+.buy-path {
+  margin-top: 16px;
+  border-top: 1px solid var(--line-2);
+}
+
+
+/* 6. 메일·문의 예시 열기 */
+
+.buy-ex {
+  min-width: 0;
+  margin: 4px 0 0;
+}
+
+.buy-ex > summary {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 36px;
+  padding: 4px 0;
+  color: var(--blue-d);
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 1.5;
+  cursor: pointer;
+  list-style: none;
+  word-break: keep-all;
+}
+
+.buy-ex > summary::-webkit-details-marker {
+  display: none;
+}
+
+.buy-ex > summary::marker {
+  content: "";
+}
+
+.buy-ex > summary::after {
+  content: "";
+  flex: none;
+  width: 7px;
+  height: 7px;
+  margin-top: -4px;
+  border: solid currentColor;
+  border-width: 0 2px 2px 0;
+  transform: rotate(45deg);
+}
+
+.buy-ex[open] > summary::after {
+  margin-top: 4px;
+  transform: rotate(225deg);
+}
+
+@media (hover: hover) {
+  .buy-ex > summary:hover {
+    text-decoration: underline;
+    text-underline-offset: 3px;
+  }
+}
+
+.buy-hint {
+  margin: 0;
+  color: var(--mute);
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+
+/* 7. 메일·문의 예시 본문 */
+
+.buy-mail {
+  width: 100%;
+  min-width: 0;
+  margin-top: 8px;
+  border: 1px solid var(--line-2);
+  border-radius: 12px;
+  background: var(--card);
+}
+
+.buy-mh {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px 12px;
+  min-height: 56px;
+  padding: 10px 14px 10px 18px;
+  border-bottom: 1px solid var(--line);
+  border-radius: 11px 11px 0 0;
+  background: var(--card);
+}
+
+.buy-mh b {
+  flex: 1 1 180px;
+  min-width: 0;
+  color: var(--ink-2);
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+
+.buy-mh .btn-o {
+  flex: none;
+  min-width: 92px;
+  white-space: nowrap;
+}
+
+.buy-doc .buy-subj {
+  margin: 0;
+  padding: 12px 18px;
+  border-bottom: 1px solid var(--line);
+  color: var(--ink);
+  font-size: 16px;
+  line-height: 1.6;
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+}
+
+.buy-subj span {
+  margin-right: 10px;
+  color: var(--mute);
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.buy-body {
+  min-width: 0;
+  padding: 16px 18px;
+  color: var(--ink-2);
+  font-size: 16px;
+  line-height: 1.7;
+  white-space: pre-line;
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+}
+
+
+/* 8. FAQ와 구매 상담
+   공용 FAQ·버튼의 외형은 그대로 사용 */
+
+.buy-doc .faq-sec {
+  margin-top: 40px;
+}
+
+.buy-doc .faq-sec .buy-h {
+  margin: 0 0 14px;
+  font-size: 22px;
+  font-weight: 700;
+  line-height: 1.4;
+}
+
+.buy-doc .post-cta {
+  margin-top: 32px;
+}
+
+.buy-doc .post-cta span {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 20px;
+  margin-top: 4px;
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+.buy-doc .post-cta .buy-contact {
+  color: var(--ink-2);
+}
+
+
+/* 9. 좁은 화면 */
+
+@media (max-width: 760px) {
+  .buy-doc h1 {
+    margin: 12px 0 16px;
+  }
+
+  .buy-doc .buy-h,
+  .buy-doc .faq-sec .buy-h {
+    font-size: 21px;
+  }
+
+  .buy-doc [data-panel] > .buy-h:first-child {
+    margin-top: 24px;
+  }
+
+  .buy-seg button {
+    min-height: 48px;
+    font-size: 16px;
+  }
+
+  .buy-pay {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 8px;
+    margin-top: 14px;
+  }
+
+  .buy-pay button {
+    gap: 2px;
+    min-height: 0;
+    padding: 10px 14px;
+  }
+
+  .buy-pay button b {
+    font-size: 16px;
+  }
+
+  .buy-flow-head {
+    display: block;
+    margin-top: 24px;
+    padding-bottom: 12px;
+  }
+
+  .buy-flow-head h3 {
+    font-size: 19px;
+  }
+
+  .buy-flow-head p {
+    margin-top: 4px;
+  }
+
+  .buy-flow > li,
+  .buy-path > li {
+    padding: 16px 0;
+  }
+
+  .buy-ex > summary {
+    min-height: 44px;
+  }
+
+  .buy-mh .btn-o {
+    min-height: 44px;
+  }
+
+  .buy-doc .faq-sec {
+    margin-top: 32px;
+  }
+}
+
+
+/* 10. 모바일 절차
+   번호·담당자·행동은 한 줄, 설명과 예시는 전체 폭 */
+
+@media (max-width: 640px) {
+  .buy-flow > li {
+    grid-template-columns: 28px max-content minmax(0, 1fr);
+    row-gap: 6px;
+    column-gap: 10px;
+  }
+
+  .buy-flow > li::before {
+    grid-column: 1;
+    grid-row: 1;
+  }
+
+  .buy-who {
+    grid-column: 2;
+    grid-row: 1;
+    font-size: 15px;
+  }
+
+  .buy-flow .buy-do {
+    display: contents;
+  }
+
+  .buy-flow .buy-do > b {
+    grid-column: 3;
+    grid-row: 1;
+    align-self: center;
+    font-size: 17px;
+    line-height: 1.6;
+    overflow-wrap: anywhere;
+  }
+
+  .buy-flow .buy-row {
+    grid-column: 1 / -1;
+    grid-row: 2;
+  }
+
+  .buy-row > p {
+    margin-top: 0;
+  }
+
+  .buy-path > li {
+    gap: 10px;
+  }
+
+  .buy-path > li > div > b {
+    font-size: 17px;
+  }
+
+  .buy-ex {
+    margin-top: 2px;
+  }
+
+  .buy-mail {
+    margin-top: 4px;
+  }
+
+  .buy-mh {
+    gap: 8px;
+    padding: 10px 12px;
+  }
+
+  .buy-mh b {
+    flex-basis: 150px;
+  }
+
+  .buy-doc .buy-subj {
+    padding: 12px;
+  }
+
+  .buy-body {
+    padding: 14px 12px;
+  }
+
+  .buy-doc .post-cta span {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+
+
+/* 11. 아주 좁은 화면과 확대 환경 */
+
+@media (max-width: 359px) {
+  .buy-flow > li {
+    column-gap: 8px;
+  }
+
+  .buy-who {
+    font-size: 14px;
+  }
+
+  .buy-flow .buy-do > b {
+    font-size: 16px;
+  }
+
+  .buy-mh b {
+    flex-basis: 100%;
+  }
+
+  .buy-doc .acts > a {
+    min-width: 0;
+    white-space: normal;
+    text-align: center;
+  }
+}
+
+
+/* 12. 고대비 모드 */
+
+@media (forced-colors: active) {
+  .buy-seg button[aria-pressed="true"] {
+    border-color: Highlight;
+  }
+
+  .buy-pay button[aria-pressed="true"] {
+    outline: 2px solid Highlight;
+    outline-offset: -3px;
+  }
+
+  .buy-flow > li::before,
+  .buy-path > li::before {
+    border: 1px solid CanvasText;
+  }
+}

@@ -131,6 +131,7 @@
     if (hq && window.innerWidth < 480) hq.placeholder = '무엇이 궁금하세요? 예: 채점기준';  // 12-28 휴대폰 폭에서 안내 글자가 중간에 잘리던 것
     var INDEX = VIDEOS.filter(function (v) { return v.dur; }).map(function (v) { return { k: '영상', t: v.title, s: v.summary || '', m: v.dur, u: 'video-' + v.id + '.html' }; })
       .concat(published(POSTS).filter(function (p) { return p.type === 'update'; }).map(function (p) { return { k: '업데이트', t: p.title, s: p.summary || '', m: fmtDate(p.date), u: postUrl(p.id) }; }));
+    INDEX.unshift({ k: '안내', t: '이용권 구매 방법', s: '학교 예산 학교장터 S2B 계좌이체 세금계산서 견적서 카드 결제 행정실 서류 영수증', m: '구매 순서', u: 'buy.html' });   // 12-30
     INDEX = (window.SEARCH_EXTRA || []).concat(INDEX)  // 과목별 채점 예시·선생님 사례(build_guide.py가 만듦)를 앞에: '영어'처럼 과목을 치면 예시가 먼저
       .concat((window.FAQ_CS || []).map(function (f) { return { k: '자주 묻는 질문', t: f.q, s: f.c + ' ' + f.s, m: f.c, u: 'faq.html#' + f.id }; }))  // 고객센터 FAQ 공개판(faq.html)
       .concat((window.MANUAL || []).map(function (c) { return { k: '매뉴얼', t: c.name, s: c.desc + ' ' + c.secs.join(' '), m: c.pages + '쪽', u: 'manual.html#' + c.id }; }))  // 매뉴얼 장별 PDF(11-20): 장 이름·차례로 찾는다
@@ -183,6 +184,8 @@
   if (page === 'learn') {
     var SETEUK_GO = '<a class="go-card" data-cat="record" href="seteuk-ai.html"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h4"/></svg></span>'
       + '<span class="go-t"><b>세특 AI 작성법</b><span>수행평가 채점 결과로 세특 초안을 만들고 다듬어 내려받기까지, 글로 알아봐요.</span></span><span class="go-more">전체 보기 ›</span></a>';
+    var BUY_GO = '<a class="go-card" data-cat="account" href="buy.html"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h4"/></svg></span>'
+      + '<span class="go-t"><b>이용권 구매 방법</b><span>학교장터 · 계좌이체 · 카드로 구매하는 순서를 메일 예시와 함께 알아봐요.</span></span><span class="go-more">전체 보기 ›</span></a>';
     var side = $('#side-cats'), main = $('#learn-main');
     var keys = Object.keys(CATS);
     side.innerHTML = keys.map(function (k) {
@@ -211,7 +214,7 @@
     keys.slice(1).forEach(function (k) {
       var list = VIDEOS.filter(function (v) { return v.cat === k; });
       html += '<section class="sec" id="' + k + '"><div class="sec-h"><h2>' + esc(CATS[k].name) + '<small>동영상 ' + list.length + '개</small></h2></div>'
-        + (k === 'record' ? SETEUK_GO : '')   // 12-10: 생기부 구역 맨 위 → 세특 AI 작성법
+        + (k === 'record' ? SETEUK_GO : k === 'account' ? BUY_GO : '')   // 12-10: 생기부 구역 맨 위 → 세특 AI 작성법
         + '<div class="grid">' + list.map(vcard).join('') + '</div></section>';
     });
     main.innerHTML = html;
