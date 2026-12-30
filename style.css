@@ -746,6 +746,9 @@ body[data-page=home] .band-bg:before{animation:drift 22s ease-in-out infinite}
 .sec .go-card[data-cat=record] .ico{color:var(--i-record)}
 .sec .go-card[data-cat=record] .go-more{color:#b8541c}
 .sec .go-card[data-cat=record]:hover{box-shadow:0 10px 24px -14px rgba(238,122,58,.6)}
+.sec .go-card[data-cat=account]{background:var(--t-account)} /* 12-30 올립: 구역 색(계정·이용권 청록)에 맞춤 */
+.sec .go-card[data-cat=account] .ico{color:var(--i-account)}
+.sec .go-card[data-cat=account] .go-more{color:var(--i-account)}
 .guide-doc .step{margin-top:8px}
 .guide-doc .step h2{display:flex;align-items:center;gap:10px}
 .guide-doc .step h2 .no{display:inline-flex;align-items:center;justify-content:center;line-height:1;width:28px;height:28px;flex:none;border-radius:999px;background:var(--blue);color:#fff;font-size:15px;font-weight:700}
