@@ -2447,3 +2447,5 @@ body[data-page=home]{overflow-x:clip} /* 기능 구역 바탕(50vw)이 스크롤
     border: 1px solid CanvasText;
   }
 }
+.buy-doc .buy-faq-h{margin:28px 0 8px;font-size:18px;line-height:1.5}
+.buy-doc .buy-h + .buy-faq-h{margin-top:16px}
